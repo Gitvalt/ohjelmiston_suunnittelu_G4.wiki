@@ -1,4 +1,4 @@
-tv:NarsuMan
+
 
 
 
@@ -37,6 +37,10 @@ Sisällysluettelo ?
 
   * Kuka on tilaaja, yhteistiedot ?
   * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
+
+Pet Capsule
+- "NarsuMan" Pet Capsule -yhteyshenkilö
+
 
 ### Toimittaja
 
