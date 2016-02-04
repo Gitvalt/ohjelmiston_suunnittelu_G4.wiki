@@ -1,9 +1,12 @@
+Profiilien valmistaminen
+
 Blueprinttien ja User Case-kaavioiden tekeminen:
 
 1. Capsule tuotteen osto ja käyttöönotto
 2. Capsule tuotteen videopuhelu toiminnon käyttö
 3. Lisälaitteen yhdistäminen Pet Capsule -tuotteeseen
 
+Malli:
 ![Kuva](https://www.lucidchart.com/publicSegments/view/0ab24f63-f495-44e9-b02e-8d1796642085/image.jpeg)
 ![Kuva](https://www.lucidchart.com/publicSegments/view/54167eba-3f56-46dc-99a6-050df67d02f4/image.jpeg)
 ![Kuva](https://www.lucidchart.com/publicSegments/view/c1a0338f-57d5-4129-8a57-1d1f2a009846/image.jpeg)
