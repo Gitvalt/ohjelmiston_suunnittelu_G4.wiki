@@ -65,7 +65,7 @@ Pet Capsule
 
 
 ### Sidosryhmät (Stakeholders)
-
+(https://www.lucidchart.com/publicSegments/view/83a53753-d2ab-47c9-9320-f1dc7cf7b8bb/image.png)
 * https://en.wikipedia.org/wiki/Stakeholder_analysis
 * [Mikä ihmeen sidosryhmä?](https://fi.wikipedia.org/wiki/Sidosryhm%C3%A4)
 * Kuka on kiinnostunut tuotteesta tai kenellä on sanansa sanottavana liittyen tuotteen kehittämiseen ?
@@ -101,7 +101,7 @@ Voi olla toisaalta järkevää luoda oma sivu jokaiselle asiakasprofiileille..
 
 
 ## Sidosryhmäkartta (Stakeholder map)
-
+SAS
 ![](https://www.lucidchart.com/publicSegments/view/afbaa205-0924-40f8-a0a1-96e281aafcf5/image.png)
 
 ## Yleinen palvelun asiakaspolku (General Customer Journey)
