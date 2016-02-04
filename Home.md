@@ -1,3 +1,3 @@
 # PetCapsule
 
-* [Vaatimusmäärittely](Etusivu)
+* [Vaatimusmäärittely](Vaatimusmäärittely)
