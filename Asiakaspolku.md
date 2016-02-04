@@ -1,1 +1,1 @@
-![Kuva](https://www.lucidchart.com/publicSegments/view/d2647a4b-d764-429c-adbe-2a8bd44ef099/image.jpeg)
+![Kuva](https://www.lucidchart.com/publicSegments/view/3194c074-0753-4a3c-9eec-b5109376f32d/image.jpeg)
