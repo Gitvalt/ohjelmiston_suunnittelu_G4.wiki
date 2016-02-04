@@ -37,10 +37,10 @@ Kuka omistaa dokumentin?
 *   Asiakaspolku tuotteen takuukorjaus [asiakasprofiili_2] näkökulmasta
 *   Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
 * Tärkeimmät piirteet/ominaisuudet (Features)
-*    Ominaisuus 1
-*    Ominaisuus 2
-*    Ominaisuus 3
-*    Ominaisuus 4
+* *    Ominaisuus 1
+* *    Ominaisuus 2
+* *    Ominaisuus 3
+* *    Ominaisuus 4
 * Käyttötapaukset
 *    Tärkeimmät käyttötapaukset kuvana
 *    Käyttötapaus 1
