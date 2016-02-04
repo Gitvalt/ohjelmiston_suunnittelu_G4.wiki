@@ -1,4 +1,5 @@
-Blueprinttien ja User Case-kaavioiden tekeminen
+Blueprinttien ja User Case-kaavioiden tekeminen:
+
 1. Capsule tuotteen osto ja käyttöönotto
 2. Capsule tuotteen videopuhelu toiminnon käyttö
 3. Lisälaitteen yhdistäminen Pet Capsule -tuotteeseen
