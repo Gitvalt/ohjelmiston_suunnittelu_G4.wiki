@@ -1,4 +1,4 @@
-![Kuva](https://www.lucidchart.com/publicSegments/view/3194c074-0753-4a3c-9eec-b5109376f32d/image.jpeg)
+![Kuva](https://www.lucidchart.com/publicSegments/view/6d582a6c-0984-4985-ad12-51dd8016f02e/image.jpeg)
 ![Hifistelijä](https://openclipart.org/download/195052/lisp-lover.svg)
 ![Äijjä](https://openclipart.org/download/190620/Cool-Sunglass-Dude.svg)
 ![Jätkä](https://camo.githubusercontent.com/77bfbfb5f4c61b3f9718c849288db6a39c9cfeed/68747470733a2f2f6f70656e636c69706172742e6f72672f696d6167652f33303070782f7376675f746f5f706e672f3231393434352f596f756e672e706e6726646973706f736974696f6e3d6174746163686d656e74)
