@@ -18,56 +18,51 @@ Kuka omistaa dokumentin?
 
 ## Sisältö
 
-* Materiaalin luokittelu
-* Oikeudet
-* Sisältö
-* Johdatus
-* Lyhyt tuote/palvelukuvaus/asiakastarina
-* Tilaaja
-* Toimittaja
-* Aikataulu
-* Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat (Stakeholders and customers)
- *  Sidosryhmät (Stakeholders)
-* Asiakasprofiilit (Customer Profiles)
-* Sidosryhmäkartta (Stakeholder map)
-* Yleinen palvelun asiakaspolku (General Customer Journey)
-* Palvelun osa-aluejako (Service Domain areas)
-* Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
-*   Asiakaspolku käytöönotto [asiakasprofiili_1] näkökulmasta
-*   Asiakaspolku tuotteen takuukorjaus [asiakasprofiili_2] näkökulmasta
-*   Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
-* Tärkeimmät piirteet/ominaisuudet (Features)
-    * Ominaisuus 1
-    *     Ominaisuus 2
-    *     Ominaisuus 3
-    *     Ominaisuus 4
-* Käyttötapaukset
-    *    Tärkeimmät käyttötapaukset kuvana
-    *    Käyttötapaus 1
-    *    Käyttötapaus 2
-    *    Käyttötapaus 3
-    *    Käyttötapaus 4
+*[Materiaalin luokittelu](Materiaalin luokittelu)
+*[Oikeudet](Oikeudet)
+*[Sisältö](Sisältö)
+*[Johdatus](Johdatus)
+*[Lyhyt tuote/palvelukuvaus/asiakastarina](Lyhyt tuote/palvelukuvaus/asiakastarina)
+*[Tilaaja](Tilaaja)
+*[Toimittaja](Toimittaja)
+*[Aikataulu](Aikataulu)
+*[Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat (Stakeholders and customers)](Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat (Stakeholders and customers))
+    *[Sidosryhmät (Stakeholders)](Sidosryhmät (Stakeholders))
+*[Asiakasprofiilit (Customer Profiles)](Asiakasprofiilit (Customer Profiles))
+*[Sidosryhmäkartta (Stakeholder map)](Sidosryhmäkartta (Stakeholder map))
+*[Yleinen palvelun asiakaspolku (General Customer Journey)](Yleinen palvelun asiakaspolku (General Customer Journey))
+*[Palvelun osa-aluejako (Service Domain areas)](Palvelun osa-aluejako (Service Domain areas))
+*[Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta](Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta)
+    *[Asiakaspolku käytöönotto [asiakasprofiili_1] näkökulmasta](Asiakaspolku käytöönotto [asiakasprofiili_1] näkökulmasta)
+    *[Asiakaspolku tuotteen takuukorjaus [asiakasprofiili_2] näkökulmasta](Asiakaspolku tuotteen takuukorjaus [asiakasprofiili_2] näkökulmasta)
+    *[Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta](Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta)
+*[Tärkeimmät piirteet/ominaisuudet (Features)](Tärkeimmät piirteet/ominaisuudet (Features))
+    *[Ominaisuus 1](Ominaisuus 1)
+    *[Ominaisuus 2](Ominaisuus 2)
+    *[Ominaisuus 3](Ominaisuus 3)
+    *[Ominaisuus 4](Ominaisuus 4)
+*[Käyttötapaukset](Käyttötapaukset)
+*[Tärkeimmät käyttötapaukset kuvana](Tärkeimmät käyttötapaukset kuvana)
+    *[Käyttötapaus 1](Käyttötapaus 1)
+    *[Käyttötapaus 2](Käyttötapaus 2)
+    *[Käyttötapaus 3](Käyttötapaus 3)
+    *[Käyttötapaus 4](Käyttötapaus 4)
+*[Riskit (Risks)](Riskit (Risks))
+*[Yleiset vaatimukset (Functional Requirements)](Yleiset vaatimukset (Functional Requirements))
+*[Tunnistetut laadulliset /ei-toiminnalliset vaatimukset (Non-Functional Requirements)](Tunnistetut laadulliset /ei-toiminnalliset vaatimukset (Non-Functional Requirements))
+*[Käytettävyys](Käytettävyys)
+*[Käyttöliittymä prototyyppi](Käyttöliittymä prototyyppi)
+    *[Prototyypin esittely](Prototyypin esittely)
+    *[Palvelun/ohjelmiston arkkitehtuuri](Palvelun/ohjelmiston arkkitehtuuri)
+    *[Luokkaehdokkaat (Class proposal)](Luokkaehdokkaat (Class proposal))
+    *[Luokkamalli (Class Diagram)](Luokkamalli (Class Diagram))
+    *[Toiminta kuvaus (Sequence Diagram)](Toiminta kuvaus (Sequence Diagram))
+    *[Sijoittelunäkymä (Deployment diagram](Sijoittelunäkymä (Deployment diagram)
+*[Riskiperustainen esi-testaussuunnitelma](Riskiperustainen esi-testaussuunnitelma)
+    *[Tunnistetut riskit ja testikohtee](Tunnistetut riskit ja testikohtee)
+*[Julkaisusuunnitelma ja priorisointi](Julkaisusuunnitelma ja priorisointi)
+    *[Priorisointi](Priorisointi)
 
-* Riskit (Risks)
-* Yleiset vaatimukset (Functional Requirements)
-* Tunnistetut laadulliset /ei-toiminnalliset vaatimukset (Non-Functional Requirements)
-* Käytettävyys
-
-* Käyttöliittymä prototyyppi
-    *    Prototyypin esittely
-    *    Palvelun/ohjelmiston arkkitehtuuri
-    *    Luokkaehdokkaat (Class proposal)
-    *    Luokkamalli (Class Diagram)
-    *    Toiminta kuvaus (Sequence Diagram)
-    *    Sijoittelunäkymä (Deployment diagram
-
-* Riskiperustainen esi-testaussuunnitelma
-    *   Tunnistetut riskit ja testikohtee
-    *  Julkaisusuunnitelma ja priorisointi
-    *   Priorisointi
-
-* Standardit ja lähteet
-* Lähteet
 
 
 ## Johdatus
