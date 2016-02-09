@@ -65,7 +65,7 @@ Pet Capsule
 
 
 ### Sidosryhmät (Stakeholders)
-(https://www.lucidchart.com/publicSegments/view/83c34e30-7a9f-479c-b118-88c9b997600e/image.png)
+[kuva](https://www.lucidchart.com/publicSegments/view/83c34e30-7a9f-479c-b118-88c9b997600e/image.png)
 * https://en.wikipedia.org/wiki/Stakeholder_analysis
 * [Mikä ihmeen sidosryhmä?](https://fi.wikipedia.org/wiki/Sidosryhm%C3%A4)
 * Kuka on kiinnostunut tuotteesta tai kenellä on sanansa sanottavana liittyen tuotteen kehittämiseen ?
