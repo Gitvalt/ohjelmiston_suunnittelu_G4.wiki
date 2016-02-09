@@ -12,7 +12,7 @@ Käyttöönotto:
 
 
 Videopuhelu:
-![Videopuhelu](https://www.lucidchart.com/publicSegments/view/5490e0b3-6bbc-47ba-ac6e-1f3a802cfbd9/image.png)
+![Videopuhelu](https://www.lucidchart.com/publicSegments/view/b5913402-88ee-47f4-af2d-4bc3ff697309/image.png)
 
 Lisälaitteen käyttöönotto:
 ![Lisälaitteen käyttöönotto](https://www.lucidchart.com/publicSegments/view/c1a0338f-57d5-4129-8a57-1d1f2a009846/image.jpeg)
