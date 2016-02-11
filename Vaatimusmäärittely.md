@@ -140,7 +140,11 @@ Esimerkkejä! korvatkaa
 Voi olla toisaalta järkevää luoda oma sivu jokaiselle asiakasprofiileille..
 
   * [Linkki asiakasprofiiliin 1](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/asiakasprofiilien_esimerkit.md)
+
+
   * [Linkki asiakasprofiiliin 2](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/asiakasprofiilien_esimerkit.md)
+
+
   * [Linkki asiakasprofiiliin 3](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/asiakasprofiilien_esimerkit.md)
 
 
@@ -180,19 +184,16 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Asiakaspolku käytöönotto [asiakasprofiili_1] näkökulmasta
 
-* lorem ipsum
-* Blue Print-kuva ?
+![Käyttöönotto](https://www.lucidchart.com/publicSegments/view/e8f54520-0f5a-4878-8604-31f101ff1017/image.jpeg)
 
 
-### Asiakaspolku tuotteen takuukorjaus [asiakasprofiili_2] näkökulmasta
+### Asiakaspolku videopuhelun käyttämisestä [asiakasprofiili_1] näkökulmasta
+![Videopuhelu](https://www.lucidchart.com/publicSegments/view/b5913402-88ee-47f4-af2d-4bc3ff697309/image.png)
 
-* lorem ipsum
-* Blue Print-kuva ?
 
-### Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
+### Asiakaspolku Tuotteen lisäosan käyttöönotto [asiakasprofiili_1] näkökulmasta
 
-* lorem ipsum
-* Blue Print-kuva ?
+![Lisälaitteen käyttöönotto](https://www.lucidchart.com/publicSegments/view/388d10aa-e920-4d42-9d5c-cdd6f1558351/image.jpeg)
 
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
