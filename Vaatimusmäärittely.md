@@ -69,7 +69,7 @@ Kuka omistaa dokumentin?
 
 ## Johdatus
 
-Pet Capsule Oy on startup yritys, jolla on "Pet Capsule Concept" niminen tuote. Tämä dokumentti kertoo meidän visiomme tuotteen toteutuksesta käytännössä.
+Pet Capsule Oy on startup yritys, jolla on "Pet Capsule Concept" niminen tuote.
 
   * Mikä on tämän dokumentin tehtävä? 
   * Mihin se liittyy ? 
@@ -78,7 +78,7 @@ Pet Capsule Oy on startup yritys, jolla on "Pet Capsule Concept" niminen tuote. 
 
 ### Lyhyt tuote/palvelukuvaus/asiakastarina
 
-"Pet Capsule Concept" on tuote, joka olisi käytännössä laatikko asiakkaan lemmikille. Asiakas voisi tuotteen avulla seurata ja pitää yhteyttä lemmikkiinsä tämän ollessa muualla.
+"Pet Capsule Concept" on tuote, joka olisi käytännössä laatikko asiakkaan lemmikille. Asiakas voisi tuotteen avulla seurata ja pitää yhteyttä lemmikkiinsä asiakkaan ollessa muualla. Lemmikin ja laatikon voisi myös viedä erilliseen "hoitokotiin".
 
   * Mitä määritetyltä palvelulta odotetaan? lyhyesti
   * Asiakastarina
