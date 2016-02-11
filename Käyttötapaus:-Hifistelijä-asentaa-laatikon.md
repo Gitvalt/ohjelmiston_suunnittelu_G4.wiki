@@ -1,39 +1,24 @@
 
 ![User_case_kuva](https://www.lucidchart.com/publicSegments/view/ab511df7-6a5e-4147-8884-2dba619e0a2b/image.png)
 
-Käyttötapauskuvaus-pohja
+## Laatikon asentaminen
 
-# Lähde
-
-Tämä wiki-dokumentin runko pohjautuu seuraavaan lähteeseen. 
-
-http://www.jhs-suositukset.fi/web/guest/jhs/recommendations/173
-
-Kiitokset alkuperäisen tekijöille!
-
-
-## KÄYTTÖTAPAUKSEN NIMI esim. Asiakastietojen muutos
-
-Yleiskuvaus	Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. 
-Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
+Käyttötapauksessa kuvataan miten asiakas/asentaja laittaa uuden kaupasta ostetun laitteen käyttövalmiiksi.
 
 ## Kuva
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Edit_an_article.svg/261px-Edit_an_article.svg.png)
 
-Alkuperäinen lähde: wikipedia.org
 
 ###Laatija	Kirjataan laatijan nimi.
 
-  * Päiväys / Versio	Kirjataan laatimispäivä ja versio.
-  * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
-  * Esim. Asiakastietojen käsittelyprosessi.
+  * 11.2.2016, ver. 1.0 
+  * Prosessi kuuluu uuden laatikon käyttöönotto prosessiin
 	
-### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
+### Käyttäjäroolit
 
-  * rooli 1	esim. käsittelijä	Luku- ja kirjoitusoikeudet
-  * rooli 2	esim. toinen järjestelmä	Luku- ja kirjoitusoikeudet
-  * rooli 3	esim. pääkäyttäjä	Kaikki oikeudet
+  * Profiili 1 			Pet Capsule -tuotteen asentaja
+  * Pet Capsule -palvelin	Pet Capsule -yrityksen palvelin
 
 ### Esitiedot/ehdot	
 
