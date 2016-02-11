@@ -10,10 +10,10 @@
 * Eläimille on Pekan sydämessä erityinen paikka ja eläintenarvot kiinnostaa.
 * Arvo: Vegaani 
 
-Ryhmä/segmentti:
+### Ryhmä/segmentti:
 
 Pet Capsule -käyttäjä.
-Välineet ja vehkeet:
+### Välineet ja vehkeet:
 Tietokone ja web-kamera
 
 Suosittelee ja käyttää Pet capsule tuotteita
