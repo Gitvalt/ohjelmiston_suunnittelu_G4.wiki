@@ -90,9 +90,6 @@ Ryhmä G4
 
 ### Aikataulu
 
-  * Mitä alustavasti tullaan tekemään ja milloin ?
-  * Kannattaa viedä osaksi projektisuunnitelmaa ?
-
 | Etappi | Alkaa | Loppuu | | | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|
 | Profiiliasiakastapaamiset | 1.2.2017 | 12.2.2017 |  | P3 |
@@ -125,22 +122,10 @@ Tunnistetut asiakasprofiilit
 
 ## Asiakasprofiilit (Customer Profiles)
 
-  * Asiakas 1, Tero Terävä, 25, Hifistelijä, asuinpaikka tuntematon
-  * Asiakas 2, Pekka Routa, 56, työtön, asuinpaikka tuntematon
-  * Asiakas 3, Santtu Tanttu, 30, mahdollinen Pet Capsule -hoitokodinyrittäjä, asuinpaikka tuntematon
-  * Asiakas 4, Marjatta Kaneli, 73, Eläkeläinen, asuinpaikka tuntematon
-
-Voi olla toisaalta järkevää luoda oma sivu jokaiselle asiakasprofiileille..
-
-  * [Linkki asiakasprofiiliin 1](Profiili 1)
-
-
-  * [Linkki asiakasprofiiliin 2](Profiili 2)
-
-
-  * [Linkki asiakasprofiiliin 3](Profiili 3)
-
-* [Linkki asiakasprofiiliin 4](Profiili 4)
+  * [Profiili 1](Profiili 1), Tero Terävä, 25, Hifistelijä
+  * [Profiili 2](Profiili 2), Pekka Routa, 50, työtön
+  * [Profiili 3](Profiili 3), Santtu Tanttu, 30, mahdollinen Pet Capsule -hoitokodinyrittäjä
+  * [Profiili 4](Profiili 4), Marjatta Kaneli, 73, Eläkeläinen
 
 
 ## Sidosryhmäkartta (Stakeholder map)
