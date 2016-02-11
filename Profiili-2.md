@@ -4,7 +4,9 @@
     Pekka Routa
     Pekka on 50-vuotias työtön.
 
-    Pekka valmistui 80-luvun alkupuolella autonasentajaksi. Töissä Pekka kävi kaverinsa autohuoltamolla vuosien 1988 ja 1989 välillä. Sen jälkeen on ollut vähän hiljaisempaa.
+    Pekka valmistui 80-luvun alkupuolella autonasentajaksi. 
+Töissä Pekka kävi kaverinsa autohuoltamolla vuosien 1988 ja 1989 välillä. 
+Sen jälkeen on ollut vähän hiljaisempaa.
 Eläimille on Pekan sydämessä erityinen paikka ja eläintenarvot kiinnostaa.
     Arvo: Vegaani 
 
