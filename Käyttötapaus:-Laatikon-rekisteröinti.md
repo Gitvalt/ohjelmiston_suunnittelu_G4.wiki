@@ -1,39 +1,21 @@
 
+## Laatikon rekisteröinti palvelimelle
 
-
-Käyttötapauskuvaus-pohja
-
-# Lähde
-
-Tämä wiki-dokumentin runko pohjautuu seuraavaan lähteeseen. 
-
-http://www.jhs-suositukset.fi/web/guest/jhs/recommendations/173
-
-Kiitokset alkuperäisen tekijöille!
-
-
-## KÄYTTÖTAPAUKSEN NIMI esim. Asiakastietojen muutos
-
-Yleiskuvaus	Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. 
-Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
+Käyttötapaus, jossa käyttäjä liittää Pet Capsule - ohjelmiston avulla uuden laatikon heidän tililleen. Käyttötapaus kuvaa miten ohjelmisto ottaa yhteyden Pet Capsulen palvelimelle, jossa varmistetaan ettei laatikko ole jo liitettynä tiliin ja että käyttäjätunnus on saatavilla.
 
 ## Kuva
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Edit_an_article.svg/261px-Edit_an_article.svg.png)
-
-Alkuperäinen lähde: wikipedia.org
+![Laatikon rekisteröinti](https://www.lucidchart.com/publicSegments/view/aefbe2e4-534c-4007-b033-c08a0b2c5fc5/image.png)
 
 ###Laatija	Kirjataan laatijan nimi.
 
-  * Päiväys / Versio	Kirjataan laatimispäivä ja versio.
-  * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
-  * Esim. Asiakastietojen käsittelyprosessi.
+  * 11.2.2016, ver 1.0
+  * Käyttötapaus kuuluu uuden laatikon käyttöönotto prosessiin
 	
 ### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
 
-  * rooli 1	esim. käsittelijä	Luku- ja kirjoitusoikeudet
-  * rooli 2	esim. toinen järjestelmä	Luku- ja kirjoitusoikeudet
-  * rooli 3	esim. pääkäyttäjä	Kaikki oikeudet
+  * Asentaja
+  * Pet Capsule -palvelin
 
 ### Esitiedot/ehdot	
 
