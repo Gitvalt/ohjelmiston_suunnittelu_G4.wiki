@@ -4,17 +4,13 @@ Käyttää Pet Capsule tuotteita
 
 
   * Marjatta Kaneli
-  * Marjatta on 73 vuotias eläkeläinen.
-  * Marjatta siirtyään elääkkelle hän aloitti uuden harrastuksen. 
-
-
-  * Arvo: Uskalikot, vaikuttajat
+  * Marjatta on 73-vuotias eläkeläinen.
+  * Marjatalla on kissa. Marjatta osallistuu monenlaiseen toimintaan muiden eläkeläisten kanssa, kuten mm. bingo. Marjatta on aina hyvin huolissaan kissastaan kun hän ei ole itse paikalla.
 
 
 ### Ryhmä/segmentti:
 
-Mahdollinen Pet Capsule -hoitokotiyrittäjä.
+Mahdollinen Pet Capsule -käyttäjä/asiakas.
 
 ### Välineet ja vehkeet:
 
-Santulla on vuokrattuna hyvät tilat Pet Capsule -boxien säilyttämiseen ja lemmikkien hoitoon. 
