@@ -6,7 +6,7 @@
 
 * Pekka valmistui 80-luvun alkupuolella autonasentajaksi. 
 * Töissä Pekka kävi kaverinsa autohuoltamolla vuosien 1988 ja 1989 välillä. 
-* Sen jälkeen on ollut vähän hiljaisempaa.
+  Sen jälkeen on ollut vähän hiljaisempaa.
 * Eläimille on Pekan sydämessä erityinen paikka ja eläintenarvot kiinnostaa.
 * Arvo: Vegaani 
 
