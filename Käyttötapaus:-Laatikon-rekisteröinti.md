@@ -9,6 +9,7 @@ Käyttötapaus, jossa käyttäjä liittää Pet Capsule - ohjelmiston avulla uud
 
 ###Laatija	Kirjataan laatijan nimi.
 
+  * Valtteri Seuranen
   * 11.2.2016, ver 1.0
   * Käyttötapaus kuuluu uuden laatikon käyttöönotto prosessiin
 	
