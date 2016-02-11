@@ -190,16 +190,16 @@ ohjelmiston osa-alueita/lohkoja?
 
   * Tarkennetaan kuvausta tehtävän mukaisesti ?
 
-### Asiakaspolku käytöönotto [asiakasprofiili_1] näkökulmasta
+### Asiakaspolku käytöönotto [asiakasprofiili_1](Profiili 1) näkökulmasta
 
 ![Käyttöönotto](https://www.lucidchart.com/publicSegments/view/e8f54520-0f5a-4878-8604-31f101ff1017/image.jpeg)
 
 
-### Asiakaspolku videopuhelun käyttämisestä [asiakasprofiili_1] näkökulmasta
+### Asiakaspolku videopuhelun käyttämisestä [asiakasprofiili_1](Profiili 1) näkökulmasta
 ![Videopuhelu](https://www.lucidchart.com/publicSegments/view/b5913402-88ee-47f4-af2d-4bc3ff697309/image.png)
 
 
-### Asiakaspolku Tuotteen lisäosan käyttöönotto [asiakasprofiili_1] näkökulmasta
+### Asiakaspolku Tuotteen lisäosan käyttöönotto [asiakasprofiili_1](Profiili 1) näkökulmasta
 
 ![Lisälaitteen käyttöönotto](https://www.lucidchart.com/publicSegments/view/388d10aa-e920-4d42-9d5c-cdd6f1558351/image.jpeg)
 
