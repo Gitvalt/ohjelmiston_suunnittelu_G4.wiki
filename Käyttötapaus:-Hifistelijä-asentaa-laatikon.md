@@ -1,19 +1,18 @@
 
-![User_case_kuva](https://www.lucidchart.com/publicSegments/view/ab511df7-6a5e-4147-8884-2dba619e0a2b/image.png)
-
 ## Laatikon asentaminen
 
 Käyttötapauksessa kuvataan miten asiakas/asentaja laittaa uuden kaupasta ostetun laitteen käyttövalmiiksi.
 
 ## Kuva
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Edit_an_article.svg/261px-Edit_an_article.svg.png)
+
+![User_case_kuva](https://www.lucidchart.com/publicSegments/view/ab511df7-6a5e-4147-8884-2dba619e0a2b/image.png)
 
 
 ###Laatija	Kirjataan laatijan nimi.
 
   * 11.2.2016, ver. 1.0 
-  * Prosessi kuuluu uuden laatikon käyttöönotto prosessiin
+  * Käyttötapaus kuuluu uuden laatikon käyttöönotto prosessiin
 	
 ### Käyttäjäroolit
 
