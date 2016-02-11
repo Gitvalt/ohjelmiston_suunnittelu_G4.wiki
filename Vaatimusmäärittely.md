@@ -176,6 +176,9 @@ ohjelmiston osa-alueita/lohkoja?
 ![Lisälaitteen käyttöönotto](https://www.lucidchart.com/publicSegments/view/388d10aa-e920-4d42-9d5c-cdd6f1558351/image.jpeg)
 
 
+### Valvonta
+![](https://www.lucidchart.com/publicSegments/view/a910364a-2e86-4d5a-92fa-d87867b9f638/image.png)
+
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 
   * Kirjataan tärkeimmät ominaisuudet
