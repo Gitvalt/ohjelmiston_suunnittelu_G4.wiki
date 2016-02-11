@@ -125,10 +125,8 @@ Tunnistetut asiakasprofiilit
 
 ## Asiakasprofiilit (Customer Profiles)
 
-Esimerkkejä! korvatkaa
-
   * Asiakas 1, Tero Terävä, 25, Hifistelijä, asuinpaikka tuntematon
-  * Asiakas 2, Pekka Routa, 50, työtön, asuinpaikka tuntematon
+  * Asiakas 2, Pekka Routa, 56, työtön, asuinpaikka tuntematon
   * Asiakas 3, Santtu Tanttu, 30, mahdollinen Pet Capsule -hoitokodinyrittäjä, asuinpaikka tuntematon
   * Asiakas 4, Marjatta Kaneli, 73, Eläkeläinen, asuinpaikka tuntematon
 
