@@ -189,28 +189,11 @@ ohjelmiston osa-alueita/lohkoja?
   * UI-Näkymä ?
   * Testauksessa huomioitavaa
 
-### Ominaisuus 2
+### 1.	Laatikon videopuhelu
+### 2.  Laatikon tämänhetkisen tilan tutkiminen
+### 3.  Lemmikin etäruokinta automaatti
+### 4.  Lemmikin valvonta
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Testauksessa huomioitavaa
-
-### Ominaisuus 3
-
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
-
-### Ominaisuus 4
-
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
 
 ## Käyttötapaukset
 
