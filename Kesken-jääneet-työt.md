@@ -23,7 +23,8 @@
 2. Capsule tuotteen videopuhelu toiminnon käyttö
 ![Videopuhelu](https://www.lucidchart.com/publicSegments/view/b5913402-88ee-47f4-af2d-4bc3ff697309/image.png)
 
-[Use Case 1](https://www.lucidchart.com/publicSegments/view/75bb9cea-2f2b-4334-8436-994a8d59af09/image.png)
+![Use Case 1a](https://www.lucidchart.com/publicSegments/view/75bb9cea-2f2b-4334-8436-994a8d59af09/image.png)
+![Use Case 1b](https://www.lucidchart.com/publicSegments/view/b9dc4982-1d52-4ec0-b50c-b1375e2d4da8/image.png)
 
 3. Lisälaitteen yhdistäminen Pet Capsule -tuotteeseen
 ![Lisälaitteen käyttöönotto](https://www.lucidchart.com/publicSegments/view/388d10aa-e920-4d42-9d5c-cdd6f1558351/image.jpeg)
