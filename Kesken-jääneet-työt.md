@@ -3,6 +3,10 @@
 1. Capsule tuotteen osto ja käyttöönotto
 ![Käyttöönotto](https://www.lucidchart.com/publicSegments/view/e8f54520-0f5a-4878-8604-31f101ff1017/image.jpeg)
 
+- Use Case 1
+[Use case 1](https://www.lucidchart.com/publicSegments/view/ab511df7-6a5e-4147-8884-2dba619e0a2b/image.png)
+
+
 2. Capsule tuotteen videopuhelu toiminnon käyttö
 ![Videopuhelu](https://www.lucidchart.com/publicSegments/view/b5913402-88ee-47f4-af2d-4bc3ff697309/image.png)
 
