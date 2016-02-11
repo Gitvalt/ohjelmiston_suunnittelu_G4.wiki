@@ -20,16 +20,20 @@ Käyttötapaus, jossa käyttäjä liittää Pet Capsule - ohjelmiston avulla uud
 
 ### Esitiedot/ehdot	
 
+  * Käyttäjällä on oltava tietokone, jolla on internet yhteys.
+  * Tietokoneella on oltava mahdollista luoda yhteys Pet Capsule-palvelimen kanssa.
+  * Käyttäjällä on oltava käyttäjätunnus Pet Capsule-ohjelmistoon.
+  * Laatikko ei saa olla jo liitettynä toiseen tiliin.
+
   * Kuvataan käyttötapauksen esiehdot, kuten esim. mitä järjestelmä tietää, mitä tietoja järjestelmä tarvitsee, mitä pitää olla tehtynä, mitä käyttötapaus olettaa, missä tilassa järjestelmä on, jotta käyttötapaus voidaan suorittaa. 	
   * Esim. Käsittelijä on kirjautunut järjestelmään omilla tunnuksillaan. Käsittelijä on syöttänyt asiakasnumeron järjestelmään. Järjestelmä on hakenut asiakkaan tiedot asiakastietokannasta ja avannut ne käsittelijälle.
 
 ### Käyttötapauksen kuvaus
 
-  * 1	Esim. Käsittelijä syöttää ja tallentaa asiakkaan uudet osoitetiedot järjestelmään.
-  * 2	Esim. Järjestelmä tarkistaa osoitetietojen oikeellisuuden (muodollinen tarkistus).
-  * 3	Esim.Järjestelmä hakee yleisrekisterijärjestelmästä (esim VTJ) asiakkaan osoitetiedot. Järjestelmä vertailee osoitetietoja.
-(P1)
-  * 4	Esim. Järjestelmä tallentaa hyväksytyt osoitetiedot kantaan ja ilmoittaa käyttäjälle tietojen tallennuksen onnistumisesta.
+  * 1	Käyttäjä asentaa Pet Capsule -ohjelmiston tietokoneelle
+  * 2	Käyttäjä luo käyttäjätunnukset ohjelmiston avulla.
+  * 3	Palvelin lisää uuden käyttäjän palvelimen tietojärjestelmään.
+  * 4	Käyttäjä liittää laatikon luomaansa käyttäjätunnukseen käyttämällä laatikon mukana tullutta koodia.
   * 5	
 
 ### Poikkeukset
