@@ -23,20 +23,28 @@ Käyttötapauksessa kuvataan miten asiakas/asentaja laittaa uuden kaupasta ostet
 ### Esitiedot/ehdot	
 
   * Kuvataan käyttötapauksen esiehdot, kuten esim. mitä järjestelmä tietää, mitä tietoja järjestelmä tarvitsee, mitä pitää olla tehtynä, mitä käyttötapaus olettaa, missä tilassa järjestelmä on, jotta käyttötapaus voidaan suorittaa. 	
-  * Esim. Käsittelijä on kirjautunut järjestelmään omilla tunnuksillaan. Käsittelijä on syöttänyt asiakasnumeron järjestelmään. Järjestelmä on hakenut asiakkaan tiedot asiakastietokannasta ja avannut ne käsittelijälle.
+
+* Palvelimen on oltava tavoitettavissa
+* Asentajalla/käyttäjällä on oltava tietokone, jolla on yhteys verkkoon.
+* Rekisteröintiin tarvitaan käyttäjätunnus, salasana, sähköposti.
+* Laatikon laitekohtainen koodi (QR tai pitkä lista).
+
 
 ### Käyttötapauksen kuvaus
-
-  * 1	Esim. Käsittelijä syöttää ja tallentaa asiakkaan uudet osoitetiedot järjestelmään.
-  * 2	Esim. Järjestelmä tarkistaa osoitetietojen oikeellisuuden (muodollinen tarkistus).
-  * 3	Esim.Järjestelmä hakee yleisrekisterijärjestelmästä (esim VTJ) asiakkaan osoitetiedot. Järjestelmä vertailee osoitetietoja.
-(P1)
-  * 4	Esim. Järjestelmä tallentaa hyväksytyt osoitetiedot kantaan ja ilmoittaa käyttäjälle tietojen tallennuksen onnistumisesta.
-  * 5	
+	
+  * 1   Asentaja yhdistää virran laatikkoon ja tietokoneen avulla ottaa yhteyden laatikkoon käyttäen laatikon 	oletusasetuksia.
+  * 2	Asentaja lataa ja asentaa Pet Capsule -laatikonhallintaohjelmiston tietokoneelle.
+  * 3   Asentaja luo käyttäjätunnuksen Pet Capsule -ohjelmalla/verkkosivulla.
+  * P1
+  * 4	Asentaja yhdistää laatikon käyttäjätunnukseen käyttäen laatikossa olevaa koodia.
+  * 5	Laatikko liitetään käyttäjätunnukseen Pet Capsule-palvelimella.
+  * 6   Laatikko ilmestyy asiakkaan Pet Capsule -ohjelmistoon.
 
 ### Poikkeukset
  
    * P1	
+Käyttäjätunnus on jo olemassa
+
 
 Esim. P1 Järjestelmä ilmoittaa käyttäjälle, että tiedoissa on eroja. Järjestelmä näyttää käyttäjän syöttämät ja yleisrekisterijärjestelmästä saadut tiedot rinnakkain käsittelijän ruudulla.
 HUOM! Poikkeukset numeroidaan ja kukin sijoitetaan omaan ”lokeroon” ”, jotta niihin voidaan viitata tekstikuvauksesta.(Esim. P1) 
@@ -54,7 +62,7 @@ Esim. Asiakastietojen haku perustietorekisteristä ei saa kestää yli 25sek.
 v2	
 v3	
 
-### Käyttötiheys	Kuvataan, kuinka usein käyttötapausta suoritetaan..
+### Käyttötiheys    Kuvataan, kuinka usein käyttötapausta suoritetaan..
 
 Esim. Muutoksia tehdään n.100/päivässä
 
