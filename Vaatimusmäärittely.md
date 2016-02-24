@@ -101,8 +101,8 @@ Ryhmä G4
 
 
 ### Sidosryhmät (Stakeholders)
-[kuva](https://www.lucidchart.com/publicSegments/view/1bd0326b-215b-4290-922f-f51c6535cdc9/image.jpeg)
-
+<img src="https://www.lucidchart.com/publicSegments/view/1bd0326b-215b-4290-922f-f51c6535cdc9/image.jpeg" width="500"
+height="500"/>
 Tunnistetut asiakasprofiilit 
 
 ## Asiakasprofiilit (Customer Profiles)
