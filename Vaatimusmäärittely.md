@@ -102,7 +102,7 @@ Ryhmä G4
 
 ### Sidosryhmät (Stakeholders)
 <img src="https://www.lucidchart.com/publicSegments/view/1bd0326b-215b-4290-922f-f51c6535cdc9/image.jpeg" width="500"
-height="500"/>
+height="700"/>
 
 
 ## Asiakasprofiilit (Customer Profiles)
