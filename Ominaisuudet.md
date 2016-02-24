@@ -15,7 +15,9 @@
 ### 2.  Laatikon tämänhetkisen tilan tutkiminen
 ### 3.  Lemmikin etäruokinta automaatti
 ### 4.  Lemmikin valvonta
-
+### 5.  Lisälaitteiden liittäminen ja hallinta
+### 6.  Hoitopisteiden palveluiden luominen ja tarjoaminen asiakkaalle sovelluksen avulla
+### 7.  
 --
 
 ### Internet-yhteys
