@@ -1,11 +1,15 @@
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 
+***
+
 ### Ominaisuus 1
 
   * Kuvaus
   * Ominaisuuteen liittyvät vaatimukset ?
   * UI-Näkymä ?
   * Testauksessa huomioitavaa
+
+***
 
 ### 1.	Laatikon videopuhelu
 ### 2.  Laatikon tämänhetkisen tilan tutkiminen
