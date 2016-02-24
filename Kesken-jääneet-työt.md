@@ -8,7 +8,7 @@
 
 - Use Case 1
 
-![Use case 1](https://www.lucidchart.com/publicSegments/view/ab511df7-6a5e-4147-8884-2dba619e0a2b/image.png)
+![Use case 1](https://www.lucidchart.com/publicSegments/view/aefbe2e4-534c-4007-b033-c08a0b2c5fc5/image.png)
 
 ***
 
