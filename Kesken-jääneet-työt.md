@@ -1,4 +1,4 @@
-* 2 kpl user case tiedostojen kirjoittamista (linkki [ TT0S0100-software-desing-and-testing/kayttotapauskuvauksen-pohja.md ](user case pohja)
+* 2 kpl user case tiedostojen kirjoittamista
 * Ominaisuudet
 
 1. Capsule tuotteen osto ja käyttöönotto
