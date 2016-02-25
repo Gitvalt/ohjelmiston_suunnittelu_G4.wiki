@@ -5,7 +5,7 @@
 
 ### Kuvaus
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
+Pet Capsule asiakas voi tarkkailla esimerkiksi vuokraamansa tai ostamansa Pet Capsulen lämpötilaa, ilman kostetutta tai eläimen aktiivisuutta netin kautta etänä. Asiakas voi siis seurata helposti miten lemmikillä menee, vaikka toiselta puolelta maapalloa.
 
 
 ### Käyttötapaukset (Use Cases)
@@ -29,6 +29,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
+* Käyttäjä pystyy ottamaan etäyhteyden Pet Capsuleen netin kautta.
 * Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
 * Tervehdysviesti on pääkäyttäjän muokattavissa
 
