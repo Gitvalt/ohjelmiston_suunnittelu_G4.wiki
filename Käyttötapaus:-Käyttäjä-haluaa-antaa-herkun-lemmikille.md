@@ -4,7 +4,7 @@ Käyttäjä luo yhteyden "pet capsule"-tuotteeseen. Käyttäjä antaa lemmikille
 
 ## Kuva
 
-![Use Case 1a](-)
+![Use Case 1a](https://www.lucidchart.com/publicSegments/view/c020bf4c-5c9f-4c4c-abe7-924d2e459d3c/image.png)
 
 
 ###Laatija	Kirjataan laatijan nimi.
@@ -27,9 +27,10 @@ Käyttäjä luo yhteyden "pet capsule"-tuotteeseen. Käyttäjä antaa lemmikille
 
   * 1	Käyttäjä käynnistää "Pet Capsule"-ohjelmiston.
   * 2	Ohjelmasta käyttäjä valitsee etäruokinta-automaatti valikon.
-  * 3   Käyttäjä valitsee laatikon, josta näkyy säiliön tila (tyhjä?).
-  * 4	Käyttäjä määrittelee ruuan/herkun määrän ja suorittaa toiminnon.
-  * 5   Ohjelmisto vapauttaa ruaan/herkun valituilla asetuksilla.
+  * 3   Käyttäjä valitsee laatikon.
+  * 4   Ohjelmisto tarkistaa säiiön tilan. P1 P2
+  * 5	Käyttäjä määrittelee ruuan/herkun määrän ja suorittaa toiminnon.
+  * 6   Ohjelmisto vapauttaa ruaan/herkun valituilla asetuksilla.
 
 
 ### Poikkeukset
@@ -37,6 +38,10 @@ Käyttäjä luo yhteyden "pet capsule"-tuotteeseen. Käyttäjä antaa lemmikille
    * P1	
        *  Ohjelmisto ei pysty saamaan yhteyttä laatikolle.
        *  Ohjelma ilmoittaa käyttäjälle ettei laatikkoon saatu yhteyttä.
+
+   * P2
+       *  Säiliössä ei ole ruokaa/herkkuja
+       *  Ohjelma ilmoittaa käyttäjälle että säiliö on tyhjä.
 
 ### Lopputulos	
 
