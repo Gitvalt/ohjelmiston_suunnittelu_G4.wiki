@@ -143,13 +143,15 @@ height="500"/>
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 
 ### 1.	Laatikon videopuhelu
-* Väh. 480p kamera
-* Mikrofoni
-* Kaiutin
+  * Väh. 480p kamera
+  * Mikrofoni
+  * Kaiutin
+
 ### 2.  Laatikon tämänhetkisen tilan tutkiminen
 ### 3.  Lemmikin etäruokinta automaatti
-* Säiliö
-* Annostelija
+  * Säiliö
+  * Annostelija
+
 ### 4.  Lemmikin valvonta
 
 ## Käyttötapaukset
