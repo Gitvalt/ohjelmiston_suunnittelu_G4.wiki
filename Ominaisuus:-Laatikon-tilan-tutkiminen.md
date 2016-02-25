@@ -26,7 +26,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Käyttöliittymänäkymä/mock
 
-<Lisää kuva>
+`Lisää kuva`
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
