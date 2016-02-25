@@ -5,7 +5,7 @@
 
 ### Kuvaus
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
+Ominaisuus, jonka avulla käyttäjä pystyy tutkimaan laatikon nykyisen tilan (esim. onko verkossa, mihinkä käyttäjätilliin laatikko on yhdistetty, lemmikin tiedot ja esim. ruokatottumukset ja hoito-ohjeet.)
 
 
 ### Käyttötapaukset (Use Cases)
@@ -21,10 +21,12 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 * _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
 * _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
 #3
+* Käyttäjä haluaa, että hän pystyy näkemään etäältä hänen käyttäjätiliinsä yhdistettyjen laatikoiden tilan.
+* 
 
 ### Käyttöliittymänäkymä/mock
 
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
+<Lisää kuva>
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
