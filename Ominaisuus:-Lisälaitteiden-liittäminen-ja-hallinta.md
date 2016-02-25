@@ -6,6 +6,7 @@
 ### Kuvaus
 
 Laatikkoon voidaan liittää eri lisälaitteita käyttäjän toiveiden mukaisesti. 
+Lisälaiteen hallinta voidaan liittää osaksi alkuperäistä ohjelmistoa.
 
 ### Käyttötapaukset (Use Cases)
 
@@ -31,18 +32,17 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
 * 
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+* Lisäosan koon on noudatettava standardia ZZZ123.1
+* Lisäosan ohjelmiston on toteutettava pääohjelmiston rajapinta API001
 
 
 ### Testauksessa huomioitavaa:
 
 * Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-* 
 
 
 ### Aikataulu/Roadmap
