@@ -2,35 +2,35 @@
 
 ## Videopuhelun muodostaminen Pet capsule-laatikkoon
 
-Käyttäjä luo yhteyden "pet capsule"-tuotteeseen. Käyttäjä luo videoyhteyden tietokoneella olevan ohjelmiston avulla
-yhdistäen verkkon avulla tuotteeseen.
+Käyttäjä luo yhteyden "pet capsule"-tuotteeseen. Käyttäjä luo videoyhteyden tietokoneella olevan ohjelmiston avulla.
+
 
 ## Kuva
 
 ![Use Case 1a](https://www.lucidchart.com/publicSegments/view/75bb9cea-2f2b-4334-8436-994a8d59af09/image.png)
 
-Alkuperäinen lähde: wikipedia.org
 
 ###Laatija	Kirjataan laatijan nimi.
 
-  * Päiväys / Versio	Kirjataan laatimispäivä ja versio.
-  * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
-  * Esim. Asiakastietojen käsittelyprosessi.
+  * 25.2.2015
+  * Kuuluu videopuhelun muodostamisprosessiin
 	
-### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
+### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	           Roolin oikeudet
 
-  * rooli 1	esim. käsittelijä	Luku- ja kirjoitusoikeudet
-  * rooli 2	esim. toinen järjestelmä	Luku- ja kirjoitusoikeudet
-  * rooli 3	esim. pääkäyttäjä	Kaikki oikeudet
+  * Käyttäjä	                esim. käsittelijä	        
+  * Pet capsule-laatikko	esim. toinen järjestelmä	
+  * Pet Capusle-palvelin	esim. pääkäyttäjä	        
 
 ### Esitiedot/ehdot	
 
-  * Kuvataan käyttötapauksen esiehdot, kuten esim. mitä järjestelmä tietää, mitä tietoja järjestelmä tarvitsee, mitä pitää olla tehtynä, mitä käyttötapaus olettaa, missä tilassa järjestelmä on, jotta käyttötapaus voidaan suorittaa. 	
-  * Esim. Käsittelijä on kirjautunut järjestelmään omilla tunnuksillaan. Käsittelijä on syöttänyt asiakasnumeron järjestelmään. Järjestelmä on hakenut asiakkaan tiedot asiakastietokannasta ja avannut ne käsittelijälle.
+  * Käyttäjällä on oltava "Pet Capsule" -ohjelmisto asennettuna tietokoneelle.
+  * Laatikko täytyy olla asennettuna ja liitettynä käyttäjän "Pet Capsule" -tiliin.
+  * Laatikko on oltava päällä ja yhdistettynä verkkoon.
+  
 
 ### Käyttötapauksen kuvaus
 
-  * 1	Esim. Käsittelijä syöttää ja tallentaa asiakkaan uudet osoitetiedot järjestelmään.
+  * 1	K
   * 2	Esim. Järjestelmä tarkistaa osoitetietojen oikeellisuuden (muodollinen tarkistus).
   * 3	Esim.Järjestelmä hakee yleisrekisterijärjestelmästä (esim VTJ) asiakkaan osoitetiedot. Järjestelmä vertailee osoitetietoja.
 (P1)
