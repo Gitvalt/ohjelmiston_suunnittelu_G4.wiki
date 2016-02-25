@@ -32,30 +32,25 @@ Käyttötapauksessa kuvataan miten asiakas/asentaja laittaa uuden kaupasta ostet
 ### Käyttötapauksen kuvaus
 	
   * 1   Asentaja yhdistää virran laatikkoon ja tietokoneen avulla ottaa yhteyden laatikkoon käyttäen laatikon 	oletusasetuksia.
-  * 2	Asentaja lataa ja asentaa Pet Capsule -laatikonhallintaohjelmiston tietokoneelle.
-  * 3   Asentaja luo käyttäjätunnuksen Pet Capsule -ohjelmalla/verkkosivulla.
+  * 2   Asentaja määrittelee laatikolle sopivat verkkoasetukset.
+  * 3	Asentaja lataa ja asentaa Pet Capsule -laatikonhallintaohjelmiston tietokoneelle.
+  * 4   Asentaja luo käyttäjätunnuksen Pet Capsule -ohjelmalla/verkkosivulla.
   * P1
-  * 4	Asentaja yhdistää laatikon käyttäjätunnukseen käyttäen laatikossa olevaa koodia.
-  * 5	Laatikko liitetään käyttäjätunnukseen Pet Capsule-palvelimella.
-  * 6   Laatikko ilmestyy asiakkaan Pet Capsule -ohjelmistoon.
+  * 5	Asentaja yhdistää laatikon käyttäjätunnukseen käyttäen laatikossa olevaa koodia.
+  * 6	Laatikko liitetään käyttäjätunnukseen Pet Capsule-palvelimella.
+  * 7   Laatikko ilmestyy asiakkaan Pet Capsule -ohjelmistoon.
 
 ### Poikkeukset
  
    * P1	
 Käyttäjätunnus on jo olemassa
-
-  * P2	
 	
 ### Lopputulos	
 
-Kuvataan mikä on käyttötapauksen lopputulos. Esim. Asiakkaan tietoja on päivitetty. Tiedot on tallennettu tietokantaan. Asiakkaalle on lähetetty vahvistus tietojen päivittämisestä.
-Muut vaatimukset v1	Kuvataan mitä muita vaatimuksia käyttötapaukselle asetetaan toiminnallisten vaatimusten lisäksi.
-Esim. Asiakastietojen haku perustietorekisteristä ei saa kestää yli 25sek.
-v2	
-v3	
+Asiakas on luonut itselleen käyttäjätunnuksen "Pet capsule"- ohjelmistolle, jonka avulla laatikon käyttö on mahdollista. Laatikko on 
 
 ### Käyttötiheys    Kuvataan, kuinka usein käyttötapausta suoritetaan..
 
-Esim. Muutoksia tehdään n.100/päivässä
+Käyttötapaus suoritetaan jokaisen uuden "Pet Capsule" -laatikon asennuksen ja käyttöönoton yhteydessä.
 
-### Muuta	Kuvataan muita käyttötapaukseen liittyviä oleellisia tietoja, kuten avoimia asioita, viittauksia käytettäviin koodistoihin jne.
+### Muuta	
