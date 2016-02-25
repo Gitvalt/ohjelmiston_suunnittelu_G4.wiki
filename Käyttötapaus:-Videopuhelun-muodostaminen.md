@@ -7,7 +7,7 @@ yhdistäen verkkon avulla tuotteeseen.
 
 ## Kuva
 
-![Use Case 2](https://www.lucidchart.com/publicSegments/view/ab511df7-6a5e-4147-8884-2dba619e0a2b/image.png)
+![Use Case 1a](https://www.lucidchart.com/publicSegments/view/75bb9cea-2f2b-4334-8436-994a8d59af09/image.png)
 
 Alkuperäinen lähde: wikipedia.org
 
