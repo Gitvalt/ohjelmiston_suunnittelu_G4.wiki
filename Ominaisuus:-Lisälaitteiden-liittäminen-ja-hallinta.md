@@ -13,6 +13,7 @@ Lisälaiteen hallinta voidaan liittää osaksi alkuperäistä ohjelmistoa.
 * Käyttäjänä haluan viihdyttää lemmikkiäni etänä ohjattavan lelu -lisäosan avulla, jotta lemmikillä ei olisi tylsää.
 * Käyttäjänä haluan paremman laatuisen videopuhelun, koska standardi on liian huono.
 * Käyttäjänä haluan pystyä antamaan erilaisia herkkuja lemmikilleni, mutta säiliöitä on vain yksi.
+* Käyttäjänä haluan laatikkoon lämpölampun, koska lemmikkini on käärme.
 
 ### Käyttöliittymänäkymä/mock
 
