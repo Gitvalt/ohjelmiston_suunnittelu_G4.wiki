@@ -10,9 +10,8 @@ Ominaisuus, jonka avulla käyttäjä pystyy helposti ruokkimaan lemmikkinsä et�
 ##Käyttötapaukset (Use Cases)
 ##Alustavat käyttäjätarinat (User Storys)
 
-* Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon
-* Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa! #3
-* Käyttäjä haluaa, että hän pystyy näkemään etäältä hänen käyttäjätiliinsä yhdistettyjen laatikoiden tilan.
+* Käyttäjänä haluan, että pystyn jatkuvasti tarkistamaan onko kisullani tarpeeksi raikasta vettä
+* Käyttäjä haluaa, että hän pystyy automaattisesti asettamaan ruokinta ajan, ettei koira vaan jää ilman ruokaa, jos vaikka lomalla tulisi jotain ettei pääsisi puhelimelle antamaan ruokaa.
 
 ##Käyttöliittymänäkymä/mock
 
