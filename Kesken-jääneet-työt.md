@@ -1,6 +1,3 @@
-* 2 kpl user case tiedostojen kirjoittamista
-* Ominaisuudet
-
 1. Capsule tuotteen osto ja käyttöönotto
 ![Käyttöönotto](https://www.lucidchart.com/publicSegments/view/e8f54520-0f5a-4878-8604-31f101ff1017/image.jpeg)
 
