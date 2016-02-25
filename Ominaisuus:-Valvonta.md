@@ -1,6 +1,6 @@
-# Ominaisuus XXXXXXX
+# Ominaisuus Valvonta
 
-* Ominaisuuden vastuuhenkilö: Marko Polo
+* Ominaisuuden vastuuhenkilö: Sami Hotari
 * Status (Ehdotus/Hyväksytty/Hylätty)
 
 ### Kuvaus
