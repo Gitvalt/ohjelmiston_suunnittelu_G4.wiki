@@ -177,8 +177,25 @@ height="500"/>
    * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
 
 ## Riskit  (Risks)
+| VaatimusID | Kuvaus | Tyyppi |Osa-alue | Vastuullinen | Prioriteetti |
+|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| RISK001 | - | - | - | - | - |
+| RISK002 | - | - | - | - | - |
+| RISK003 | - | - | - | - | - |
+
 ## Yleiset vaatimukset (Functional Requirements)
+| VaatimusID | Kuvaus | Tyyppi |Osa-alue | Vastuullinen | Prioriteetti |
+|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| VAT0001 | - | - | - | - | - |
+| VAT0002 | - | - | - | - | - |
+| VAT0003 | - | - | - | - | - |
+
 ## Tunnistetut toiminnnalliset vaatimukset (Functional Requirements)
+| VaatimusID | Kuvaus | Tyyppi |Osa-alue | Vastuullinen | Prioriteetti |
+|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| VAL0001 | - | - | - | - | - |
+| VAL0002 | - | - | - | - | - |
+| VA0L003 | - | - | - | - | - |
 
 ## Tunnistetut laadulliset /ei-toiminnalliset vaatimukset (Non-Functional Requirements)
 
