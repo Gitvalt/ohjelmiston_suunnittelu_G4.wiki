@@ -30,35 +30,28 @@ Käyttäjä luo yhteyden "pet capsule"-tuotteeseen. Käyttäjä luo videoyhteyde
 
 ### Käyttötapauksen kuvaus
 
-  * 1	K
-  * 2	Esim. Järjestelmä tarkistaa osoitetietojen oikeellisuuden (muodollinen tarkistus).
-  * 3	Esim.Järjestelmä hakee yleisrekisterijärjestelmästä (esim VTJ) asiakkaan osoitetiedot. Järjestelmä vertailee osoitetietoja.
-(P1)
-  * 4	Esim. Järjestelmä tallentaa hyväksytyt osoitetiedot kantaan ja ilmoittaa käyttäjälle tietojen tallennuksen onnistumisesta.
-  * 5	
+  * 1	Käyttäjä käynnistää "Pet Capsule"-ohjelmiston.
+  * 2	Ohjelmasta käyttäjä valitsee videopuhelun muodostamisen sekä laatikon, johon hän haluaa ottaa yhteyttä.
+  * 3	Ohjelmisto tarkistaa onko laatikko tavoitettavissa.
+  * P1
+  * 4	Kun laatikko on käytettävissä, luo ohjelmisto yhteyden laatikolle.
+  * 5	Laatikko alkaa siirtämään videokuvaa ja ääntä verkon välityksellä asiakkaalle.
+  * 6   Ohjelmisto lähtettää videokuvaa ja ääntä käyttäjän tietokoneelta laatikolle.
+
 
 ### Poikkeukset
  
    * P1	
+       *  Ohjelmisto ei pysty saamaan yhteyttä laatikolle.
+       *  Ohjelma ilmoittaa käyttäjälle ettei laatikkoon saatu yhteyttä.
 
-Esim. P1 Järjestelmä ilmoittaa käyttäjälle, että tiedoissa on eroja. Järjestelmä näyttää käyttäjän syöttämät ja yleisrekisterijärjestelmästä saadut tiedot rinnakkain käsittelijän ruudulla.
-HUOM! Poikkeukset numeroidaan ja kukin sijoitetaan omaan ”lokeroon” ”, jotta niihin voidaan viitata tekstikuvauksesta.(Esim. P1) 
-Poikkeukseen kirjoitetaan vain poikkeus, ei tilannetta/käsittelysääntöä, joka johtaa poikkeukseen, ne on kirjoitettu tekstikuvaukseen tai tarvittaessa käsittelysääntöön. 
-
-Oletusarvoisesti käyttötapauksen suoritus keskeytyy poikkeukseen. Jos ei, siitä on mainittava.
-
-  * P2	
-	
 ### Lopputulos	
 
-Kuvataan mikä on käyttötapauksen lopputulos. Esim. Asiakkaan tietoja on päivitetty. Tiedot on tallennettu tietokantaan. Asiakkaalle on lähetetty vahvistus tietojen päivittämisestä.
-Muut vaatimukset v1	Kuvataan mitä muita vaatimuksia käyttötapaukselle asetetaan toiminnallisten vaatimusten lisäksi.
-Esim. Asiakastietojen haku perustietorekisteristä ei saa kestää yli 25sek.
-v2	
-v3	
+Lopputuloksena käyttäjä on onnistunut luomaan videoyhteyden "Pet Capsule"-ohjelmiston avulla laatikkoon ja sen avulla
+käyttäjä pystyy saamaan ja lähettämään ääntä ja videokuvaa ohjelmiston ja laatikon välillä.
 
-### Käyttötiheys	Kuvataan, kuinka usein käyttötapausta suoritetaan..
+### Käyttötiheys
 
-Esim. Muutoksia tehdään n.100/päivässä
 
-### Muuta	Kuvataan muita käyttötapaukseen liittyviä oleellisia tietoja, kuten avoimia asioita, viittauksia käytettäviin koodistoihin jne.
+
+### Muuta	
