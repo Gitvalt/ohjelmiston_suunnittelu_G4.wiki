@@ -1,4 +1,4 @@
-# Ominaisuus XXXXXXX
+# Ominaisuus Laatikon tilan tukiminen
 
 * Ominaisuuden vastuuhenkilö: 
 * Status (Ehdotus/Hyväksytty/Hylätty)
