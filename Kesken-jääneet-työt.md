@@ -4,12 +4,6 @@
 1. Capsule tuotteen osto ja käyttöönotto
 ![Käyttöönotto](https://www.lucidchart.com/publicSegments/view/e8f54520-0f5a-4878-8604-31f101ff1017/image.jpeg)
 
-***
-
-
-- Use Case 1
-
-![Use case 1](https://www.lucidchart.com/publicSegments/view/aefbe2e4-534c-4007-b033-c08a0b2c5fc5/image.png)
 
 ***
 
