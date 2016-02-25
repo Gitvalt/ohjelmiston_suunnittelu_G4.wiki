@@ -12,6 +12,7 @@ Ominaisuus, jonka avulla käyttäjä pystyy helposti ruokkimaan lemmikkinsä et�
 
 * Käyttäjänä haluan, että pystyn jatkuvasti tarkistamaan onko kisullani tarpeeksi raikasta vettä
 * Käyttäjä haluaa, että hän pystyy automaattisesti asettamaan ruokinta ajan, ettei koira vaan jää ilman ruokaa, jos vaikka lomalla tulisi jotain ettei pääsisi puhelimelle antamaan ruokaa.
+* Käyttäjä haluaa, että ohjelma muistuttaa että lemmikin vesi on vähissä
 
 ##Käyttöliittymänäkymä/mock
 
