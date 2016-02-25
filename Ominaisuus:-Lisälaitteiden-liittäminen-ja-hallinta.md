@@ -17,20 +17,20 @@ Lisälaiteen hallinta voidaan liittää osaksi alkuperäistä ohjelmistoa.
 
 ### Käyttöliittymänäkymä/mock
 
-
+![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Lisäosa on stardardin mukainen (koko, liitettävyys)
+* Lisälaite on stardardin mukainen (koko, liitettävyys)
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* -
+* - Lisälaitteen hallinta-ohjelmiston asennus tapahtuu automaattisesti
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Lisäosan koon on noudatettava standardia ZZZ123.1
-* Lisäosan ohjelmiston on toteutettava pääohjelmiston rajapinta API001
+* Lisälaitteen koon on noudatettava standardia ZZZ123.1
+* Lisälaitteen hallinta-ohjelmiston on toteutettava pääohjelmiston rajapinta API001
 
 
 ### Aikataulu/Roadmap
