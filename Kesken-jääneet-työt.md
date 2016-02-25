@@ -1,4 +1,5 @@
-!!!User Case-kaavioiden tekeminen (3 kpl per blueprint):
+* 2 kpl user case tiedostojen kirjoittamista (linkki [https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md](user case pohja)
+* Ominaisuudet
 
 1. Capsule tuotteen osto ja käyttöönotto
 ![Käyttöönotto](https://www.lucidchart.com/publicSegments/view/e8f54520-0f5a-4878-8604-31f101ff1017/image.jpeg)
