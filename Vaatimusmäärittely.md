@@ -186,18 +186,23 @@ height="500"/>
 ## Yleiset vaatimukset (Functional Requirements)
 | VaatimusID | Kuvaus | Tyyppi |Osa-alue | Vastuullinen | Prioriteetti |
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| YVA0001 | Laatikon eri koot täytyy standardisoida | Toteutus | - | - | - |
+| YVA0002 | - | - | - | - | - |
+| YVA0003 | - | - | - | - | - |
+
+## Tunnistetut toiminnnalliset vaatimukset (Functional Requirements)
+| VaatimusID | Kuvaus | Tyyppi |Osa-alue | Vastuullinen | Prioriteetti |
+|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | VAT0001 | - | - | - | - | - |
 | VAT0002 | - | - | - | - | - |
 | VAT0003 | - | - | - | - | - |
 
-## Tunnistetut toiminnnalliset vaatimukset (Functional Requirements)
+## Tunnistetut laadulliset /ei-toiminnalliset vaatimukset (Non-Functional Requirements)
 | VaatimusID | Kuvaus | Tyyppi |Osa-alue | Vastuullinen | Prioriteetti |
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | VAL0001 | - | - | - | - | - |
 | VAL0002 | - | - | - | - | - |
 | VA0L003 | - | - | - | - | - |
-
-## Tunnistetut laadulliset /ei-toiminnalliset vaatimukset (Non-Functional Requirements)
 
 ### Käytettävyys
 
