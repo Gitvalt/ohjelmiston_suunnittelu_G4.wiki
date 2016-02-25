@@ -1,7 +1,7 @@
 # Lisälaitteiden liittäminen ja hallinta
 
 * Ominaisuuden vastuuhenkilö: Antti Lohtaja
-* Status: Hyväksytty
+* Status: (Ehdotus/Hyväksytty/Hylätty)
 
 ### Kuvaus
 
@@ -19,7 +19,8 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ### Alustavat käyttäjätarinat (User Storys)
 
 * Käyttäjänä haluan viihdyttää lemmikkiäni etänä ohjattavan lelu -lisäosan avulla, jotta lemmikillä ei olisi tylsää.
-* Käyttäjänä haluan 
+* Käyttäjänä haluan paremman laatuisen videopuhelun, koska standardi on liian huono.
+* Käyttäjänä haluan pystyä antamaan erilaisia herkkuja lemmikilleni, mutta säiöiöitä on vain yksi.
 
 ### Käyttöliittymänäkymä/mock
 
