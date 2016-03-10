@@ -1,3 +1,7 @@
+Linkki kurssin wikisivulle: https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/wiki
+
+
+
 1. Capsule tuotteen osto ja käyttöönotto
 ![Käyttöönotto](https://www.lucidchart.com/publicSegments/view/e8f54520-0f5a-4878-8604-31f101ff1017/image.jpeg)
 
