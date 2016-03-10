@@ -22,7 +22,7 @@ Workinprogress...
 
 ### Käyttöliittymänäkymä/mock
 
-Workinprogress...
+https://www.fluidui.com/editor/live/preview/p_N61GsNFz8mQEe9koB4OW6k7TPRVL7Enk.1457623997450
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
