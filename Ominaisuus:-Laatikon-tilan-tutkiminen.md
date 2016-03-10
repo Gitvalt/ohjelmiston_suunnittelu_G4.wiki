@@ -1,6 +1,6 @@
 # Ominaisuus Laatikon tilan tukiminen
 
-* Ominaisuuden vastuuhenkilö: 
+* Ominaisuuden vastuuhenkilö: Valtteri Seuranen
 * Status (Ehdotus/Hyväksytty/Hylätty)
 
 ### Kuvaus
@@ -10,6 +10,7 @@ Ominaisuus, jonka avulla käyttäjä pystyy tutkimaan laatikon nykyisen tilan (e
 
 ### Käyttötapaukset (Use Cases)
 
+Workinprogress...
 
 ### Alustavat käyttäjätarinat (User Storys)
 
@@ -21,27 +22,27 @@ Ominaisuus, jonka avulla käyttäjä pystyy tutkimaan laatikon nykyisen tilan (e
 
 ### Käyttöliittymänäkymä/mock
 
-`Lisää kuva`
+Workinprogress...
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
-
+Workinprogress...
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
-
+Workinprogress...
 
 
 ### Ominaisuuteen liittyvät rajaukset
 
-
+Workinprogress...
 
 ### Testauksessa huomioitavaa:
-
+Workinprogress...
 
 
 ### Aikataulu/Roadmap
 
-
+Workinprogress...
 
 
 
