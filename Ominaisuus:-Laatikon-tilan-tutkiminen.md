@@ -16,7 +16,8 @@ Workinprogress...
 
 * Käyttäjä haluaa nähdä kapselin lisälaitteista saadut tiedot
 * Käyttäjä haluaa nähdän kaikki kapseliin liittämät lisälaitteet.
-* Käyttäjä haluaa nähdä kapseliin määritetyt lemmikit
+* Käyttäjä haluaa nähdä kapseliin määritellyn lemmikin tiedot.
+
 
 ### Käyttöliittymänäkymä/mock
 
