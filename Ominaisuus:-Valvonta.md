@@ -24,7 +24,8 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Käyttöliittymänäkymä/mock
 
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
+
+[Mokki](https://www.fluidui.com/editor/live/preview/p_b9NSTBAXFCJEJ1MAfGMT3pc5JSZIPCh6.1458223799994)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
