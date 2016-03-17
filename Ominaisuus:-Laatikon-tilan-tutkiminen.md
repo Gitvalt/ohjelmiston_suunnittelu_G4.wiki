@@ -5,7 +5,7 @@
 
 ### Kuvaus
 
-Ominaisuus, jonka avulla käyttäjä pystyy tutkimaan laatikon nykyisen tilan (esim. onko verkossa, mihinkä käyttäjätilliin laatikko on yhdistetty, lemmikin tiedot ja esim. ruokatottumukset ja hoito-ohjeet.)
+Ominaisuus, jonka avulla käyttäjä pystyy tutkimaan laatikon nykyisen tilan (esim. onko verkossa, mihinkä käyttäjätiliin laatikko on yhdistetty, lemmikin tiedot ja esim. ruokatottumukset ja hoito-ohjeet.)
 
 
 ### Käyttötapaukset (Use Cases)
@@ -18,7 +18,7 @@ Workinprogress...
 * _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
 #3
 * Käyttäjä haluaa, että hän pystyy näkemään etäältä hänen käyttäjätiliinsä yhdistettyjen laatikoiden tilan.
-* 
+* Käyttäjä 
 
 ### Käyttöliittymänäkymä/mock
 
@@ -26,7 +26,8 @@ https://www.fluidui.com/editor/live/preview/p_N61GsNFz8mQEe9koB4OW6k7TPRVL7Enk.1
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
-Workinprogress...
+* Laatikko täytyy olla yhdistettynä verkkoon.
+* 
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 Workinprogress...
