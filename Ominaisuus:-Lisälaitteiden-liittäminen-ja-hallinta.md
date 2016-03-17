@@ -17,7 +17,7 @@ Lisälaiteen hallinta voidaan liittää osaksi alkuperäistä ohjelmistoa.
 
 ### Käyttöliittymänäkymä/mock
 
-![](https://www.fluidui.com/editor/live/preview/p_vG00XfJRS4BoJN6xHwmXpQiXHrzxe3kK.1458223934093)
+[](https://www.fluidui.com/editor/live/preview/p_vG00XfJRS4BoJN6xHwmXpQiXHrzxe3kK.1458223934093)
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
