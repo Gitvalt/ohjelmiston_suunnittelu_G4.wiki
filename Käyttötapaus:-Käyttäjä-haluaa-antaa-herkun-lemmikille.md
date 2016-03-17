@@ -4,7 +4,7 @@ Käyttäjä luo yhteyden "pet capsule"-tuotteeseen. Käyttäjä antaa lemmikille
 
 ## Kuva
 
-![Use Case 1a](https://www.lucidchart.com/publicSegments/view/c020bf4c-5c9f-4c4c-abe7-924d2e459d3c/image.png)
+![Use Case 1a](https://www.lucidchart.com/publicSegments/view/46dcdbe2-31b5-45e8-9a99-330ec210d505/image.png)
 
 
 ###Laatija	Kirjataan laatijan nimi.
