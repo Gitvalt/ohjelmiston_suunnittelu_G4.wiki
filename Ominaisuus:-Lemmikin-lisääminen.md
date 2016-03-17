@@ -6,7 +6,7 @@
 ### Kuvaus
 
 Ominaisuus, jonka avulla käyttäjä pystyy määrittelemään lemmikkinsä Pet Capsule-ohjelmistoon. Lemmikin profiili voi sisältää hoitoohjeita, lemmikin yleistietoja.
-Lemmikin profiilin avulla käyttäjä voi helposti yhdistää lemmikkinsä tiettyyn kapseliin, josta esim. Pet Capsule yrittäjä pystyy hakemaan 
+Lemmikin profiilin avulla käyttäjä voi helposti yhdistää lemmikkinsä tiettyyn kapseliin, josta esim. Pet Capsule yrittäjä pystyy hakemaan lemmikin tiedot.
 
 
 ### Käyttötapaukset (Use Cases)
