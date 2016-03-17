@@ -27,7 +27,7 @@ https://www.fluidui.com/editor/live/preview/p_N61GsNFz8mQEe9koB4OW6k7TPRVL7Enk.1
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 * Laatikko täytyy olla yhdistettynä verkkoon.
-* 
+
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 Workinprogress...
