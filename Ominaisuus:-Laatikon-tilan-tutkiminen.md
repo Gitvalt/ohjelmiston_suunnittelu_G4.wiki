@@ -14,10 +14,6 @@ Workinprogress...
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
-#3
-
 * Käyttäjä haluaa nähdä kapselin lisälaitteista saadut tiedot
 * Käyttäjä haluaa nähdän kaikki kapseliin liittämät lisälaitteet.
 * Käyttäjä haluaa nähdä kapseliin määritetyt lemmikit
