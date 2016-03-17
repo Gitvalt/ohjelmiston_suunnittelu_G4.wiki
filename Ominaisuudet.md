@@ -17,7 +17,7 @@
 ### 4.  Lemmikin valvonta
 ### 5.  Lisälaitteiden liittäminen ja hallinta
 ### 6.  Hoitopisteiden palveluiden luominen ja tarjoaminen asiakkaalle "Pet Capsule"-ohjelmistoa käyttäen
-### 7.  
+### 7.  Lemmikin lisääminen
 --
 
 ### Internet-yhteys
