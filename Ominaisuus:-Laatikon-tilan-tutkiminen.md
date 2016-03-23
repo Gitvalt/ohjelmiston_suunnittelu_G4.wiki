@@ -14,9 +14,10 @@ Workinprogress...
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* Käyttäjä haluaa nähdä kapselin lisälaitteista saadut tiedot
-* Käyttäjä haluaa nähdän kaikki kapseliin liittämät lisälaitteet.
+* Käyttäjä haluaa nähdän kaikki kapseliin liittämät lisälaitteet ja niistä saadut tiedot.
 * Käyttäjä haluaa nähdä kapseliin määritellyn lemmikin tiedot.
+* Käyttäjä haluaa nähdä kapselin nykyisten asetuksien tilan.
+* 
 
 
 ### Käyttöliittymänäkymä/mock
