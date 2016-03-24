@@ -40,22 +40,25 @@ Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
  3. Kirjaudu ulos palvelusta
 
 Testataan kirjautumisen toimivuutta kokeilemalla erilaisilla tunnuksilla.
-Testataan olemassa olevilla tunnuksilla, 
+Testataan ohjelman toimivuutta kokeilmalla palvelua palvelimella olevilla tunnuksilla ja tunnuksilla, jotka eivät ole olemassa palvelimella.
+
+1. Kirjaudutaan palvelussa olevilla tunnuksilla Pet Capsule-ohjelmistoon
+2. Kirjaudutaan ulos käyttäjästä
+3. Kirjaudutaan sisälle tunnuksilla, jotka eivät ole Pet Capsule-palvelimella.
 
 
 ### Huomioitava testin aikana
 
 esim
- * *Huomioi:* esim. Kirjautumisen aikana näyttö ei välky
- * *Huomioi:* esim. Lokalisaatio ja kellon aika ovat samat kuin käyttäjän aiemin valitsemat.
- * *Huomioi:* esim. Tervetuloviesti ilmestyy välittömästi (alle 1s)
+ * *Huomioi:* 
 
 ### Testin lopputilanne (End-State)
 
 esim.
- - Jokainen kirjaantuminen onnistui
+ - Ensimmäinen kirjautuminen onnistui.
+ - Seuraavan kirjautuminen epäonnistuu.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-PASS Kirjaantumiseen kului aikaa =< 3 sekuntia
-FAIL Kirjaantumiseen kului aikaa  > 3 sekuntia
+PASS Kirjautuminen onnistui palvelussa olevilla tunnuksilla, mutta jos tunnuksia ei ollut palvelimella, niin sisäänkirjautuminen estettiin.
+FAIL Kirjautuminen onnistui tunnuksilla, jotka eivät ole Pet Capsule-palvelimella, tai väärinkirjoitetulla tunnuksella. 
