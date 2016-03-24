@@ -16,8 +16,8 @@ Käyttäjä muokkaa yksittäisen laatikon asetuksia.
 	
 ### Käyttäjäroolit
 
-  * Asiakas      Muokaamisoikeus
-  * Asentaja     Muokaamisoikeus
+  * Asiakas   Muokaamisoikeus
+  * Asentaja  Muokaamisoikeus
 
 ### Esitiedot/ehdot	
 
