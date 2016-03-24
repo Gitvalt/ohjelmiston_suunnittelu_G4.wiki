@@ -1,4 +1,4 @@
-### Testitapaus ID  : TCID1234
+### Testitapaus ID  : TCID001A
 
   * Testitapauksen suunnittelija: Valtteri Seuranen
   * Testitapauksen hyväksyjä: X
