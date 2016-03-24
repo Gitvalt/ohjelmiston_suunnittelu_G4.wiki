@@ -11,7 +11,7 @@ Ominaisuus, jonka avulla käyttäjä pystyy tutkimaan laatikon nykyisen tilan (e
 ### Käyttötapaukset (Use Cases)
 
 
-Workinprogress...
+* [Laatikon asetukset](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Käyttötapaus:-Laatikon-asetusten-muokkaaminen)
 
 ### Alustavat käyttäjätarinat (User Storys)
 
