@@ -28,10 +28,10 @@ Palvelu saavutttavissa ja etäruokinta-automaatti asennettu.
 
 ### Testiaskeleet (Test Steps)
 
+Toista seuraavat testiaskeleet kunnes toimivuus on todennettu.
 1. Aseta säiliöön ruokaa.
 2. Katso applikaatiosta säiliön tila.
-3. Testaa eri määrällä tai eri ruualla.
-4. Toista kunnes toimivuus on todennettu.
+3. Testaa eri määrällä tai ruualla.
 
 ### Huomioitava testin aikana
 
