@@ -1,4 +1,3 @@
-#Kesken! ALLA FILLERI TEKSTIÄ...
 ## Kapselin liittäminen käyttäjätiliin
 
 Käyttäjä yhdistää uuden kapselinsa verkkoon ja määrittää laatikon oletusasetukset. Käyttäjä liittää kapselin
