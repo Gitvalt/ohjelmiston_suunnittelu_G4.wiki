@@ -25,27 +25,31 @@ Pet Capsule -ohjelmistossa.
 
 ### Alkutilanne (Pre-state): 
 
-esim: Palvelu saavutettavissa, Kuormitusgeneraattori asennettu, kirjautumistunnus luotu, ajanmittaus mahdollista
+    * Käyttäjällä on tunnukset Pet Capsule-ohjelmistoon.
+    * Kapseli on käynnissä ja liitettynä käyttäjän Pet Capsule -käyttäjätiliin.
+    * Käyttäjä on onnistuneesti luonut yhteyden valitsemaansa kapseliin.
+
 
 ### Testiaskeleet (Test Steps)
 
-esim
-Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
- 1. Aseta palvelun kuormitus
- 2. Mittaa kirjaantumiseen kuluva aika
- 3. Kirjaudu ulos palvelusta
+   *   1. Käyttäjä valitsee Pet Capsule-ohjelmistossa "kapselin asetukset" -välilehden ja valinnut lisää lisälaite
+   *   2. Ohjelmisto etsii laatikkoon liitettyjä uusia ja näyttää listana asiakkalle kaikki sen löytämät lisälaiteet
+   *   3. Käyttäjä valitsee haluamansa lisälaitteen.
+   *   4. Käyttäjä määrittää lisälaitteen oletusasetukset.
+   *   5. Käyttäjä varmistaa kapselin ominaisuudet sivulta, että lisälaitteen tarjoamat toiminnot ja tiedot näkyvät hänelle.
+
 
 ### Huomioitava testin aikana
 
 esim
- * *Huomioi:* esim. Kirjautumisen aikana näyttö ei välky
- * *Huomioi:* esim. Lokalisaatio ja kellon aika ovat samat kuin käyttäjän aiemin valitsemat.
- * *Huomioi:* esim. Tervetuloviesti ilmestyy välittömästi (alle 1s)
+ * *Huomioi:* 
 
 ### Testin lopputilanne (End-State)
 
 esim.
  - Jokainen kirjaantuminen onnistui
+ - Lisälaitteen yhdistäminen laatikkoon onnistui
+
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
