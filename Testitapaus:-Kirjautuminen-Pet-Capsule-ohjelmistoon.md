@@ -1,22 +1,25 @@
 ### Testitapaus ID  : TCID1234
 
-  * Testitapauksen suunnittelija: NarsuMan
-  * Testitapauksen hyväksyjä: Tarhytti
-  * Luontipvm : 26.06.2015
+  * Testitapauksen suunnittelija: Valtteri Seuranen
+  * Testitapauksen hyväksyjä: X
+  * Luontipvm : 24.3.2016
 
 ### Päivityshistoria
 
-* versio 1.1 - 22.03.2016 - Tarhytti - pohjaan tehty kosmeettisia muutoksia
-* versio 1.0 - 24.12.2015 - Tarhytti - testitapaus hyväksytty
-* versio 0.1 - 26.06.2015 - Narsuman - testitapaus luotu
+* versio 0.1 - 24.3.2016 - Valtteri Seuranen - testitapaus luotu
 
 ### Testin kuvaus
 
-esim: Tarkista että kirjautumiseen kuluva aika ei ylitä 3 sekunnin rajaa alle palvelun ollessa kuormitettu alle 80 % 
+Ohjelma tarkistaa, että käyttäjän tunnus ja salasana ovat oikein ja ne ovat olemassa Pet Capsule-palvelimella.
 
 ### Testin tavoite
 
 esim: Tarkistetaan, että palvelun kuormitusaste ei vaikuta liiaksi kirjautumiseen käytettävään aikaan. Kirjatuminen testataan palvelun ollessa eri kuormitusasteilla. Mittaus tehdään käyttäjärajapinnasta.
+
+Varmistetaan, että yhteys Pet Capsule-palvelimelle on mahdollista muodostaa.
+Varmistetaan, että käyttäjätunnus ja salasana ovat olemassa.
+Varmistetaan, että käyttäjätunnus ja salasana ovat oikein
+
 
 ### Linkit
 
