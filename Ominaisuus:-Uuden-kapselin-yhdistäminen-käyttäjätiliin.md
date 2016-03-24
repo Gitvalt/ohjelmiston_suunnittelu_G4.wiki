@@ -9,11 +9,12 @@ Ominaisuuden avulla asiakas pystyy ostaessaan uuden Pet Capsule-kapselin liittä
 
 ### Käyttötapaukset (Use Cases)
 
-* [Use Case 1](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
+* [Kapselin liittäminen käyttäjätiliin](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Käyttötapaus:-Laatikon-lisääminen-käyttäjätiliin)
 
 ### Alustavat käyttäjätarinat (User Storys)
 
 * Käyttäjä haluaa liittää uuden laitteensa omaan Pet Capsule tiliinsä.
+* 
 
 ### Käyttöliittymänäkymä/mock
 
@@ -22,23 +23,14 @@ Ominaisuuden avulla asiakas pystyy ostaessaan uuden Pet Capsule-kapselin liittä
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
-
 
 ### Testauksessa huomioitavaa:
-
-* Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-* 
 
 
 ### Status/Aikataulu/Roadmap
