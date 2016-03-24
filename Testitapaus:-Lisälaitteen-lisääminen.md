@@ -47,11 +47,11 @@ esim
 ### Testin lopputilanne (End-State)
 
 esim.
- - Jokainen kirjaantuminen onnistui
+ - Jokainen kirjautuminen onnistui
  - Lisälaitteen yhdistäminen laatikkoon onnistui
 
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-PASS Kirjaantumiseen kului aikaa =< 3 sekuntia
-FAIL Kirjaantumiseen kului aikaa  > 3 sekuntia
+PASS Lisälaite yhdistettiin onnistuneesti Pet capsule -kapseliin
+FAIL Lisälaitteen lisääminen ja asentaminen ei onnistunut
