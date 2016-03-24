@@ -21,11 +21,10 @@ Käyttäjä muokkaa yksittäisen laatikon asetuksia.
 
 ### Esitiedot/ehdot	
 
-  * Kuvataan käyttötapauksen esiehdot, kuten esim. mitä järjestelmä tietää, mitä tietoja järjestelmä tarvitsee, mitä pitää olla tehtynä, mitä käyttötapaus olettaa, missä tilassa järjestelmä on, jotta käyttötapaus voidaan suorittaa. 	
-
 * Käyttäjällä on oltava Pet Capsule ohjelmisto asennettuna.
 * Käyttäjällä on oltava tunnukset Pet Capsule-ohjelmistoon.
 * Laatikon täytyy olla yhdistettynä verkkoon.
+* Laatikon on oltava käynnissä.
 
 ### Käyttötapauksen kuvaus
 	
