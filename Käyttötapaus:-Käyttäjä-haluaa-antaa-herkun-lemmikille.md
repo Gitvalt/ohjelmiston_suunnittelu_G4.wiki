@@ -28,7 +28,7 @@ Käyttäjä luo yhteyden "pet capsule"-tuotteeseen. Käyttäjä antaa lemmikille
   * 1	Käyttäjä käynnistää "Pet Capsule"-ohjelmiston.
   * 2	Ohjelmasta käyttäjä valitsee etäruokinta-automaatti valikon.
   * 3   Käyttäjä valitsee laatikon.
-  * 4   Ohjelmisto tarkistaa säiiön tilan. P1 P2
+  * 4   Ohjelmisto tarkistaa säiliön tilan. P1 P2
   * 5	Käyttäjä määrittelee ruuan/herkun määrän ja suorittaa toiminnon.
   * 6   Ohjelmisto vapauttaa ruaan/herkun valituilla asetuksilla.
 
