@@ -23,7 +23,7 @@ tiliinsä Pet Capsule -ohjelmiston avulla käyttäen kapselin mukana tulluta koo
 * Käyttäjällä on oltava Pet Capsule ohjelmisto asennettuna.
 * Käyttäjällä on oltava tunnukset Pet Capsule-ohjelmistoon.
 * Käyttäjällä on oltava kapselin mukana tullut rekisteröinti tunnus, joka ei ole liitettynä mihinkään muuhun tiliin.
-* Laatikossa on käynnissä.
+* Laatikon on oltava käynnissä.
 
 ### Käyttötapauksen kuvaus
 	
