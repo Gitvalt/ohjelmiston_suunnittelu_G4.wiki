@@ -14,8 +14,6 @@ Ohjelma tarkistaa, että käyttäjän tunnus ja salasana ovat oikein ja ne ovat 
 
 ### Testin tavoite
 
-esim: Tarkistetaan, että palvelun kuormitusaste ei vaikuta liiaksi kirjautumiseen käytettävään aikaan. Kirjatuminen testataan palvelun ollessa eri kuormitusasteilla. Mittaus tehdään käyttäjärajapinnasta.
-
 Varmistetaan, että yhteys Pet Capsule-palvelimelle on mahdollista muodostaa.
 Varmistetaan, että käyttäjätunnus ja salasana ovat olemassa.
 Varmistetaan, että käyttäjätunnus ja salasana ovat oikein
@@ -29,7 +27,9 @@ Varmistetaan, että käyttäjätunnus ja salasana ovat oikein
 
 ### Alkutilanne (Pre-state): 
 
-esim: Palvelu saavutettavissa, Kuormitusgeneraattori asennettu, kirjautumistunnus luotu, ajanmittaus mahdollista
+   * Pet Capsule -ohjelmisto asennettuna.
+   * Asiakkaalla on olemassa tunnukset Pet Capsule -ohjelmistoon. 
+   * Käyttäjällä on verkkoyhteys.
 
 ### Testiaskeleet (Test Steps)
 
@@ -38,6 +38,10 @@ Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
  1. Aseta palvelun kuormitus
  2. Mittaa kirjaantumiseen kuluva aika
  3. Kirjaudu ulos palvelusta
+
+Testataan kirjautumisen toimivuutta kokeilemalla erilaisilla tunnuksilla.
+Testataan olemassa olevilla tunnuksilla, 
+
 
 ### Huomioitava testin aikana
 
