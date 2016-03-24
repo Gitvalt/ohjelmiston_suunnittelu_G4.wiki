@@ -21,6 +21,7 @@ Käyttäjä yhdistää uuden lisälaitteen haluamaansa Pet Capsule-kapseliinsa.
 * Pet Capsule -kapseli on oltava yhdistettynä Pet Capsule -ohjelmiston tiliin.
 * Kapseli on oltava yhdistettynä verkkoon.
 * Käyttäjällä on oltava jokin lisälaite, jonka hän haluaa yhdistää kapseliin.
+* Laatikon on oltava käynnissä.
 
 ### Käyttötapauksen kuvaus
 
