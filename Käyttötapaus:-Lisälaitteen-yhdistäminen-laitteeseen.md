@@ -1,4 +1,4 @@
-## Lisälaitten yhdistäminen laitteeseen
+## Lisälaitteen yhdistäminen laitteeseen
 
 Käyttäjä yhdistää uuden lisälaitteen haluamaansa Pet Capsule-kapseliinsa.
 
