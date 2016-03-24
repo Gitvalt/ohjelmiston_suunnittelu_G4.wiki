@@ -26,6 +26,8 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 
 [Mokki](https://www.fluidui.com/editor/live/preview/p_b9NSTBAXFCJEJ1MAfGMT3pc5JSZIPCh6.1458223799994)
+![Valikko](https://cloud.githubusercontent.com/assets/16689353/14005736/d2dabe4c-f16e-11e5-9c59-e0ec3799c9e3.JPG)
+![Valvonta](https://cloud.githubusercontent.com/assets/16703544/14019516/e25968e2-f1db-11e5-8c28-f3fa8f77486f.PNG)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
