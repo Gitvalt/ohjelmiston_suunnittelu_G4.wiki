@@ -18,8 +18,12 @@ Ominaisuuden avulla asiakas pystyy ostaessaan uuden Pet Capsule-kapselin liittä
 
 ### Käyttöliittymänäkymä/mock
 
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
-
+<p>
+Mockup hahmoitelma tilankatselu sivusta (Paina kuvaa mockup:in testaamiseksi)
+.
+ <a href="https://www.fluidui.com/editor/live/preview/p_N61GsNFz8mQEe9koB4OW6k7TPRVL7Enk.1457623997450">
+  <img src="https://cloud.githubusercontent.com/assets/16689353/14004795/9d7b17f0-f165-11e5-8e16-d9a6022a75a0.JPG" width="400" height="500" />
+</a> 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
