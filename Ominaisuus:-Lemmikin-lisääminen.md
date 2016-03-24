@@ -1,6 +1,6 @@
 # Ominaisuus Lemmikin lisääminen
 
-* Ominaisuuden vastuuhenkilö: Valtteri Seuranen
+* Ominaisuuden vastuuhenkilö: INSERTNAMEHERE
 * Status (Ehdotus/Hyväksytty/Hylätty)
 
 ### Kuvaus
