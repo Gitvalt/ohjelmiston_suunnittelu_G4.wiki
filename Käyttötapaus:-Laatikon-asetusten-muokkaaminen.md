@@ -6,7 +6,7 @@ Käyttäjä muokkaa yksittäisen laatikon asetuksia.
 ## Kuva
 
 
-![User_case_kuva](https://www.lucidchart.com/publicSegments/view/ab511df7-6a5e-4147-8884-2dba619e0a2b/image.png)
+![User_case_kuva](https://www.lucidchart.com/publicSegments/view/077fcaf8-3bba-46ad-af17-a9015fe0a075/image.png)
 
 
 ###Laatija   Valtteri Seuranen
