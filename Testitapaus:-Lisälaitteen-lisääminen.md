@@ -9,12 +9,13 @@
 * versio 0.1 - 24.3.2016 - Valtteri Seuranen - testitapaus luotu
 
 ### Testin kuvaus
+Tarkistetaan, että lisälaitteen liittäminen kapseliin toimii ja Pet Capsule -ohjelmisto alkaa näyttämään oikeaa dataa.
 
-esim: Tarkista että kirjautumiseen kuluva aika ei ylitä 3 sekunnin rajaa alle palvelun ollessa kuormitettu alle 80 % 
-Tarkistetaan
 ### Testin tavoite
 
-esim: Tarkistetaan, että palvelun kuormitusaste ei vaikuta liiaksi kirjautumiseen käytettävään aikaan. Kirjatuminen testataan palvelun ollessa eri kuormitusasteilla. Mittaus tehdään käyttäjärajapinnasta.
+Testin tavoitteenna on, että laatikko tunnistaa uuden lisälaitteen ja yhdistää sen kapseliin.
+Lisälaite alkaa sen jälkeen näyttämään sen antamia ominaisuuksia, toimintoja ja tietoja asiakkaalle
+Pet Capsule -ohjelmistossa.
 
 ### Linkit
 
