@@ -1,5 +1,5 @@
 
-## Laatikon Asetusten muuttaminen
+## Laatikon Asetuksien muuttaminen
 
 Käyttäjä muokkaa yksittäisen laatikon asetuksia.
 
