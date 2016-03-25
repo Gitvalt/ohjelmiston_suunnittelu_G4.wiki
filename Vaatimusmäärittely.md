@@ -4,7 +4,7 @@
 
 ## Pet Capsule-palvelun/ohjelmiston vaatimusmäärittely
 
-Dokumentin versionumero 0.3
+Dokumentin versionumero 0.5
 
 ### Materiaalin luokittelu
 
@@ -69,6 +69,7 @@ Kuka omistaa dokumentin?
 
 ## Johdatus
 
+Tämä dokumentti on määrittelee Pet Capsule -laattikko tuotteen.
 Pet Capsule Oy on startup yritys, jolla on "Pet Capsule Concept" niminen tuote.
 
 
@@ -101,8 +102,7 @@ Ryhmä G4
 
 
 ### Sidosryhmät (Stakeholders)
-<img src="https://www.lucidchart.com/publicSegments/view/1bd0326b-215b-4290-922f-f51c6535cdc9/image.jpeg" width="700"
-height="500"/>
+
 
 
 ## Asiakasprofiilit (Customer Profiles)
@@ -114,7 +114,8 @@ height="500"/>
 
 
 ## Sidosryhmäkartta (Stakeholder map)
-![Kuva](https://www.lucidchart.com/publicSegments/view/83a53753-d2ab-47c9-9320-f1dc7cf7b8bb/image.png)
+<img src="https://www.lucidchart.com/publicSegments/view/1bd0326b-215b-4290-922f-f51c6535cdc9/image.jpeg" width="700"
+height="500"/>
 
 ## Yleinen palvelun asiakaspolku (General Customer Journey)
 
@@ -124,22 +125,23 @@ height="500"/>
 ## Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
 
 ### Asiakaspolku käytöönotto [Asiakasprofiili 4](Profiili 4) näkökulmasta
-
-![Käyttöönotto](https://www.lucidchart.com/publicSegments/view/e8f54520-0f5a-4878-8604-31f101ff1017/image.jpeg)
-
+<img src="https://www.lucidchart.com/publicSegments/view/e8f54520-0f5a-4878-8604-31f101ff1017/image.jpeg"
+width="800" height="700" />
 
 ### Asiakaspolku videopuhelun käyttämisestä [Asiakasprofiili 4](Profiili 4) näkökulmasta
-![Videopuhelu](https://www.lucidchart.com/publicSegments/view/b5913402-88ee-47f4-af2d-4bc3ff697309/image.png)
 
+<img src="https://www.lucidchart.com/publicSegments/view/b5913402-88ee-47f4-af2d-4bc3ff697309/image.png"
+width="800" height="700" />
 
 ### Asiakaspolku Tuotteen lisäosan käyttöönotto [Asiakasprofiili 4](Profiili 4) näkökulmasta
 
-![Lisälaitteen käyttöönotto](https://www.lucidchart.com/publicSegments/view/388d10aa-e920-4d42-9d5c-cdd6f1558351/image.jpeg)
 
+<img src="https://www.lucidchart.com/publicSegments/view/388d10aa-e920-4d42-9d5c-cdd6f1558351/image.jpeg"
+width="800" height="700" />
 
 ### Valvonta
-![](https://www.lucidchart.com/publicSegments/view/a910364a-2e86-4d5a-92fa-d87867b9f638/image.png)
-
+<img src="https://www.lucidchart.com/publicSegments/view/a910364a-2e86-4d5a-92fa-d87867b9f638/image.png"
+width="800" height="700" />
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 
 ### 1.	Laatikon videopuhelu
@@ -152,29 +154,35 @@ height="500"/>
   * Säiliö
   * Annostelija
 
-### 4.  Lemmikin valvonta
+### 4.  Lemmikin profiilin tekeminen
+### 5.  Lisälaitteiden liittäminen
+### 6.  Kapselin yhdistäminen käyttäjätiliin
+### 7.  Valvonta
 
 ## Käyttötapaukset
 
 ### Tärkeimmät käyttötapaukset kuvana
 
-![](https://www.lucidchart.com/publicSegments/view/6994e113-aa9d-4eeb-ab5d-edc605b604ef/image.png)
-
-### Käyttötapaus 1
+### Herkun antaminen lemmikille
 
    * [Rekisteröityminen](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
 
-### Käyttötapaus 2
+### Laatikon asetuksien muokkaaminen
 
-   * [Salasanan vaihto](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+   * [Laatikon asetusten muokkaaminen](Käyttötapaus: Laatikon asetuksien muokkaaminen)
 
-### Käyttötapaus 3
+### Laatikon lisääminen käyttäjätiliin
+
+   * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+
+### Lisälaitteen asentaminen Pet Capsule -laatikkoon
 
    * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
 
-### Käyttötapaus 4
+### Videopuhelun muodostaminen
 
    * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+
 
 ## Riskit  (Risks)
 | VaatimusID | Kuvaus | Tyyppi |Osa-alue | Vastuullinen | Prioriteetti |
