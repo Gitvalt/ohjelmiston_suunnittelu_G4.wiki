@@ -165,23 +165,23 @@ width="800" height="700" />
 
 ### Herkun antaminen lemmikille
 
-   * [Rekisteröityminen](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+   * [Herkun antaminen](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Käyttötapaus:-Käyttäjä-haluaa-antaa-herkun-lemmikille)
 
 ### Laatikon asetuksien muokkaaminen
 
-   * [Laatikon asetusten muokkaaminen](Käyttötapaus: Laatikon asetuksien muokkaaminen)
+   * [Laatikon asetuksien muokkaaminen](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Käyttötapaus:-Laatikon-asetuksien-muokkaaminen)
 
 ### Laatikon lisääminen käyttäjätiliin
 
-   * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+   * [Pet Capsule-laatikon lisääminen](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Käyttötapaus:-Laatikon-lisääminen-käyttäjätiliin)
 
 ### Lisälaitteen asentaminen Pet Capsule -laatikkoon
 
-   * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+   * [Lisälaitteen asentaminen](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Käyttötapaus:-Lisälaitteen-yhdistäminen-laitteeseen)
 
 ### Videopuhelun muodostaminen
 
-   * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+   * [Videopuhelun muodostaminen](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Käyttötapaus:-Videopuhelun-muodostaminen)
 
 
 ## Riskit  (Risks)
