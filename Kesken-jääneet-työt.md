@@ -12,7 +12,8 @@ Linkki kurssin wikisivulle: https://github.com/JAMK-IT/TT0S0100-software-desing-
 
 ![Use Case 2](https://www.lucidchart.com/publicSegments/view/ab511df7-6a5e-4147-8884-2dba619e0a2b/image.png)
 
-
+***
+[sekvenssikaavio Laatikon lisäämiselle]( https://www.lucidchart.com/publicSegments/view/202e9aa0-9de1-4756-9663-8b1793dfd445/image.png)
 
 ***
 
