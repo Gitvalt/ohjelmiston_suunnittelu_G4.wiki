@@ -24,28 +24,25 @@ Ominaisuus, jonka avulla käyttäjä pystyy tutkimaan laatikon nykyisen tilan (e
 ### Käyttöliittymänäkymä/mock
 
 <p>
-Mockup hahmoitelma tilankatselu sivusta (Paina kuvaa mockup:in testaamiseksi)
-.
- <a href="https://www.fluidui.com/editor/live/preview/p_N61GsNFz8mQEe9koB4OW6k7TPRVL7Enk.1457623997450">
+Mockup hahmoitelma tilankatselu sivusta:
+
+[Linkki mockuppiin](https://www.fluidui.com/editor/live/preview/p_N61GsNFz8mQEe9koB4OW6k7TPRVL7Enk.1457623997450)
   <img src="https://cloud.githubusercontent.com/assets/16689353/14004795/9d7b17f0-f165-11e5-8e16-d9a6022a75a0.JPG" width="400" height="500" />
-</a> 
-
-
-
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 * Laatikko täytyy olla yhdistettynä verkkoon.
-* Lisälaitteet on oltava yhdistettynä laitteseen.
-
+* Laatikon täytyy olla yhdistettynä asiakkaan käyttäjätiliin.
+* Laatikon täytyy olla päällä.
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
-Workinprogress...
 
+* Lisälaitteet on oltava yhdistettynä laitteseen sen tietojen esittämiseksi.
+* Laatikosta haettujen tietojen on oltava päivitettävä joka viides minuutti automaattisesti.
+* Käyttäjän on voitava halutessaan päivittää laatikon tilasta näytetyt tiedot manuaalisesti.
 
 ### Ominaisuuteen liittyvät rajaukset
-
-Workinprogress...
+...
 
 ### Testauksessa huomioitavaa:
 Workinprogress...
