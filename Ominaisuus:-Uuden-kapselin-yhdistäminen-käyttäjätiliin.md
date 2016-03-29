@@ -13,8 +13,9 @@ Ominaisuuden avulla asiakas pystyy ostaessaan uuden Pet Capsule-kapselin liittä
 
 ### Alustavat käyttäjätarinat (User Storys)
 
+* Käyttäjä on uusi asiakas ja hän haluaa liittää ensimmäisen laitteensa hänen uuteen tiliinsä.
 * Käyttäjä haluaa liittää uuden laitteensa omaan Pet Capsule tiliinsä.
-* 
+
 
 ### Käyttöliittymänäkymä/mock
 
@@ -39,15 +40,22 @@ Mockup hahmoitelma tilankatselu sivusta (Paina kuvaa mockup:in testaamiseksi)
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
+* Laatikon on oltava päällä.
+* Kapselilla on oltava toimiva verkkoyhteys.
+* Jos laatikkon rekisteröinnin aikana aikaa kuluu X minuuttia, niin rekisteröinti keskeytetään ja pyydetään yrittämään uudelleen toisena ajankohtana.
+* Jos yhteys palvelimelle katkeaa rekisteröinnin aikana, niin rekisteröinti keskeytetään.
+* Jos rekisteröinti tunnus on jo käytössä tai ei ole olemassa, niin estetään kapselin lisääminen käyttäjätiliin.
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
+* Laatikoiden etsimiseen saa käyttää maksimissaan 3 minuuttia. Tämän jälkeen jos laatikkoa ei löydy ilmoitetaan ettei laatikkoa löydetty.
 
 ### Ominaisuuteen liittyvät rajaukset
 
 
 ### Testauksessa huomioitavaa:
 
+* On varmistettava ettei rekisteritunnusta merkitä käytetyksi, jos rekisteröinti prosessi keskeytyy.
 
 ### Status/Aikataulu/Roadmap
 
