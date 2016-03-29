@@ -51,8 +51,10 @@ Workinprogress...
 
 ### Aikataulu/Roadmap
 
-Workinprogress...
 
+| Status | |
+|:----:|:----:|
+| Hyväksytty/ Hylätty | - |
 
 
 
