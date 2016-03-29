@@ -27,7 +27,8 @@ Ominaisuus, jonka avulla käyttäjä pystyy tutkimaan laatikon nykyisen tilan (e
 Mockup hahmoitelma tilankatselu sivusta:
 
 [Linkki mockuppiin](https://www.fluidui.com/editor/live/preview/p_N61GsNFz8mQEe9koB4OW6k7TPRVL7Enk.1457623997450)
-  <img src="https://cloud.githubusercontent.com/assets/16689353/14004795/9d7b17f0-f165-11e5-8e16-d9a6022a75a0.JPG" width="400" height="500" />
+<p>
+<img src="https://cloud.githubusercontent.com/assets/16689353/14004795/9d7b17f0-f165-11e5-8e16-d9a6022a75a0.JPG" width="400" height="500" />
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
