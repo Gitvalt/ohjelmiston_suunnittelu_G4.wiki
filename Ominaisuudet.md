@@ -19,7 +19,7 @@
 ### 6.  Hoitopisteiden palveluiden luominen ja tarjoaminen asiakkaalle "Pet Capsule"-ohjelmistoa käyttäen
 ### 7.  Lemmikin lisääminen
 ### 8.  Kapselin liittäminen käyttäjätiliin
-### 9. 
+### 9. Pet Capsule -hoitopisteiden erikoispalveluiden käyttö
 --
 
 ### Internet-yhteys
