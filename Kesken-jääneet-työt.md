@@ -13,9 +13,9 @@ Linkki kurssin wikisivulle: https://github.com/JAMK-IT/TT0S0100-software-desing-
 ! Kaikki käyttötapauksiin, ominaisuuksiin ja testitapauksiin kuuluvat linkit täytyy korjata. Sivun otsikon ":"
  -merkki esti linkin luomisen sivuun.
 <p>
-Eli:
-Esim.
-Sivun otsikko = "Ominaisuus: Laatikon tilan tutkiminen" linkitys ei toimi
+Eli:<br>
+Esim.<br>
+Sivun otsikko = "Ominaisuus: Laatikon tilan tutkiminen" linkitys ei toimi<br>
 Sivun otsikko = "Ominaisuus Laatikon tilan tutkiminen" linkitys toimii
 
 
