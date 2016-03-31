@@ -18,8 +18,8 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
+* _Käyttäjänä haluan, että pystyn tarkistamaan laatikon tilan milloin ikinä haluan_
+* _Huoltajana haluan, että mittauslaitteet ovat helposti vaihdettavissa laitevikojen sattuessa!_
 #3
 
 ### Käyttöliittymänäkymä/mock
@@ -33,17 +33,16 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
 * Käyttäjä pystyy ottamaan etäyhteyden Pet Capsuleen netin kautta.
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* Käyttäjä näkee jatkuvasti Lämpötilan ja ilmankosteuden
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
+* lämpötila päivittyy puolen minuutin välein
 * 
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+* Lämpötilan tarkkuus on noudatettava standardia ZOD608.1
 
 
 ### Testauksessa huomioitavaa:
