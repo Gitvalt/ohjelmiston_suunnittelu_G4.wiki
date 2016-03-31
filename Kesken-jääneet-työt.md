@@ -6,8 +6,6 @@ Linkki kurssin wikisivulle: https://github.com/JAMK-IT/TT0S0100-software-desing-
 
 [Ominaisuus: Lemmikin etäruokinta automaatti](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Ominaisuus:-Lemmikin-et%C3%A4ruokinta-automaatti)
 
-[Ominaisuus: Lemmikki profiilin luominen](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Ominaisuus:-Lemmikki-profiilin-luominen)
-
 [Ominaisuus: Pet Capsule hoitopisteen erikoispalveluiden käyttäminen](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Ominaisuus:-Pet-Capsule--hoitopisteen-erikoispalveluiden-k%C3%A4ytt%C3%A4minen)
 
 [Testitapaus: Pet Capsulen valvonta](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Testitapaus:-Pet-Capsulen-valvonta)
