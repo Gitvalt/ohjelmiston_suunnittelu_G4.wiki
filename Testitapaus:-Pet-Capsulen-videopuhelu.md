@@ -51,10 +51,10 @@ esim
 ### Testin lopputilanne (End-State)
 
 esim.
- - Ensimmäinen kirjautuminen onnistui.
- - Seuraavan kirjautuminen epäonnistuu.
+ - Ensimmäinen videopuhelu onnistui.
+ - Seuraavan videopuhelu epäonnistuu.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-PASS Kirjautuminen onnistui palvelussa olevilla tunnuksilla, mutta jos tunnuksia ei ollut palvelimella, niin sisäänkirjautuminen estettiin.
-FAIL Kirjautuminen onnistui tunnuksilla, jotka eivät ole Pet Capsule-palvelimella, tai väärinkirjoitetulla tunnuksella. 
+PASS Videopuhely yhdistyi onnistuneestu joka kerralla
+FAIL Video puhelu yhdistyi virheellisesti ja yhdisti väärän laatikon väärään sovellukseen. 
