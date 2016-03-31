@@ -135,7 +135,7 @@ width="800" height="700" />
 <img src="https://www.lucidchart.com/publicSegments/view/388d10aa-e920-4d42-9d5c-cdd6f1558351/image.jpeg"
 width="800" height="700" />
 
-### Valvonta
+### Asiakaspolku Valvonta [Asiakasprofiili 4](Profiili 4) näkökulmasta
 <img src="https://www.lucidchart.com/publicSegments/view/a910364a-2e86-4d5a-92fa-d87867b9f638/image.png"
 width="800" height="700" />
 ## Tärkeimmät piirteet/ominaisuudet (Features)
