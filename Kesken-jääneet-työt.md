@@ -9,6 +9,17 @@ Linkki kurssin wikisivulle: https://github.com/JAMK-IT/TT0S0100-software-desing-
 [Ominaisuus: Pet Capsule hoitopisteen erikoispalveluiden käyttäminen](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Ominaisuus:-Pet-Capsule--hoitopisteen-erikoispalveluiden-k%C3%A4ytt%C3%A4minen)
 
 [Testitapaus: Pet Capsulen videopuhelu](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Testitapaus:-Pet-Capsulen-videopuhelu)
+<p>
+! Kaikki käyttötapauksiin, ominaisuuksiin ja testitapauksiin kuuluvat linkit täytyy korjata. Sivun otsikon ":"
+ -merkki esti linkin luomisen sivuun.
+<p>
+Eli:
+Esim.
+Sivun otsikko = "Ominaisuus: Laatikon tilan tutkiminen" linkitys ei toimi
+Sivun otsikko = "Ominaisuus Laatikon tilan tutkiminen" linkitys toimii
+
+
+<hr>
 
 1. Capsule tuotteen osto ja käyttöönotto
 ![Käyttöönotto](https://www.lucidchart.com/publicSegments/view/e8f54520-0f5a-4878-8604-31f101ff1017/image.jpeg)
