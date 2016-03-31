@@ -154,9 +154,9 @@ width="1000" height="700" />
 
    * [Ominaisuus: Pet Capsule hoitopisteen lisäpalveluiden käyttäminen](Ominaisuus Pet Capsule hoitopisteen lisäpalveluiden käyttäminen)
 
-   * [Ominaisuus Uuden kapselin yhdistäminen käyttäjätiliin](Ominaisuus: Uuden kapselin yhdistäminen käyttäjätiliin)
+   * [Ominaisuus Uuden kapselin yhdistäminen käyttäjätiliin](Ominaisuus Uuden kapselin yhdistäminen käyttäjätiliin)
 
-   * [Ominaisuus Valvonta](Ominaisuus: Valvonta)
+   * [Ominaisuus Valvonta](Ominaisuus Valvonta)
 
 
 ## Käyttötapaukset
