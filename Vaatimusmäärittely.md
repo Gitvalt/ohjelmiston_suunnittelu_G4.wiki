@@ -163,7 +163,14 @@ width="1000" height="700" />
 
 ### Tärkeimmät käyttötapaukset kuvana
 
+   
+
+   
+    
+
+
 ### Herkun antaminen lemmikille
+
 
    * [Herkun antaminen](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Käyttötapaus:-Käyttäjä-haluaa-antaa-herkun-lemmikille)
 
@@ -172,6 +179,7 @@ width="1000" height="700" />
    * [Laatikon asetuksien muokkaaminen](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Käyttötapaus:-Laatikon-asetuksien-muokkaaminen)
 
 ### Laatikon lisääminen käyttäjätiliin
+   
 
    * [Pet Capsule-laatikon lisääminen](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Käyttötapaus:-Laatikon-lisääminen-käyttäjätiliin)
 
