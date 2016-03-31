@@ -18,8 +18,8 @@ Ominaisuus, jonka avulla asiakas pystyy käyttämään Pet Capsule-ohjelmistolla
 
 ### Käyttöliittymänäkymä/mock
 
-[Mockup linkki](https://www.fluidui.com/editor/live/preview/p_vVRm6GywS8Go3OOIX1QMEQUTQVBhkUGn.1459383365780)
-
+[Mockup linkki](https://www.fluidui.com/editor/live/preview/p_vVRm6GywS8Go3OOIX1QMEQUTQVBhkUGn.1459430581859)
+![Näkymä, jossa näytetään Pet capsule yrittäjän lisäpalvelut](https://cloud.githubusercontent.com/assets/16689353/14177042/0d9e9898-f75d-11e5-8cbe-02397a954d73.PNG)
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
 
