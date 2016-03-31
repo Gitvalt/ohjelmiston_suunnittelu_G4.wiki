@@ -23,7 +23,7 @@ Varmistetaan, että käyttäjätunnus ja salasana ovat oikein
 ### Linkit
 
   * Vaatimus: [REQID10202]() Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (3) sekuntia   
-  * Käyttötapaus: [UC12345]()
+  * Käyttötapaus: [Laatikon lisääminen käyttäjätiliin](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/K%C3%A4ytt%C3%B6tapaus:-Laatikon-lis%C3%A4%C3%A4minen-k%C3%A4ytt%C3%A4j%C3%A4tiliin)
   * Ominaisuus: [XXXXX]()
 
 ### Alkutilanne (Pre-state): 
