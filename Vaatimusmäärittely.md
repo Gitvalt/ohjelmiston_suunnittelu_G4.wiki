@@ -137,18 +137,25 @@ width="800" height="700" />
 
 ### Asiakaspolku Valvonta [Asiakasprofiili 4](Profiili 4) näkökulmasta
 <img src="https://www.lucidchart.com/publicSegments/view/a910364a-2e86-4d5a-92fa-d87867b9f638/image.png"
-width="800" height="700" />
+width="1000" height="700" />
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 
 
 
    * [Ominaisuus: Laatikon tilan tutkiminen](Ominaisuus: Laatikon tilan tutkiminen)
+
    * [Ominaisuus: Laatikon videopuhelu](Ominaisuus: Laatikon videopuhelu)
+
    * [Ominaisuus: Lemmikin etäruokinta automaatti](Ominaisuus: Lemmikin etäruokinta automaatti)
+
    * [Ominaisuus: Lemmikin profiilin luominen](Ominaisuus: Lemmikin profiilin luominen)
+
    * [Ominaisuus: Lisälaitteen liittäminen ja hallinta](Ominaisuus: Lisälaitteen liittäminen ja hallinta)
+
    * [Ominaisuus: Pet Capsule hoitopisteen lisäpalveluiden käyttäminen](Ominaisuus: Pet Capsule hoitopisteen lisäpalveluiden käyttäminen)
+
    * [Ominaisuus: Uuden kapselin yhdistäminen käyttäjätiliin](Ominaisuus: Uuden kapselin yhdistäminen käyttäjätiliin)
+
    * [Ominaisuus: Valvonta](Ominaisuus: Valvonta)
 
 
