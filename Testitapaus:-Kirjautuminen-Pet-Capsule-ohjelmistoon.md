@@ -50,8 +50,8 @@ esim
 ### Testin lopputilanne (End-State)
 
 esim.
- - Ensimmäinen kirjautuminen onnistui.
- - Seuraavan kirjautuminen epäonnistuu.
+ - Kirjautuminen palvelimella olevalla tunnuksella onnistuu.
+ - Kirjautuminen vääränlaisella tunnuksella epäonnistuu.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
