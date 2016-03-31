@@ -9,7 +9,7 @@ Ominaisuuden avulla asiakas pystyy ostaessaan uuden Pet Capsule-kapselin liittä
 
 ### Käyttötapaukset (Use Cases)
 
-* [Kapselin liittäminen käyttäjätiliin](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Käyttötapaus:-Laatikon-lisääminen-käyttäjätiliin)
+* [Kapselin liittäminen käyttäjätiliin](Käyttötapaus: Laatikon lisääminen käyttäjätiliin)
 
 ### Alustavat käyttäjätarinat (User Storys)
 
