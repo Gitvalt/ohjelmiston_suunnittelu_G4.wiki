@@ -10,6 +10,7 @@ Ominaisuuden avulla asiakas pystyy ostaessaan uuden Pet Capsule-kapselin liittä
 ### Käyttötapaukset (Use Cases)
 
 * [Kapselin liittäminen käyttäjätiliin](Käyttötapaus: Laatikon lisääminen käyttäjätiliin)
+[s](profiili 1)
 
 ### Alustavat käyttäjätarinat (User Storys)
 
