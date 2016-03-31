@@ -8,7 +8,6 @@ Linkki kurssin wikisivulle: https://github.com/JAMK-IT/TT0S0100-software-desing-
 
 [Ominaisuus: Pet Capsule hoitopisteen erikoispalveluiden käyttäminen](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Ominaisuus:-Pet-Capsule--hoitopisteen-erikoispalveluiden-k%C3%A4ytt%C3%A4minen)
 
-[Testitapaus: Pet Capsulen videopuhelu](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Testitapaus:-Pet-Capsulen-videopuhelu)
 <p>
 <b>!</b> Kaikki käyttötapauksiin, ominaisuuksiin ja testitapauksiin kuuluvat linkit täytyy korjata. Sivun otsikon ":"
  -merkki esti linkin luomisen sivuun.
