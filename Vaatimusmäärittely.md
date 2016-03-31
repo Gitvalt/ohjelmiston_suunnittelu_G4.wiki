@@ -142,7 +142,7 @@ width="1000" height="700" />
 
 
 
-   * [Ominaisuus: Laatikon tilan tutkiminen](Ominaisuus: Laatikon tilan tutkiminen)
+   * [Ominaisuus: Laatikon tilan tutkiminen](Ominaisuus Laatikon tilan tutkiminen)
 
    * [Ominaisuus: Laatikon videopuhelu](Ominaisuus: Laatikon videopuhelu)
 
