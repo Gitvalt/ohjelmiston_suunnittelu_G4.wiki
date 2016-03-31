@@ -20,7 +20,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 * _Käyttäjänä haluan, että pystyn tarkistamaan laatikon tilan milloin ikinä haluan_
 * _Huoltajana haluan, että mittauslaitteet ovat helposti vaihdettavissa laitevikojen sattuessa!_
-#3
+
 
 ### Käyttöliittymänäkymä/mock
 
