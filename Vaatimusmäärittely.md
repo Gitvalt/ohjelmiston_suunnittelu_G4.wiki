@@ -118,6 +118,9 @@ height="500"/>
 
 ## Palvelun osa-aluejako (Service Domain areas)
 
+
+
+
 ## Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
 
 ### Asiakaspolku käytöönotto [Asiakasprofiili 4](Profiili 4) näkökulmasta
