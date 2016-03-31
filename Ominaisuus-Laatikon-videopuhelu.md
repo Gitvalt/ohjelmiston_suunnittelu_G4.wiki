@@ -28,17 +28,18 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 <img src="https://cloud.githubusercontent.com/assets/16689353/14005737/d3405df6-f16e-11e5-92d9-320393b38737.JPG" width="800" height="500" />
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla Tervehdysviestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* Käyttäjä pystyy muodostamaan kuväyhteyden milloin haluaa
+* Kuväyhteyden pystyy muodostamaan sekä äänen kanssa että ilman ääniä
+
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
+* Yhteyden muodostus ei saa kestää enempääkuin 15 sekunttia
 * 
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+* Ei rajauksia
 
 
 ### Testauksessa huomioitavaa:
