@@ -6,6 +6,8 @@
 
 ### Päivityshistoria
 
+
+* versio 1.0 - 31.3.2016 - Valtteri Seuranen - testitapaus dokumentit muokkaaminen
 * versio 0.1 - 24.3.2016 - Valtteri Seuranen - testitapaus luotu
 
 ### Testin kuvaus
@@ -25,9 +27,9 @@ Pet Capsule -ohjelmistossa.
 
 ### Alkutilanne (Pre-state): 
 
-    * Käyttäjällä on tunnukset Pet Capsule-ohjelmistoon.
-    * Kapseli on käynnissä ja liitettynä käyttäjän Pet Capsule -käyttäjätiliin.
-    * Käyttäjä on onnistuneesti luonut yhteyden valitsemaansa kapseliin.
+ * Käyttäjällä on tunnukset Pet Capsule-ohjelmistoon.
+ * Kapseli on käynnissä ja liitettynä käyttäjän Pet Capsule -käyttäjätiliin.
+ * Käyttäjä on onnistuneesti luonut yhteyden valitsemaansa kapseliin.
 
 
 ### Testiaskeleet (Test Steps)
