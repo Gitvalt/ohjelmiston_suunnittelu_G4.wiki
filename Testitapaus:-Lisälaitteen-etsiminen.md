@@ -8,11 +8,12 @@
 
 ### Päivityshistoria
 
+* versio 0.2 - 24.03.2016 - Antti Lohtaja - lisätty aika
 * versio 0.1 - 24.03.2016 - Antti Lohtaja - testitapaus luotu
 
 ### Testin kuvaus
 
-Tarkista että lisälaitteen etsiminen ei kestä yli x s
+Tarkista että lisälaitteen etsiminen ei kestä yli 20 sekumtia.
 
 ### Testin tavoite
 
@@ -32,15 +33,11 @@ Palvelu saavutettavissa, lisälaitteen lisäys mahdollista.
 
 1. Kirjaudu palveluun
 2. Mene lisälaitteiden hallintaan
-3. Mittaa lisälaitteiden etsimiseen kuluva aika
-Toista 3. askele muutaman kerran.
+3. Mittaa lisälaitteiden etsimiseen kuluva aika. Toista muutaman kerran.
 
 ### Huomioitava testin aikana
 
-esim
- * *Huomioi:* esim. Kirjautumisen aikana näyttö ei välky
- * *Huomioi:* esim. Lokalisaatio ja kellon aika ovat samat kuin käyttäjän aiemin valitsemat.
- * *Huomioi:* esim. Tervetuloviesti ilmestyy välittömästi (alle 1s)
+-
 
 ### Testin lopputilanne (End-State)
 
@@ -48,5 +45,5 @@ Lisälaitteiden haku onnistui.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-PASS Lisälaitteiden etsimiseen kului aikaa <= x sekuntia
-FAIL Lisälaitteiden etsimiseen kului aikaa > x sekuntia
+PASS Lisälaitteiden etsimiseen kului aikaa <= 20 sekuntia
+FAIL Lisälaitteiden etsimiseen kului aikaa > 20 sekuntia
