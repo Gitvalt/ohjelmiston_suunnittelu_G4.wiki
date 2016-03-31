@@ -19,9 +19,9 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
-#3
+* _Käyttäjänä haluan, että oma lemmikkini löytyy listasta oli se sitten Kommando Varaani tai Kuristaja Boa_
+* _Ylläpitäjänä haluan, että Lemmikkejä on helppo lisätä listaan, jos siitä puuttuu jotain_
+
 
 ### Käyttöliittymänäkymä/mock
 
@@ -32,17 +32,15 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* Lemmikit pystyy järjestämään Aakkos ja yleisyys järjestykseen
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
+* Lemmikin pystyy lisäämään vaivattomasti
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+* Listan kuuluu kattaa kaikki Suomen Eläimen Pito Lain Pykälän §5.3 sisältämät eläimet
 
 
 ### Testauksessa huomioitavaa:
