@@ -51,7 +51,7 @@ Kuka omistaa dokumentin?
 * Yleiset vaatimukset (Functional Requirements)
 * Tunnistetut laadulliset /ei-toiminnalliset vaatimukset (Non-Functional Requirements)
 * Lähteet
-* Linkit
+
 
 
 
