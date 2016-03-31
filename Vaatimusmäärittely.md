@@ -212,33 +212,6 @@ width="800" height="700" />
 | VAL0002 | - | - | - | - | - |
 | VA0L003 | - | - | - | - | - |
 
-### Käytettävyys
-
-# Käyttöliittymä prototyyppi
-
-
-### Prototyypin esittely
-
-
-## Palvelun/ohjelmiston arkkitehtuuri
-
-
-### Luokkaehdokkaat (Class proposal)
-
-### Luokkamalli (Class Diagram)
-### Toiminta kuvaus (Sequence Diagram)
-
-### Sijoittelunäkymä (Deployment diagram
-
-## Riskiperustainen esi-testaussuunnitelma
-
-### Tunnistetut riskit ja testikohtee
-
-##  Julkaisusuunnitelma ja priorisointi
-### Priorisointi 
-
-
-## Standardit ja lähteet
 
 # Lähteet
 
