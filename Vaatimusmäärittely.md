@@ -50,18 +50,7 @@ Kuka omistaa dokumentin?
 * Riskit (Risks)
 * Yleiset vaatimukset (Functional Requirements)
 * Tunnistetut laadulliset /ei-toiminnalliset vaatimukset (Non-Functional Requirements)
-* Käytettävyys
-* Käyttöliittymä prototyyppi
-    * Prototyypin esittely
-    * Palvelun/ohjelmiston arkkitehtuuri
-    * Luokkaehdokkaat (Class proposal)
-    * Luokkamalli (Class Diagram)
-    * Toiminta kuvaus (Sequence Diagram)
-    * Sijoittelunäkymä (Deployment diagram
-* Riskiperustainen esi-testaussuunnitelma
-    * Tunnistetut riskit ja testikohtee
-* Julkaisusuunnitelma ja priorisointi
-    * Priorisointi
+
 
 
 
