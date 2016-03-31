@@ -144,19 +144,19 @@ width="1000" height="700" />
 
    * [Ominaisuus: Laatikon tilan tutkiminen](Ominaisuus Laatikon tilan tutkiminen)
 
-   * [Ominaisuus: Laatikon videopuhelu](Ominaisuus: Laatikon videopuhelu)
+   * [Ominaisuus: Laatikon videopuhelu](Ominaisuus Laatikon videopuhelu)
 
-   * [Ominaisuus: Lemmikin etäruokinta automaatti](Ominaisuus: Lemmikin etäruokinta automaatti)
+   * [Ominaisuus: Lemmikin etäruokinta automaatti](Ominaisuus Lemmikin etäruokinta automaatti)
 
-   * [Ominaisuus: Lemmikin profiilin luominen](Ominaisuus: Lemmikin profiilin luominen)
+   * [Ominaisuus: Lemmikin profiilin luominen](Ominaisuus Lemmikin profiilin luominen)
 
-   * [Ominaisuus: Lisälaitteen liittäminen ja hallinta](Ominaisuus: Lisälaitteen liittäminen ja hallinta)
+   * [Ominaisuus: Lisälaitteen liittäminen ja hallinta](Ominaisuus Lisälaitteen liittäminen ja hallinta)
 
-   * [Ominaisuus: Pet Capsule hoitopisteen lisäpalveluiden käyttäminen](Ominaisuus: Pet Capsule hoitopisteen lisäpalveluiden käyttäminen)
+   * [Ominaisuus: Pet Capsule hoitopisteen lisäpalveluiden käyttäminen](Ominaisuus Pet Capsule hoitopisteen lisäpalveluiden käyttäminen)
 
-   * [Ominaisuus: Uuden kapselin yhdistäminen käyttäjätiliin](Ominaisuus: Uuden kapselin yhdistäminen käyttäjätiliin)
+   * [Ominaisuus Uuden kapselin yhdistäminen käyttäjätiliin](Ominaisuus: Uuden kapselin yhdistäminen käyttäjätiliin)
 
-   * [Ominaisuus: Valvonta](Ominaisuus: Valvonta)
+   * [Ominaisuus Valvonta](Ominaisuus: Valvonta)
 
 
 ## Käyttötapaukset
@@ -172,24 +172,23 @@ width="1000" height="700" />
 ### Herkun antaminen lemmikille
 
 
-   * [Herkun antaminen](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Käyttötapaus:-Käyttäjä-haluaa-antaa-herkun-lemmikille)
+   * [Herkun antaminen](Käyttötapaus Käyttäjä haluaa antaa herkun lemmikille)
 
 ### Laatikon asetuksien muokkaaminen
 
-   * [Laatikon asetuksien muokkaaminen](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Käyttötapaus:-Laatikon-asetuksien-muokkaaminen)
+   * [Laatikon asetuksien muokkaaminen](Käyttötapaus Laatikon asetuksien muokkaaminen)
 
 ### Laatikon lisääminen käyttäjätiliin
    
-
-   * [Pet Capsule-laatikon lisääminen](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Käyttötapaus:-Laatikon-lisääminen-käyttäjätiliin)
+   * [Pet Capsule-laatikon lisääminen](Käyttötapaus Laatikon lisääminen käyttäjätiliin)
 
 ### Lisälaitteen asentaminen Pet Capsule -laatikkoon
 
-   * [Lisälaitteen asentaminen](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Käyttötapaus:-Lisälaitteen-yhdistäminen-laitteeseen)
+   * [Lisälaitteen asentaminen](Käyttötapaus Lisälaitteen yhdistäminen laitteeseen)
 
 ### Videopuhelun muodostaminen
 
-   * [Videopuhelun muodostaminen](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Käyttötapaus:-Videopuhelun-muodostaminen)
+   * [Videopuhelun muodostaminen](Käyttötapaus Videopuhelun muodostaminen)
 
 
 ## Riskit  (Risks)
