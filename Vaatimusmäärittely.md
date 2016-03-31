@@ -134,20 +134,24 @@ width="800" height="700" />
 width="800" height="700" />
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 
-### 1.	Laatikon videopuhelu
-  * Väh. 480p kamera
-  * Mikrofoni
-  * Kaiutin
 
-### 2.  Laatikon tämänhetkisen tilan tutkiminen
-### 3.  Lemmikin etäruokinta automaatti
-  * Säiliö
-  * Annostelija
 
-### 4.  Lemmikin profiilin tekeminen
-### 5.  Lisälaitteiden liittäminen
-### 6.  Kapselin yhdistäminen käyttäjätiliin
-### 7.  Valvonta
+   * [Laatikon tilan tutkiminen](Laatikon tilan tutkiminen)
+
+   * [Laatikon videopuhelu](Laatikon videopuhelu)
+
+   * [Lemmikin etäruokinta automaatti](Lemmikin etäruokinta automaatti)
+
+   * [Lemmikin profiilin luominen](Lemmikin profiilin luominen)
+
+   * [Lisälaitteen liittäminen ja hallinta](Lisälaitteen liittäminen ja hallinta)
+
+   * [Pet Capsule hoitopisteen lisäpalveluiden käyttäminen](Pet Capsule hoitopisteen lisäpalveluiden käyttäminen)
+   
+   * [Uuden kapselin yhdistäminen käyttäjätiliin](Uuden kapselin yhdistäminen käyttäjätiliin)
+   
+   * [Valvonta](Valvonta)
+
 
 ## Käyttötapaukset
 
