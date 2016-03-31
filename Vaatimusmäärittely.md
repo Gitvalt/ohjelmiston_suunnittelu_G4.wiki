@@ -142,21 +142,14 @@ width="800" height="700" />
 
 
 
-   * [Laatikon tilan tutkiminen](Laatikon tilan tutkiminen)
-
-   * [Laatikon videopuhelu](Laatikon videopuhelu)
-
-   * [Lemmikin etäruokinta automaatti](Lemmikin etäruokinta automaatti)
-
-   * [Lemmikin profiilin luominen](Lemmikin profiilin luominen)
-
-   * [Lisälaitteen liittäminen ja hallinta](Lisälaitteen liittäminen ja hallinta)
-
-   * [Pet Capsule hoitopisteen lisäpalveluiden käyttäminen](Pet Capsule hoitopisteen lisäpalveluiden käyttäminen)
-   
-   * [Uuden kapselin yhdistäminen käyttäjätiliin](Uuden kapselin yhdistäminen käyttäjätiliin)
-   
-   * [Valvonta](Valvonta)
+   * [Ominaisuus: Laatikon tilan tutkiminen](Ominaisuus: Laatikon tilan tutkiminen)
+   * [Ominaisuus: Laatikon videopuhelu](Ominaisuus: Laatikon videopuhelu)
+   * [Ominaisuus: Lemmikin etäruokinta automaatti](Ominaisuus: Lemmikin etäruokinta automaatti)
+   * [Ominaisuus: Lemmikin profiilin luominen](Ominaisuus: Lemmikin profiilin luominen)
+   * [Ominaisuus: Lisälaitteen liittäminen ja hallinta](Ominaisuus: Lisälaitteen liittäminen ja hallinta)
+   * [Ominaisuus: Pet Capsule hoitopisteen lisäpalveluiden käyttäminen](Ominaisuus: Pet Capsule hoitopisteen lisäpalveluiden käyttäminen)
+   * [Ominaisuus: Uuden kapselin yhdistäminen käyttäjätiliin](Ominaisuus: Uuden kapselin yhdistäminen käyttäjätiliin)
+   * [Ominaisuus: Valvonta](Ominaisuus: Valvonta)
 
 
 ## Käyttötapaukset
