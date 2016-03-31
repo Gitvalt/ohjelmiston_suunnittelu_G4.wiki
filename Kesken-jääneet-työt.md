@@ -10,13 +10,13 @@ Linkki kurssin wikisivulle: https://github.com/JAMK-IT/TT0S0100-software-desing-
 
 [Testitapaus: Pet Capsulen videopuhelu](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Testitapaus:-Pet-Capsulen-videopuhelu)
 <p>
-! Kaikki käyttötapauksiin, ominaisuuksiin ja testitapauksiin kuuluvat linkit täytyy korjata. Sivun otsikon ":"
+`! Kaikki käyttötapauksiin, ominaisuuksiin ja testitapauksiin kuuluvat linkit täytyy korjata. Sivun otsikon ":"
  -merkki esti linkin luomisen sivuun.
 <p>
 Eli:<br>
 Esim.<br>
 Sivun otsikko = "Ominaisuus: Laatikon tilan tutkiminen" linkitys ei toimi<br>
-Sivun otsikko = "Ominaisuus Laatikon tilan tutkiminen" linkitys toimii
+Sivun otsikko = "Ominaisuus Laatikon tilan tutkiminen" linkitys toimii`
 
 
 <hr>
