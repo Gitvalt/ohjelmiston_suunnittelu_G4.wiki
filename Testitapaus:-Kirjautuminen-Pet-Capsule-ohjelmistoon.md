@@ -57,3 +57,6 @@ esim.
 
 PASS Kirjautuminen onnistui palvelussa olevilla tunnuksilla, mutta jos tunnuksia ei ollut palvelimella, niin sisäänkirjautuminen estettiin.
 <p>FAIL Kirjautuminen onnistui tunnuksilla, jotka eivät ole Pet Capsule-palvelimella, tai väärinkirjoitetulla tunnuksella. 
+<p>FAIL Kirjautuminen ei onnistunut millään tunnuksilla.
+<p>FAIL Kirjautuminen onnistuu millä tahansa tunnuksilla.
+
