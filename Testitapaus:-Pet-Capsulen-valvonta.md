@@ -33,3 +33,14 @@ Tarkistetaan että Laatikko lähettää oikeita tietoja sovellukseen
 
 esim
  * *Huomioi:* Onko tiedot identtiset 
+
+### Testin lopputulos (End-State)
+
+* Mittareiden antamat tiedot olivat hyväksyttävän yhtäläiset Sovelluksen antamiin tietoihin
+* Mittarit toimivat 
+
+### Testin "tuomio"/tulos (Pass/Fail Criteria):
+
+PASS Laite lähetti tiedot Sovellukseen ja tiedot olivat hyväksytyn virhemarginaalin sisällä
+
+FAIL Laite ei lähettänyt tietoja sovellukseen tai tiedot olivat väärin yli hyväksytyn virhemarginaalin
