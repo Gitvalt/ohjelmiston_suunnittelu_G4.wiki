@@ -1,11 +1,10 @@
 # Laatikon videopuhelun muodostaminen
 
-* Status (Ehdotus)
+* Status 
 
 ### Kuvaus
 
 Ominaisuus, jonka avulla käyttäjä pystyy luomaan yhteyden tietokoneelta tai mobiililaitteelta hänen omistamaansa Pet capusle-tuotteeseen. Käyttäjä pystyy olemaan videopuhelu yhteydessä tuotteeseen (ääni ja videokuva).
-(kerro jotain pilvipalvelimen käyttämisestä yhteyden muodostamisessa...)
 
 ### Käyttötapaukset (Use Cases)
 
@@ -17,7 +16,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
+* _Käyttäjänä haluan, että Tervehdysviesti on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
 * _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
 #3
 
@@ -29,7 +28,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 <img src="https://cloud.githubusercontent.com/assets/16689353/14005737/d3405df6-f16e-11e5-92d9-320393b38737.JPG" width="800" height="500" />
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
+* Käyttäjä näkee jatkuvasti ruudulla Tervehdysviestin
 * Tervehdysviesti on pääkäyttäjän muokattavissa
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
