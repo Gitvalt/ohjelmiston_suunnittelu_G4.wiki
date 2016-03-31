@@ -6,7 +6,8 @@
 
 ### Päivityshistoria
 
-* versio 0.1 - 24.3.2016 - Valtteri Seuranen - testitapaus luotu
+* versio 1.0 - 31.3.2016 - Valtteri Seuranen - testitapaus dokumentin uudelleen muotoilua.
+* versio 0.5 - 24.3.2016 - Valtteri Seuranen - testitapaus luotu
 
 ### Testin kuvaus
 
@@ -32,12 +33,6 @@ Varmistetaan, että käyttäjätunnus ja salasana ovat oikein
    * Käyttäjällä on verkkoyhteys.
 
 ### Testiaskeleet (Test Steps)
-
-esim
-Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
- 1. Aseta palvelun kuormitus
- 2. Mittaa kirjaantumiseen kuluva aika
- 3. Kirjaudu ulos palvelusta
 
 Testataan kirjautumisen toimivuutta kokeilemalla erilaisilla tunnuksilla.
 Testataan ohjelman toimivuutta kokeilmalla palvelua palvelimella olevilla tunnuksilla ja tunnuksilla, jotka eivät ole olemassa palvelimella.
