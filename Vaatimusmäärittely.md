@@ -33,14 +33,20 @@ Kuka omistaa dokumentin?
 * Yleinen palvelun asiakaspolku (General Customer Journey)
 * Palvelun osa-aluejako (Service Domain areas)
 * Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
-    * Asiakaspolku käytöönotto [asiakasprofiili_1] näkökulmasta
-    * Asiakaspolku tuotteen takuukorjaus [asiakasprofiili_2] näkökulmasta
-    * Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
+    * Asiakaspolku käytöönotto Asiakasprofiili 4 näkökulmasta
+    * Asiakaspolku videopuhelun käyttäminen Asiakasprofiili 4 näkökulmasta
+    * Asiakaspolku tuotteen lisäosan käyttöönotto Asiakasprofiili 4 näkökulmasta
+    * Asiakaspolku valvonta Asiakasprofiili 2 näkökulmasta
 * Tärkeimmät piirteet/ominaisuudet (Features)
-    * Ominaisuus 1
-    * Ominaisuus 2
-    * Ominaisuus 3
-    * Ominaisuus 4
+    *  Laatikon tilan tutkiminen
+    *  Laatikon videopuhelu
+    *  Lemmikin etäruokinta automaatti
+    *  Lemmikin profiilin luominen
+    *  Lisälaitteen liittäminen ja hallinta
+    *  Pet Capsule hoitopisteen lisäpalveluiden käyttäminen
+    *  Uuden kapselin yhdistäminen käyttäjätiliin
+    *  Valvonta
+
 * Käyttötapaukset
 * Tärkeimmät käyttötapaukset kuvana
     * Käyttötapaus 1
