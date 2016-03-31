@@ -204,5 +204,3 @@ width="800" height="700" />
 
 
 # Lähteet
-
-# Lähteitä
