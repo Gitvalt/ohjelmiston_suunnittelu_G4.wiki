@@ -4,7 +4,7 @@
 
 ## Pet Capsule-palvelun/ohjelmiston vaatimusmäärittely
 
-Dokumentin versionumero 0.5
+Dokumentin versionumero 0.9
 
 ### Materiaalin luokittelu
 
