@@ -19,15 +19,15 @@ Kuka omistaa dokumentin?
 ## Sisältö
 
 
-* [Materiaalin luokittelu](#materiaalin-luokittelu)
-* [Oikeudet]
-* [Sisältö]
-* [Johdatus]
-* [Lyhyt tuote/palvelukuvaus/asiakastarina]
-* [Tilaaja]
-* [Toimittaja]
-* [Aikataulu]
-* [Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat (Stakeholders and customers)]
+* Materiaalin luokittelu
+* Oikeudet
+* Sisältö
+* Johdatus
+* Lyhyt tuote/palvelukuvaus/asiakastarina
+* Tilaaja
+* Toimittaja
+* Aikataulu
+* Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat (Stakeholders and customers)
     * Sidosryhmät (Stakeholders)
 * Asiakasprofiilit (Customer Profiles)
 * Sidosryhmäkartta (Stakeholder map)
