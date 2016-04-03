@@ -42,7 +42,7 @@ Mockup hahmoitelma tilankatselu sivusta:
 * Käyttäjän on voitava halutessaan päivittää laatikon tilasta näytetyt tiedot manuaalisesti.
 
 ### Ominaisuuteen liittyvät rajaukset
-...
+* 
 
 ### Testauksessa huomioitavaa:
 Workinprogress...
