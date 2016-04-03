@@ -19,15 +19,15 @@ Kuka omistaa dokumentin?
 ## Sisältö
 
 
-* Materiaalin luokittelu
-* Oikeudet
-* Sisältö
-* Johdatus
-* Lyhyt tuote/palvelukuvaus/asiakastarina
-* Tilaaja
-* Toimittaja
-* Aikataulu
-* Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat (Stakeholders and customers)
+* [Materiaalin luokittelu](materiaalin-luokittelu)
+* [Oikeudet]
+* [Sisältö]
+* [Johdatus]
+* [Lyhyt tuote/palvelukuvaus/asiakastarina]
+* [Tilaaja]
+* [Toimittaja]
+* [Aikataulu]
+* [Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat (Stakeholders and customers)]
     * Sidosryhmät (Stakeholders)
 * Asiakasprofiilit (Customer Profiles)
 * Sidosryhmäkartta (Stakeholder map)
@@ -47,7 +47,6 @@ Kuka omistaa dokumentin?
     *  Pet Capsule hoitopisteen lisäpalveluiden käyttäminen
     *  Uuden kapselin yhdistäminen käyttäjätiliin
     *  Valvonta
-
 * Käyttötapaukset
 * Tärkeimmät käyttötapaukset kuvana
     * Käyttötapaus 1
