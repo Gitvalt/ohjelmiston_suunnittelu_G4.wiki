@@ -49,10 +49,11 @@ Kuka omistaa dokumentin?
     *  Valvonta
 * Käyttötapaukset
 * Tärkeimmät käyttötapaukset kuvana
-    * Käyttötapaus 1
-    * Käyttötapaus 2
-    * Käyttötapaus 3
-    * Käyttötapaus 4
+    * Herkun antaminen lemmikille
+    * Laatikon asetuksien muokkaaminen
+    * Laatikon lisääminen käyttäjätiliin
+    * Lisälaitteen asentaminen Pet Capsule -laatikkoon
+    * Videopuhelun muodostaminen
 * Riskit (Risks)
 * Yleiset vaatimukset (Functional Requirements)
 * Tunnistetut laadulliset /ei-toiminnalliset vaatimukset (Non-Functional Requirements)
