@@ -19,7 +19,7 @@ Kuka omistaa dokumentin?
 ## Sisältö
 
 
-* [Materiaalin luokittelu](materiaalin-luokittelu)
+* [Materiaalin luokittelu](#materiaalin-luokittelu)
 * [Oikeudet]
 * [Sisältö]
 * [Johdatus]
