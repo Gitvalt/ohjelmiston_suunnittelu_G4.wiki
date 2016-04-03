@@ -45,8 +45,7 @@ Mockup hahmoitelma tilankatselu sivusta:
 * 
 
 ### Testauksessa huomioitavaa:
-Workinprogress...
-
+* Testauksen aikana on varmistettava, että laatikon tilan tiedot ovat ajantasalla ja ne myös päivittyvät sopivin aikavälein.
 
 ### Aikataulu/Roadmap
 
