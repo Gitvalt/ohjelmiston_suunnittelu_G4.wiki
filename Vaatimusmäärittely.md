@@ -48,7 +48,7 @@ Kuka omistaa dokumentin?
     *  Uuden kapselin yhdistäminen käyttäjätiliin
     *  Valvonta
 * Käyttötapaukset
-* Tärkeimmät käyttötapaukset kuvana
+    * Tärkeimmät käyttötapaukset kuvana
     * Herkun antaminen lemmikille
     * Laatikon asetuksien muokkaaminen
     * Laatikon lisääminen käyttäjätiliin
