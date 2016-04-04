@@ -66,7 +66,7 @@ Kuka omistaa dokumentin?
 
 ## Johdatus
 
-Tämä dokumentti on määrittelee Pet Capsule -laattikko tuotteen.
+Tämä dokumentti on määrittelee Pet Capsule -laatikko tuotteen.
 Pet Capsule Oy on startup yritys, jolla on "Pet Capsule Concept" niminen tuote.
 
 
@@ -212,15 +212,15 @@ width="1000" height="700" />
 ## Tunnistetut toiminnnalliset vaatimukset (Functional Requirements)
 | VaatimusID | Kuvaus | Tyyppi |Osa-alue | Vastuullinen | Prioriteetti |
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| VAT0001 | - | - | - | - | - |
-| VAT0002 | - | - | - | - | - |
-| VAT0003 | - | - | - | - | - |
+| VAT0001 | Käyttäjän täytyy olla mahdollista muodostaa videokuvayhteys milloin tahansa | - | - | - | - |
+| VAT0002 | Videoyhteys voidaan muodostaa äänen kanssa tai ilman | - | - | - | - |
+| VAT0003 | Lemmikit voidaan järjestää aakkosjärjestykseen tai yleisyysjärjestykseen | - | - | - | - |
 
 ## Tunnistetut laadulliset /ei-toiminnalliset vaatimukset (Non-Functional Requirements)
 | VaatimusID | Kuvaus | Tyyppi |Osa-alue | Vastuullinen | Prioriteetti |
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| VAL0001 | - | - | - | - | - |
-| VAL0002 | - | - | - | - | - |
+| VAL0001 | Videoyhteyden muodostamiseen ei saa kestää enempää kuin 15 sekunttia | - | - | - | - |
+| VAL0002 | Lemmikin lisäämisprosessi pitää olla vaivotonta | - | - | - | - |
 | VA0L003 | - | - | - | - | - |
 
 
