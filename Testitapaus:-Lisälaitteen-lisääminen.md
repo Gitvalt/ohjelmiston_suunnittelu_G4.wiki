@@ -22,8 +22,8 @@ Pet Capsule -ohjelmistossa.
 ### Linkit
 
   * Vaatimus: [REQID10202]() Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (3) sekuntia   
-  * Käyttötapaus: [UC12345]()
-  * Ominaisuus: [XXXXX]()
+  * Käyttötapaus: [Lisälaitteen yhdistäminen laatikkoon](Käyttötapaus Lisälaitteen yhdistäminen laitteeseen)
+  * Ominaisuus: [Lisälaitteiden liittäminen ja hallinta](Ominaisuus Lisälaitteiden liittäminen ja hallinta)
 
 ### Alkutilanne (Pre-state): 
 
