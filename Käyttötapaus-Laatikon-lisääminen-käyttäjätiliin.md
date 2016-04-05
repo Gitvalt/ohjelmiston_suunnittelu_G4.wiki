@@ -11,7 +11,7 @@ tiliinsä Pet Capsule -ohjelmiston avulla käyttäen kapselin mukana tulluta koo
 
 ###Laatija   Valtteri Seuranen
 
-  * 24.3.2016, ver. 0.5v 
+  * 24.3.2016, ver. 1.0v 
   * Käyttötapaus kuuluu uuden laatikon käyttöönotto prosessiin
 	
 ### Käyttäjäroolit
