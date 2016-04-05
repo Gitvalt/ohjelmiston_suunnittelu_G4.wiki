@@ -212,9 +212,9 @@ width="1000" height="700" />
 ## Tunnistetut toiminnnalliset vaatimukset (Functional Requirements)
 | VaatimusID | Kuvaus | Tyyppi |Osa-alue | Vastuullinen | Prioriteetti |
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| VAT0001 | Käyttäjän täytyy olla mahdollista muodostaa videokuvayhteys milloin tahansa | - | - | - | - |
-| VAT0002 | Videoyhteys voidaan muodostaa äänen kanssa tai ilman | - | - | - | - |
-| VAT0003 | Lemmikit voidaan järjestää aakkosjärjestykseen tai yleisyysjärjestykseen | - | - | - | - |
+| VAT0001 | - | - | - | - | - |
+| VAT0002 | - | - | - | - | - |
+| VAT0003 |  | - | - | - | - |
 
 ## Tunnistetut laadulliset /ei-toiminnalliset vaatimukset (Non-Functional Requirements)
 | VaatimusID | Kuvaus | Tyyppi |Osa-alue | Vastuullinen | Prioriteetti |
