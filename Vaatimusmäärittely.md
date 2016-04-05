@@ -28,8 +28,8 @@ Kuka omistaa dokumentin?
     * Sidosryhmät (Stakeholders)
     * Asiakasprofiilit (Customer Profiles)
     * Sidosryhmäkartta (Stakeholder map)
-* [Yleinen palvelun asiakaspolku (General Customer Journey)](yleinen-palvelun-asiakaspolku-general-customer-journey)
-* [Palvelun osa-aluejako (Service Domain areas)](palvelun-osa-aluejako-service-domain-areas)
+* [Yleinen palvelun asiakaspolku (General Customer Journey)](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Vaatimusm%C3%A4%C3%A4rittely#yleinen-palvelun-asiakaspolku-general-customer-journey)
+* [Palvelun osa-aluejako (Service Domain areas)](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Vaatimusm%C3%A4%C3%A4rittely#palvelun-osa-aluejako-service-domain-areas)
 * [Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Vaatimusm%C3%A4%C3%A4rittely#t%C3%A4rkeimm%C3%A4t-asiakaspolut-customer-journey-maps-valituiden-asiakasprofiilien-n%C3%A4k%C3%B6kulmasta)
     * Asiakaspolku käytöönotto Asiakasprofiili 4 näkökulmasta
     * Asiakaspolku videopuhelun käyttäminen Asiakasprofiili 4 näkökulmasta
