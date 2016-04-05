@@ -16,8 +16,12 @@ Käyttäjä muokkaa yksittäisen laatikon asetuksia.
 	
 ### Käyttäjäroolit
 
-  * Asiakas   Muokaamisoikeus
+  * Asiakas   <t>Muokaamisoikeus
   * Asentaja  Muokaamisoikeus
+| Käyttäjä      | oikeudet           |
+| ------------- |:-------------:|
+| Asiakas      | luku- ja muokkausoikeus  |
+| Asentaja      | luku- ja muokkausoikeus |
 
 ### Esitiedot/ehdot	
 
