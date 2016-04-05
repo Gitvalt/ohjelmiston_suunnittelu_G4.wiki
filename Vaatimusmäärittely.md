@@ -26,8 +26,8 @@ Kuka omistaa dokumentin?
     * Aikataulu
 * Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat (Stakeholders and customers)
     * Sidosryhmät (Stakeholders)
-* Asiakasprofiilit (Customer Profiles)
-* Sidosryhmäkartta (Stakeholder map)
+    * Asiakasprofiilit (Customer Profiles)
+    * Sidosryhmäkartta (Stakeholder map)
 * Yleinen palvelun asiakaspolku (General Customer Journey)
 * Palvelun osa-aluejako (Service Domain areas)
 * Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
@@ -82,7 +82,6 @@ Pet Capsule
 
 Ryhmä G4
 
-
 ### Aikataulu
 
 | Etappi | Alkaa | Loppuu | | | 
@@ -99,7 +98,7 @@ Ryhmä G4
 
 
 
-## Asiakasprofiilit (Customer Profiles)
+### Asiakasprofiilit (Customer Profiles)
 
   * [Profiili 1](Profiili 1), Tero Terävä, 25, Hifistelijä
   * [Profiili 2](Profiili 2), Pekka Routa, 50, työtön
@@ -107,7 +106,7 @@ Ryhmä G4
   * [Profiili 4](Profiili 4), Marjatta Kaneli, 73, Eläkeläinen
 
 
-## Sidosryhmäkartta (Stakeholder map)
+### Sidosryhmäkartta (Stakeholder map)
 <img src="https://www.lucidchart.com/publicSegments/view/1bd0326b-215b-4290-922f-f51c6535cdc9/image.jpeg" width="700"
 height="500"/>
 
