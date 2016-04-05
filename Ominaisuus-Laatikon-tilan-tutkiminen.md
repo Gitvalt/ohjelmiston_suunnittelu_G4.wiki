@@ -10,7 +10,8 @@ Ominaisuus, jonka avulla käyttäjä pystyy tutkimaan laatikon nykyisen tilan (e
 
 ### Käyttötapaukset (Use Cases)
 
-
+* [Käyttötapaus: videopuhelun muodostaminen](Käyttötapaus Videopuhelun muodostaminen)
+* [Käyttötapaus: herkun antaminen lemmikille](Käyttötapaus Käyttäjä haluaa antaa herkun lemmikille)
 
 ### Alustavat käyttäjätarinat (User Storys)
 
