@@ -19,23 +19,23 @@ Kuka omistaa dokumentin?
 ## Sisältö
 
 * Sisältö
-* Johdatus
+* [Johdatus](johdatus)
     * Lyhyt tuote/palvelukuvaus/asiakastarina
     * Tilaaja
     * Toimittaja
     * Aikataulu
-* Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat (Stakeholders and customers)
+* [Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat (Stakeholders and customers)](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Vaatimusm%C3%A4%C3%A4rittely#palvelunohjelmiston-tunnistetut-sidosryhm%C3%A4t-ja-asiakkaat-stakeholders-and-customers)
     * Sidosryhmät (Stakeholders)
     * Asiakasprofiilit (Customer Profiles)
     * Sidosryhmäkartta (Stakeholder map)
-* Yleinen palvelun asiakaspolku (General Customer Journey)
-* Palvelun osa-aluejako (Service Domain areas)
-* Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
+* [Yleinen palvelun asiakaspolku (General Customer Journey)](yleinen-palvelun-asiakaspolku-general-customer-journey)
+* [Palvelun osa-aluejako (Service Domain areas)](palvelun-osa-aluejako-service-domain-areas)
+* [Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Vaatimusm%C3%A4%C3%A4rittely#t%C3%A4rkeimm%C3%A4t-asiakaspolut-customer-journey-maps-valituiden-asiakasprofiilien-n%C3%A4k%C3%B6kulmasta)
     * Asiakaspolku käytöönotto Asiakasprofiili 4 näkökulmasta
     * Asiakaspolku videopuhelun käyttäminen Asiakasprofiili 4 näkökulmasta
     * Asiakaspolku tuotteen lisäosan käyttöönotto Asiakasprofiili 4 näkökulmasta
     * Asiakaspolku valvonta Asiakasprofiili 2 näkökulmasta
-* Tärkeimmät piirteet/ominaisuudet (Features)
+* [Tärkeimmät piirteet/ominaisuudet (Features)](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Vaatimusm%C3%A4%C3%A4rittely#t%C3%A4rkeimm%C3%A4t-piirteetominaisuudet-features)
     *  Laatikon tilan tutkiminen
     *  Laatikon videopuhelu
     *  Lemmikin etäruokinta automaatti
@@ -44,17 +44,18 @@ Kuka omistaa dokumentin?
     *  Pet Capsule hoitopisteen lisäpalveluiden käyttäminen
     *  Uuden kapselin yhdistäminen käyttäjätiliin
     *  Valvonta
-* Käyttötapaukset
+* [Käyttötapaukset](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Vaatimusm%C3%A4%C3%A4rittely#k%C3%A4ytt%C3%B6tapaukset)
     * Tärkeimmät käyttötapaukset kuvana
     * Herkun antaminen lemmikille
     * Laatikon asetuksien muokkaaminen
     * Laatikon lisääminen käyttäjätiliin
     * Lisälaitteen asentaminen Pet Capsule -laatikkoon
     * Videopuhelun muodostaminen
-* Riskit (Risks)
-* Yleiset vaatimukset (Functional Requirements)
-* Tunnistetut laadulliset /ei-toiminnalliset vaatimukset (Non-Functional Requirements)
-* Lähteet
+* [Riskit (Risks)](riskit-risks)
+* [Yleiset vaatimukset (Functional Requirements)](yleiset-vaatimukset-functional-requirements)
+* [Tunnistetut toiminnaliset vaatimukset](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Vaatimusm%C3%A4%C3%A4rittely#tunnistetut-toiminnnalliset-vaatimukset-functional-requirements)
+* [Tunnistetut laadulliset /ei-toiminnalliset vaatimukset (Non-Functional Requirements)](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Vaatimusm%C3%A4%C3%A4rittely#tunnistetut-laadulliset-ei-toiminnalliset-vaatimukset-non-functional-requirements)
+* [Lähteet](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Vaatimusm%C3%A4%C3%A4rittely#l%C3%A4hteet)
 
 
 
