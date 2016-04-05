@@ -51,9 +51,9 @@ Kuka omistaa dokumentin?
     * Laatikon lisääminen käyttäjätiliin
     * Lisälaitteen asentaminen Pet Capsule -laatikkoon
     * Videopuhelun muodostaminen
-* [Riskit (Risks)](riskit--risks)
-* [Yleiset vaatimukset (Functional Requirements)](yleiset-vaatimukset-functional-requirements)
-* [Tunnistetut toiminnaliset vaatimukset](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Vaatimusm%C3%A4%C3%A4rittely#tunnistetut-toiminnnalliset-vaatimukset-functional-requirements)
+* [Riskit (Risks)](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Vaatimusm%C3%A4%C3%A4rittely#riskit--risks)
+* [Yleiset vaatimukset (Functional Requirements)](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Vaatimusm%C3%A4%C3%A4rittely#yleiset-vaatimukset-functional-requirements)
+* [Tunnistetut toiminnaliset vaatimukset (https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Vaatimusm%C3%A4%C3%A4rittely#tunnistetut-toiminnnalliset-vaatimukset-functional-requirements)
 * [Tunnistetut laadulliset /ei-toiminnalliset vaatimukset (Non-Functional Requirements)](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Vaatimusm%C3%A4%C3%A4rittely#tunnistetut-laadulliset-ei-toiminnalliset-vaatimukset-non-functional-requirements)
 * [Lähteet](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Vaatimusm%C3%A4%C3%A4rittely#l%C3%A4hteet)
 
