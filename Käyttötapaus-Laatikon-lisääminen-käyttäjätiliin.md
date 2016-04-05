@@ -1,4 +1,4 @@
-## Kapselin liittäminen käyttäjätiliin
+## Laatikon lisääminen käyttäjätiliin
 
 Käyttäjä yhdistää uuden kapselinsa verkkoon ja määrittää laatikon oletusasetukset. Käyttäjä liittää kapselin
 tiliinsä Pet Capsule -ohjelmiston avulla käyttäen kapselin mukana tulluta koodia.
@@ -16,7 +16,10 @@ tiliinsä Pet Capsule -ohjelmiston avulla käyttäen kapselin mukana tulluta koo
 	
 ### Käyttäjäroolit
 
-  * Asiakas/Asentaja  Tietokoneen tai mobiililaitteen admin tunnukset.
+| Käyttäjä      | oikeudet           |
+| ------------- |:-------------:|
+| Asiakas      | luku- ja muokkausoikeus  |
+| Asentaja      | luku- ja muokkausoikeus |
 
 ### Esitiedot/ehdot	
 
@@ -52,6 +55,5 @@ Käyttäjä pystyy nyt luomaan yhteyden Pet Capsule-ohjelmistolla uuteen kapseli
 
 ### Käyttötiheys
 
-Uuden kapselin käyttöönoton yhteydessä.
-
-### Muuta	
+Suoritetaan uuden kapselin käyttöönoton yhteydessä sekä uuden kapselin hankinnan yhteydessä.
+	
