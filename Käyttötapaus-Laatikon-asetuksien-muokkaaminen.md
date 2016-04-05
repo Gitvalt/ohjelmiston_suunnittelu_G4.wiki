@@ -53,5 +53,3 @@ Lopputuloksena asiakas on onnistuneesti päivittänyt haluamansa kapselin tietoj
 ### Käyttötiheys
 
 Uuden kapselin käyttöönoton yhteydessä. Muuten ehkä n. 2 kertaa vuodessa.
-
-### Muuta	
