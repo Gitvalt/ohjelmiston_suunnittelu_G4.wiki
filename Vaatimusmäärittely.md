@@ -18,9 +18,6 @@ Kuka omistaa dokumentin?
 
 ## Sisältö
 
-
-* Materiaalin luokittelu
-* Oikeudet
 * Sisältö
 * Johdatus
     * Lyhyt tuote/palvelukuvaus/asiakastarina
