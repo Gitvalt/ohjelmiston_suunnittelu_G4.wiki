@@ -2,21 +2,20 @@ Linkki kurssin wikisivulle: https://github.com/JAMK-IT/TT0S0100-software-desing-
 
 # KORJATTAVAA!!!!
 
-[Ominaisuus: Laatikon tilan tutkiminen](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Ominaisuus:-Laatikon-tilan-tutkiminen)
-
 [Ominaisuus: Lemmikin etäruokinta automaatti](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Ominaisuus:-Lemmikin-et%C3%A4ruokinta-automaatti)
 
-[Ominaisuus: Pet Capsule hoitopisteen erikoispalveluiden käyttäminen](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Ominaisuus:-Pet-Capsule--hoitopisteen-erikoispalveluiden-k%C3%A4ytt%C3%A4minen)
+Vaatimusmäärittely
+ * Sidosryhmät
+ * Palvelun osa-aluejako
+ * Riskit
+ * Yleiset vaatimukset
+ * Tunnistetut toiminnalliset vaatimukset
+ * tunnistetut laadulliset / ei-toiminnalliset vaatimukset
+ * lähteet?
 
-<p>
-<b>!</b> Kaikki käyttötapauksiin, ominaisuuksiin ja testitapauksiin kuuluvat linkit täytyy korjata. Sivun otsikon ":"
- -merkki esti linkin luomisen sivuun.
-<p>
-Eli:<br>
-Esim.<br>
-Sivun otsikko = "Ominaisuus: Laatikon tilan tutkiminen" linkitys ei toimi<br>
-Sivun otsikko = "Ominaisuus Laatikon tilan tutkiminen" linkitys toimii
+Omien tuotoksien jatkaminen tai viimeistely!
 
+Sekvenssikaaviot osaksi käyttötapauksia tai blueprinttejä?
 
 <hr>
 
