@@ -11,10 +11,12 @@ Käyttäjä yhdistää uuden lisälaitteen haluamaansa Pet Capsule-kapseliinsa.
   * 24.3.2016    1.0v
   * Käyttötapaus kuulu Capsule tuotteen osto ja käyttöönotto prosessiin
 	
-### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
-
-  * Asentaja/Asiakas    Asetusten muokkaamisoikeus
-
+### Käyttäjäroolit
+ 
+| Käyttäjä      | Oikeudet           |
+| ------------- |:-------------:|
+| Asiakas      | Asetusten muokkaamisoikeus  |
+| Asentaja      | Asetusten muokkaamisoikeus |
 ### Esitiedot/ehdot	
 
 * Pet Capsule -kapseli on oltava asennettuna
