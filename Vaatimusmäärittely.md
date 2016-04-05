@@ -51,7 +51,7 @@ Kuka omistaa dokumentin?
     * Laatikon lisääminen käyttäjätiliin
     * Lisälaitteen asentaminen Pet Capsule -laatikkoon
     * Videopuhelun muodostaminen
-* [Riskit (Risks)](riskit-risks)
+* [Riskit (Risks)](riskit--risks)
 * [Yleiset vaatimukset (Functional Requirements)](yleiset-vaatimukset-functional-requirements)
 * [Tunnistetut toiminnaliset vaatimukset](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Vaatimusm%C3%A4%C3%A4rittely#tunnistetut-toiminnnalliset-vaatimukset-functional-requirements)
 * [Tunnistetut laadulliset /ei-toiminnalliset vaatimukset (Non-Functional Requirements)](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Vaatimusm%C3%A4%C3%A4rittely#tunnistetut-laadulliset-ei-toiminnalliset-vaatimukset-non-functional-requirements)
@@ -206,7 +206,7 @@ width="1000" height="700" />
 | YVA0002 | - | - | - | - | - |
 | YVA0003 | - | - | - | - | - |
 
-## Tunnistetut toiminnnalliset vaatimukset (Functional Requirements)
+## Tunnistetut toiminnalliset vaatimukset (Functional Requirements)
 | VaatimusID | Kuvaus | Tyyppi |Osa-alue | Vastuullinen | Prioriteetti |
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | VAT0001 | - | - | - | - | - |
