@@ -19,7 +19,7 @@ Kuka omistaa dokumentin?
 ## Sisältö
 
 * Sisältö
-* [Johdatus](johdatus)
+* [Johdatus](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Vaatimusm%C3%A4%C3%A4rittely#johdatus)
     * Lyhyt tuote/palvelukuvaus/asiakastarina
     * Tilaaja
     * Toimittaja
