@@ -23,10 +23,10 @@ Kuka omistaa dokumentin?
 * Oikeudet
 * Sisältö
 * Johdatus
-* Lyhyt tuote/palvelukuvaus/asiakastarina
-* Tilaaja
-* Toimittaja
-* Aikataulu
+    * Lyhyt tuote/palvelukuvaus/asiakastarina
+    * Tilaaja
+    * Toimittaja
+    * Aikataulu
 * Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat (Stakeholders and customers)
     * Sidosryhmät (Stakeholders)
 * Asiakasprofiilit (Customer Profiles)
