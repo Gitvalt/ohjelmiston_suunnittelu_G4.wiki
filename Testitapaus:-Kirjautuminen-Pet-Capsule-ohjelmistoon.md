@@ -23,8 +23,8 @@ Varmistetaan, että käyttäjätunnus ja salasana ovat oikein
 ### Linkit
 
   * Vaatimus: [REQID10202]() Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (3) sekuntia   
-  * Käyttötapaus: [Laatikon lisääminen käyttäjätiliin](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/K%C3%A4ytt%C3%B6tapaus:-Laatikon-lis%C3%A4%C3%A4minen-k%C3%A4ytt%C3%A4j%C3%A4tiliin)
-  * Ominaisuus: [XXXXX]()
+  * Käyttötapaus: [Laatikon lisääminen käyttäjätiliin](Käyttötapaus Laatikon lisääminen käyttäjätilliin)
+  * Ominaisuus: [XXXXX](Laatikon tilan tutkiminen)
 
 ### Alkutilanne (Pre-state): 
 
@@ -41,11 +41,6 @@ Testataan ohjelman toimivuutta kokeilmalla palvelua palvelimella olevilla tunnuk
 2. Kirjaudutaan ulos käyttäjästä
 3. Kirjaudutaan sisälle tunnuksilla, jotka eivät ole Pet Capsule-palvelimella.
 
-
-### Huomioitava testin aikana
-
-esim
- * *Huomioi:* 
 
 ### Testin lopputilanne (End-State)
 
