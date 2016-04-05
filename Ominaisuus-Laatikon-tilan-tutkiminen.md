@@ -35,6 +35,7 @@ Mockup hahmoitelma tilankatselu sivusta:
 * Laatikko täytyy olla yhdistettynä verkkoon.
 * Laatikon täytyy olla yhdistettynä asiakkaan käyttäjätiliin.
 * Laatikon täytyy olla päällä.
+* Käyttäjälle on ilmoitettava, jos yhteys laatikkoon katkeaa
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
@@ -43,13 +44,13 @@ Mockup hahmoitelma tilankatselu sivusta:
 * Käyttäjän on voitava halutessaan päivittää laatikon tilasta näytetyt tiedot manuaalisesti.
 
 ### Ominaisuuteen liittyvät rajaukset
-* 
+
 
 ### Testauksessa huomioitavaa:
 * Testauksen aikana on varmistettava, että laatikon tilan tiedot ovat ajantasalla ja ne myös päivittyvät sopivin aikavälein.
 
-### Aikataulu/Roadmap
 
+### Aikataulu/Roadmap
 
 | Status | |
 |:----:|:----:|
