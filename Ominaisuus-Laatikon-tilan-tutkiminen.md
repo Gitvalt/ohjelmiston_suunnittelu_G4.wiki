@@ -18,6 +18,7 @@ Ominaisuus, jonka avulla käyttäjä pystyy tutkimaan laatikon nykyisen tilan (e
 * Käyttäjä haluaa nähdän kaikki kapseliin liittämät lisälaitteet ja niistä saadut tiedot.
 * Käyttäjä haluaa nähdä kapseliin määritellyn lemmikin tiedot.
 * Käyttäjä haluaa nähdä kapselin nykyisten asetuksien tilan.
+* Käyttäjä haluaa katsella kapselin viimeisimmät tapahtumat.
 * Käyttäjä haluaa nähdä onko lemmikki tällä hetkellä laatikossa.
 
 
