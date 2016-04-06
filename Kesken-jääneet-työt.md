@@ -4,6 +4,14 @@ Linkki kurssin wikisivulle: https://github.com/JAMK-IT/TT0S0100-software-desing-
 
 [Ominaisuus: Lemmikin etäruokinta automaatti](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Ominaisuus:-Lemmikin-et%C3%A4ruokinta-automaatti)
 
+`
+* [Asiakaspolku](Asiakaspolku)
+
+MockUp värit!
+Käytetään [oletusvärejä](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/wiki/Pet-Capsule-Brand-Book)
+
+Tausta: #FCFAE1`
+
 Vaatimusmäärittely
  * Sidosryhmät
  * Palvelun osa-aluejako
@@ -42,4 +50,3 @@ Sekvenssikaaviot osaksi käyttötapauksia tai blueprinttejä?
 
 3. Lisälaitteen yhdistäminen Pet Capsule -tuotteeseen
 ![Lisälaitteen käyttöönotto](https://www.lucidchart.com/publicSegments/view/388d10aa-e920-4d42-9d5c-cdd6f1558351/image.jpeg)
-
