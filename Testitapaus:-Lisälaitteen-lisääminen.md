@@ -55,5 +55,5 @@ esim.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-PASS Lisälaite yhdistettiin onnistuneesti Pet capsule -kapseliin
+PASS Lisälaite yhdistettiin onnistuneesti Pet capsule -kapseliin<br>
 FAIL Lisälaitteen lisääminen ja asentaminen ei onnistunut
