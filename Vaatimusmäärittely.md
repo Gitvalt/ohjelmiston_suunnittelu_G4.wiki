@@ -138,14 +138,12 @@ width="1000" height="700" />
 width="1000" height="700" />
 
 ### Asiakaspolku Tuotteen lisäosan käyttöönotto [Asiakasprofiili 4](Profiili 4) näkökulmasta
-
-
 <img src="https://www.lucidchart.com/publicSegments/view/388d10aa-e920-4d42-9d5c-cdd6f1558351/image.jpeg"
 width="1000" height="700" />
 
 ### Asiakaspolku Valvonta [Asiakasprofiili 4](Profiili 4) näkökulmasta
 <img src="https://www.lucidchart.com/publicSegments/view/a910364a-2e86-4d5a-92fa-d87867b9f638/image.png"
-width="1000" height="700" />
+width="1200" height="700" />
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 
 
