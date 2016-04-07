@@ -46,5 +46,5 @@ Lisälaitteiden haku onnistui.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-PASS Lisälaitteiden etsimiseen kului aikaa <= 20 sekuntia
+PASS Lisälaitteiden etsimiseen kului aikaa <= 20 sekuntia<br>
 FAIL Lisälaitteiden etsimiseen kului aikaa > 20 sekuntia
