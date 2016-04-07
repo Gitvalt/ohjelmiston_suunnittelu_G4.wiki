@@ -202,21 +202,21 @@ width="1000" height="700" />
 | VaatimusID | Kuvaus | Tyyppi |Osa-alue | Vastuullinen | Prioriteetti |
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | YVA0001 | Laatikon eri koot täytyy standardisoida | Toteutus | - | - | - |
-| YVA0002 | - | - | - | - | - |
-| YVA0003 | - | - | - | - | - |
+| YVA0002 | Pet Capsule ohjelmiston on toimittava Windows (7, 8 10)-käyttöjärjestelmällä | Toiminnallinen | Kapselin hallinta | - | 1 |
+| YVA0003 | Ohjelmiston on toimittava englannin ja suomen kielellä | - | - | - | - |
 
 ## Tunnistetut toiminnalliset vaatimukset (Functional Requirements)
 | VaatimusID | Kuvaus | Tyyppi |Osa-alue | Vastuullinen | Prioriteetti |
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| VAT0001 |  | - | - | - | - |
-| VAT0002 | - | - | - | - | - |
+| VAT0001 | Käyttäjän täytyy kirjautua palveluun kapselin hallitsemiseksi | - | - | - | - |
+| VAT0002 |  | - | - | - | - |
 | VAT0003 |  | - | - | - | - |
 
 ## Tunnistetut laadulliset /ei-toiminnalliset vaatimukset (Non-Functional Requirements)
 | VaatimusID | Kuvaus | Tyyppi |Osa-alue | Vastuullinen | Prioriteetti |
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| VAL0001 | Videoyhteyden muodostamiseen ei saa kestää enempää kuin 15 sekunttia | - | - | - | - |
-| VAL0002 | Lemmikin lisäämisprosessi pitää olla vaivotonta | - | - | - | - |
+| VAL0001 |  | - | - | - | - |
+| VAL0002 |  | - | - | - | - |
 | VA0L003 | - | - | - | - | - |
 
 
