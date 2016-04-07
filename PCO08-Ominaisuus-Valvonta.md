@@ -11,10 +11,8 @@ Pet Capsule asiakas voi tarkkailla esimerkiksi vuokraamansa tai ostamansa Pet Ca
 
 ### Käyttötapaukset (Use Cases)
 
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
+* [Käyttötapaus Laatikon asetuksien muokkaaminen](Käyttötapaus Laatikon asetuksien muokkaaminen)
 
-* [Use Case 1](link to use case)
-* [Use Case 1](link to use case)
 
 
 ### Alustavat käyttäjätarinat (User Storys)
@@ -48,10 +46,13 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ### Testauksessa huomioitavaa:
 
 * Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-* 
 
 
 ### Aikataulu/Roadmap
+
+| Status | |
+|:----:|:----:|
+| Hyväksytty/ Hylätty | - |
 
 
 
