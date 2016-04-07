@@ -1,5 +1,3 @@
-### Kesken
-
 ### Testitapaus ID  : TCID1234
 
   * Testitapauksen suunnittelija: Antti Lohtaja
