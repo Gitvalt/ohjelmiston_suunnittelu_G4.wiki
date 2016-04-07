@@ -46,9 +46,6 @@ Mockup hahmoitelma tilankatselu sivusta:
 * Laatikosta haettujen tietojen on oltava päivitettävä joka viides minuutti automaattisesti.
 * Käyttäjän on voitava halutessaan päivittää laatikon tilasta näytetyt tiedot manuaalisesti.
 
-### Ominaisuuteen liittyvät rajaukset
-
-
 ### Testauksessa huomioitavaa:
 * Testauksen aikana on varmistettava, että laatikon tilan tiedot ovat ajantasalla ja ne myös päivittyvät sopivin aikavälein.
 
