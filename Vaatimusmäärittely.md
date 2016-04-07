@@ -200,6 +200,7 @@ width="1000" height="700" />
 
 ## Yleiset vaatimukset (Functional Requirements)
 (Prioriteetit 1 - 3, tärkein 1, ei tärkein 3)<br>
+
 | VaatimusID | Kuvaus | Tyyppi |Osa-alue | Vastuullinen | Prioriteetti |
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | YVA0001 | Ohjelmiston täytyy toimia mobiililaitteella (Android) | Toiminnallinen | - | - | - |
@@ -208,6 +209,7 @@ width="1000" height="700" />
 
 ## Tunnistetut toiminnalliset vaatimukset (Functional Requirements)
 (Prioriteetit 1 - 3, tärkein 1, ei tärkein 3)<br>
+
 | VaatimusID | Kuvaus | Tyyppi |Osa-alue | Vastuullinen | Prioriteetti |
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | VAT0001 | Käyttäjän täytyy kirjautua palveluun kapselin hallitsemiseksi | Toiminnallisuus | Kirjautuminen | - | 1 |
@@ -217,6 +219,7 @@ width="1000" height="700" />
 
 ## Tunnistetut laadulliset /ei-toiminnalliset vaatimukset (Non-Functional Requirements)
 (Prioriteetit 1 - 3, tärkein 1, ei tärkein 3)<br>
+
 | VaatimusID | Kuvaus | Tyyppi |Osa-alue | Vastuullinen | Prioriteetti |
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | VAL0001 | Kapselin tila pitää päivittää automaattisesti kun verkkoyhteys on muodostettu | Käytettävyys | Kapselin tilan tutkiminen | - | 3 |
