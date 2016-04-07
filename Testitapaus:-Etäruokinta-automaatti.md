@@ -18,7 +18,6 @@ Tarkistetaan, että anturit antavat aina oikeita arvoja säiliön tilasta. Testa
 
 ### Linkit
 
-  * Vaatimus: 
   * Käyttötapaus: [ Käyttäjä haluaa antaa herkun lemmikille](Käyttötapaus Käyttäjä haluaa antaa herkun lemmikille)
   * Ominaisuus: [Lemmikin etäruokinta automaatti](PCO03 Ominaisuus Lemmikin etäruokinta automaatti)
 
