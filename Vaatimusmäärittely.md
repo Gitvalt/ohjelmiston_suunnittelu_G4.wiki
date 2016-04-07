@@ -116,13 +116,13 @@ width="900" height="300"/>
 
 ## Palvelun osa-aluejako (Service Domain areas)
 Tuotteen käyttöliittymä ympäristöt
-* Työpöytä
-* Tablet ja mobiili
+ * Työpöytä
+ * Tablet ja mobiili
 <p>
 Ohjelmiston osa-alueet:
-* Pet Capsule-tunnusten luominen ja autentikointi
-* Kapseliin yhdistäminen ja hallinta
-* Lemmikin profiilin luominen
+ * Pet Capsule-tunnusten luominen ja autentikointi
+ * Kapseliin yhdistäminen ja hallinta
+ * Lemmikin profiilin luominen
 * Lisälaitteiden asennus ja hallinta
 * Lisäpalveluiden käyttäminen
 
