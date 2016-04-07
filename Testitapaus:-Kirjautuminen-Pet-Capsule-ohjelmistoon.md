@@ -23,7 +23,7 @@ Varmistetaan, että käyttäjätunnus ja salasana ovat oikein
 ### Linkit
 
   * Vaatimus: [REQID100A1]() Asiakkaan täytyy pystyä kirjautua Pet Capsule-palveluun omilla käyttäjätunnuksillaan   
-  * Käyttötapaus: [Laatikon lisääminen käyttäjätiliin](Käyttötapaus Laatikon lisääminen käyttäjätilliin)
+  * Käyttötapaus: [Laatikon lisääminen käyttäjätiliin](Käyttötapaus Laatikon lisääminen käyttäjätiliin)
   * Ominaisuus: [PCO01 Laatikon tilan tukiminen](PCO01 Ominaisuus Laatikon tilan tutkiminen)
 
 ### Alkutilanne (Pre-state): 
