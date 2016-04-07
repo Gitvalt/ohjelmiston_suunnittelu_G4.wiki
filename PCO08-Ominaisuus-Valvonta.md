@@ -39,7 +39,6 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
 * lämpötila päivittyy puolen minuutin välein
-* 
 
 ### Ominaisuuteen liittyvät rajaukset
 
