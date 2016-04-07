@@ -234,7 +234,7 @@ width="1200" height="700" />
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | VAL0001 | Kapselin tila pitää päivittää automaattisesti kun verkkoyhteys on muodostettu | Käytettävyys | Kapselin tilan tutkiminen | - | 3 |
 | VAL0002 | Ohjelmiston on ilmoitettava, kun yhteys kapseliin tai Pet Capsule -palvelimeen katkeaa | Käytettävyys | Kapselin tilan tutkiminen | - | 1 |
-
+| VAL0003 | Ruokinta-automaatin säiliöden tulee olla tehty materiaalista, josta ei imeydy haitallisia/myrkyllisiä aineita ruokaan | Materiaali | - | - | 1 |
 
 
 # Lähteet
