@@ -1,4 +1,5 @@
 | VaatimusID | Kuvaus | Tyyppi |Osa-alue | Vastuullinen | Prioriteetti |
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| RISK001 | Pet Capsule-palvelimen ruuhkautuminen | Toiminnallisuus |  | - | 1 |
-| RISK002 | Verkkoyhteyden vaikutus palvelun laatuun | Toiminnallisuus |  | - | 2 |
+| VAT | Videopuhelun äänenvoimakkuutta voidaan säätää | Toiminnallisuus |  | - | - |
+| VAT | Yhteys laatikkoon tulee olla suojattu | Toiminnallisuus |  | - | - |
+| VAT | Ruoka-säiliön tulee olla irroitettava puhdistusta varten | Toiminnallisuus |  | - | - |
