@@ -25,7 +25,6 @@ Kuka omistaa dokumentin?
     * Toimittaja
     * Aikataulu
 * [Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat (Stakeholders and customers)](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Vaatimusm%C3%A4%C3%A4rittely#palvelunohjelmiston-tunnistetut-sidosryhm%C3%A4t-ja-asiakkaat-stakeholders-and-customers)
-    * Sidosryhmät (Stakeholders)
     * Asiakasprofiilit (Customer Profiles)
     * Sidosryhmäkartta (Stakeholder map)
 * [Yleinen palvelun asiakaspolku (General Customer Journey)](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Vaatimusm%C3%A4%C3%A4rittely#yleinen-palvelun-asiakaspolku-general-customer-journey)
@@ -95,7 +94,6 @@ Ryhmä G4
 ## Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat (Stakeholders and customers) 
 
 
-### Sidosryhmät (Stakeholders)
 
 
 
