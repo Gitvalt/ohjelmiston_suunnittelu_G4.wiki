@@ -144,21 +144,21 @@ width="1000" height="700" />
 
 
 
-   * [Ominaisuus: Laatikon tilan tutkiminen](Ominaisuus Laatikon tilan tutkiminen)
+   * [Ominaisuus: Laatikon tilan tutkiminen](PCO01 Ominaisuus Laatikon tilan tutkiminen)
 
-   * [Ominaisuus: Laatikon videopuhelu](Ominaisuus Laatikon videopuhelu)
+   * [Ominaisuus: Laatikon videopuhelu](PCO02 Ominaisuus Laatikon videopuhelu)
 
-   * [Ominaisuus: Lemmikin etäruokinta automaatti](Ominaisuus Lemmikin etäruokinta automaatti)
+   * [Ominaisuus: Lemmikin etäruokinta automaatti](PCO03 Ominaisuus Lemmikin etäruokinta automaatti)
 
-   * [Ominaisuus: Lemmikin profiilin luominen](Ominaisuus Lemmikin profiilin luominen)
+   * [Ominaisuus: Lemmikin profiilin luominen](PCO04 Ominaisuus Lemmikin profiilin luominen)
 
-   * [Ominaisuus: Lisälaitteen liittäminen ja hallinta](Ominaisuus Lisälaitteen liittäminen ja hallinta)
+   * [Ominaisuus: Lisälaitteen liittäminen ja hallinta](PCO05 Ominaisuus Lisälaitteen liittäminen ja hallinta)
 
-   * [Ominaisuus: Pet Capsule hoitopisteen lisäpalveluiden käyttäminen](Ominaisuus Pet Capsule hoitopisteen lisäpalveluiden käyttäminen)
+   * [Ominaisuus: Pet Capsule hoitopisteen lisäpalveluiden käyttäminen](PCO06 Ominaisuus Pet Capsule hoitopisteen lisäpalveluiden käyttäminen)
 
-   * [Ominaisuus Uuden kapselin yhdistäminen käyttäjätiliin](Ominaisuus Uuden kapselin yhdistäminen käyttäjätiliin)
+   * [Ominaisuus Uuden kapselin yhdistäminen käyttäjätiliin](PCO07 Ominaisuus Uuden kapselin yhdistäminen käyttäjätiliin)
 
-   * [Ominaisuus Valvonta](Ominaisuus Valvonta)
+   * [Ominaisuus Valvonta](PCO08 Ominaisuus Valvonta)
 
 
 ## Käyttötapaukset
