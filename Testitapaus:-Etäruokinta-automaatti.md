@@ -31,7 +31,7 @@ Toista seuraavat testiaskeleet kunnes toimivuus on todennettu.
 1. Aseta säiliöön ruokaa.
 2. Katso applikaatiosta säiliön tila.
 3. Testaa eri määrällä tai ruualla.
-
+4. Varmista, ettei ruuan määrä voi muuttua negatiiviseksi
 ### Huomioitava testin aikana
 
  * *Huomioi:* Säilion tila ei heittelehdi.
