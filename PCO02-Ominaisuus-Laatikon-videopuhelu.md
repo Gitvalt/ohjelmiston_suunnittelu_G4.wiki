@@ -1,6 +1,7 @@
 # Laatikon videopuhelun muodostaminen
 
 * Status 
+* Ominaisuus tunnus: PCO02
 
 ### Kuvaus
 
