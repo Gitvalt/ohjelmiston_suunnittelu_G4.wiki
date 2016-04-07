@@ -210,7 +210,7 @@ width="1000" height="700" />
 ## Tunnistetut toiminnalliset vaatimukset (Functional Requirements)
 | VaatimusID | Kuvaus | Tyyppi |Osa-alue | Vastuullinen | Prioriteetti |
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| VAT0001 | - | - | - | - | - |
+| VAT0001 |  | - | - | - | - |
 | VAT0002 | - | - | - | - | - |
 | VAT0003 |  | - | - | - | - |
 
@@ -223,3 +223,4 @@ width="1000" height="700" />
 
 
 # Lähteet
+* [Kurssiwiki](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/wiki)
