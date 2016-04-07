@@ -33,7 +33,6 @@ Kuva-yheteys muodostuu nopeasti
 
 ### Testiaskeleet (Test Steps)
 
-esim
 Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
  1. Aseta palvelun kuormitus
  2. Mittaa kuva-yhteyden muodostamiseen kuluva aika
@@ -42,19 +41,16 @@ Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
 Testataan kuva-yhteyden oikein muodostumisen toimivuutta kokeilemalla yhtäaikaa avaamalla useita yhteyksia samanaikaisesti.
 
 
-
 ### Huomioitava testin aikana
 
-esim
- * *Huomioi:* 
+* Huomioi videopuhelun kuvan laatu ja verkkoyhteyden nopeuden vaikutus kuvan laatuun.
 
 ### Testin lopputilanne (End-State)
 
-esim.
  - Ensimmäinen videopuhelu onnistui.
  - Seuraavan videopuhelu epäonnistuu.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-PASS Videopuhely yhdistyi onnistuneestu joka kerralla
+PASS Videopuhely yhdistyi onnistuneestu joka kerralla<br>
 FAIL Video puhelu yhdistyi virheellisesti ja yhdisti väärän laatikon väärään sovellukseen. 
