@@ -18,7 +18,7 @@ Tarkistetaan, että anturit antavat aina oikeita arvoja säiliön tilasta. Testa
 
 ### Linkit
 
-  * Vaatimus: [VAT0005 Herkun antaminen lemmikille]()
+  * Vaatimus: [VAT0005 Herkun antaminen lemmikille](Vaatimusmäärittely-VAT0005)
   * Käyttötapaus: [ Käyttäjä haluaa antaa herkun lemmikille](Käyttötapaus Käyttäjä haluaa antaa herkun lemmikille)
   * Ominaisuus: [PCO03 Lemmikin etäruokinta automaatti](PCO03 Ominaisuus Lemmikin etäruokinta automaatti)
 
