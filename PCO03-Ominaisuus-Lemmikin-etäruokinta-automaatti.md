@@ -1,7 +1,8 @@
-#Ominaisuus Etäruokinta
+#PCO03 Ominaisuus Etäruokinta
 
 * Ominaisuuden vastuuhenkilö:
 * Status (Ehdotus/Hyväksytty/Hylätty)
+* Ominaisuus tunnus: PCO03
 
 ## Kuvaus
 
