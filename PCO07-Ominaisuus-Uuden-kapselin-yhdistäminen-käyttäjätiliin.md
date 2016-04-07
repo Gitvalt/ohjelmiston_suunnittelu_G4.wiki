@@ -51,9 +51,6 @@ Mockup hahmoitelma tilankatselu sivusta (Paina kuvaa mockup:in testaamiseksi)
 
 * Laatikoiden etsimiseen saa käyttää maksimissaan 3 minuuttia. Tämän jälkeen jos laatikkoa ei löydy ilmoitetaan ettei laatikkoa löydetty.
 
-### Ominaisuuteen liittyvät rajaukset
-
-
 ### Testauksessa huomioitavaa:
 
 * On varmistettava ettei rekisteritunnusta merkitä käytetyksi, jos rekisteröinti prosessi keskeytyy.
