@@ -2,6 +2,7 @@
 
 * Ominaisuuden vastuuhenkilö: Sami Hotari
 * Status (Ehdotus/Hyväksytty/Hylätty)
+* Ominaisuus tunnus: PCO08
 
 ### Kuvaus
 
