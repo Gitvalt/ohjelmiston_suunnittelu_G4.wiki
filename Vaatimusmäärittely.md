@@ -131,18 +131,18 @@ Ohjelmiston osa-alueet:
 
 ### Asiakaspolku käytöönotto [Asiakasprofiili 4](Profiili 4) näkökulmasta
 <img src="https://www.lucidchart.com/publicSegments/view/e8f54520-0f5a-4878-8604-31f101ff1017/image.jpeg"
-width="800" height="700" />
+width="1000" height="700" />
 
 ### Asiakaspolku videopuhelun käyttämisestä [Asiakasprofiili 4](Profiili 4) näkökulmasta
 
 <img src="https://www.lucidchart.com/publicSegments/view/b5913402-88ee-47f4-af2d-4bc3ff697309/image.png"
-width="800" height="700" />
+width="1000" height="700" />
 
 ### Asiakaspolku Tuotteen lisäosan käyttöönotto [Asiakasprofiili 4](Profiili 4) näkökulmasta
 
 
 <img src="https://www.lucidchart.com/publicSegments/view/388d10aa-e920-4d42-9d5c-cdd6f1558351/image.jpeg"
-width="800" height="700" />
+width="1000" height="700" />
 
 ### Asiakaspolku Valvonta [Asiakasprofiili 4](Profiili 4) näkökulmasta
 <img src="https://www.lucidchart.com/publicSegments/view/a910364a-2e86-4d5a-92fa-d87867b9f638/image.png"
