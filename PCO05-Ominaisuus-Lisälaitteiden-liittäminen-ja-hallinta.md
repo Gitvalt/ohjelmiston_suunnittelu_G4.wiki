@@ -39,6 +39,10 @@ Lisälaiteen hallinta voidaan liittää osaksi alkuperäistä ohjelmistoa.
 
 ### Aikataulu/Roadmap
 
+| Status | |
+|:----:|:----:|
+| Hyväksytty/ Hylätty | - |
+
 
 
 
