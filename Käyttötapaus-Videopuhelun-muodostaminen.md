@@ -52,6 +52,5 @@ käyttäjä pystyy saamaan ja lähettämään ääntä ja videokuvaa ohjelmiston
 
 ### Käyttötiheys
 
+ *  Videopuhelu toimintoa käytetään useasti viikossa käyttäjästä riippuen.
 
-
-### Muuta	
