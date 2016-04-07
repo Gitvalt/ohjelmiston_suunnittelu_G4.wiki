@@ -44,7 +44,6 @@ Testataan ohjelman toimivuutta kokeilmalla palvelua palvelimella olevilla tunnuk
 
 ### Testin lopputilanne (End-State)
 
-esim.
  - Kirjautuminen palvelimella olevalla tunnuksella onnistuu.
  - Kirjautuminen vääränlaisella tunnuksella epäonnistuu.
 
