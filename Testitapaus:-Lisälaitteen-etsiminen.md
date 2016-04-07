@@ -8,6 +8,7 @@
 
 ### Päivityshistoria
 
+* versio 0.3 - 7.4.2016 - Valtteri Seuranen - Dokumentin linkitys
 * versio 0.2 - 24.03.2016 - Antti Lohtaja - lisätty aika
 * versio 0.1 - 24.03.2016 - Antti Lohtaja - testitapaus luotu
 
