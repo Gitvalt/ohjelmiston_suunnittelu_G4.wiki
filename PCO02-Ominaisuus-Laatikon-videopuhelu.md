@@ -9,9 +9,6 @@ Ominaisuus, jonka avulla käyttäjä pystyy luomaan yhteyden tietokoneelta tai m
 
 ### Käyttötapaukset (Use Cases)
 
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
-
-
 * [Videopuhelun muodostaminen](Käyttötapaus Videopuhelun muodostaminen)
 
 
