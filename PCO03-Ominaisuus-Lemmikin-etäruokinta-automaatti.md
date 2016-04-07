@@ -9,6 +9,9 @@
 Ominaisuus, jonka avulla käyttäjä pystyy helposti ruokkimaan lemmikkinsä etänä, antamaan makupaloja ja tarkistamaan onko lemmikillä vettä
 
 ##Käyttötapaukset (Use Cases)
+* [Käyttäjä haluaa antaa herkun lemmikille](Käyttötapaus Laatikon asetuksien muokkaaminen)
+
+
 ##Alustavat käyttäjätarinat (User Storys)
 
 * Käyttäjänä haluan, että pystyn jatkuvasti tarkistamaan onko kisullani tarpeeksi raikasta vettä
