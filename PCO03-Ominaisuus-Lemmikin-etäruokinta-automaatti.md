@@ -9,7 +9,7 @@
 Ominaisuus, jonka avulla käyttäjä pystyy helposti ruokkimaan lemmikkinsä etänä, antamaan makupaloja ja tarkistamaan onko lemmikillä vettä
 
 ##Käyttötapaukset (Use Cases)
-* [Käyttäjä haluaa antaa herkun lemmikille](Käyttötapaus Laatikon asetuksien muokkaaminen)
+* [Käyttäjä haluaa antaa herkun lemmikille](Käyttötapaus Käyttäjä haluaa antaa herkun lemmikille)
 
 
 ##Alustavat käyttäjätarinat (User Storys)
@@ -22,6 +22,7 @@ Ominaisuus, jonka avulla käyttäjä pystyy helposti ruokkimaan lemmikkinsä et�
 
 Lisää kuva
 ##Ominaisuuteen liittyvät toiminnalliset vaatimukset
+* Asiakkaalle on näytettävä automaatin herkkujen määrän.
 ##Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 ##Ominaisuuteen liittyvät rajaukset
 ##Testauksessa huomioitavaa:
