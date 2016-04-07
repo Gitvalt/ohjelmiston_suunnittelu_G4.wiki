@@ -2,6 +2,8 @@
 
 * Ominaisuuden vastuuhenkilö: Valtteri Seuranen
 * Status (Ehdotus/Hyväksytty/Hylätty)
+* Ominaisuus tunnus: PCO06
+
 
 ### Kuvaus
 
