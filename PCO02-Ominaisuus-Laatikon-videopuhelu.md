@@ -35,23 +35,18 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Yhteyden muodostus ei saa kestää enempääkuin 15 sekunttia
-* 
-
-### Ominaisuuteen liittyvät rajaukset
-
-* Ei rajauksia
-
+* Yhteyden muodostus ei saa kestää enempääkuin 15 sekunttia 
 
 ### Testauksessa huomioitavaa:
 
 * Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-* 
 
 
 ### Aikataulu/Roadmap
 
-
+| Status | |
+|:----:|:----:|
+| Hyväksytty/ Hylätty | - |
 
 
 
