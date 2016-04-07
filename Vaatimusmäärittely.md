@@ -111,8 +111,7 @@ height="500"/>
 
 ## Yleinen palvelun asiakaspolku (General Customer Journey)
 
-<img src="https://www.lucidchart.com/publicSegments/view/5f880e68-b385-44a0-b9ae-a51108529b80/image.png"
-width="900" height="300"/>
+![Yleinen käyttäjäpolku](https://www.lucidchart.com/publicSegments/view/5f880e68-b385-44a0-b9ae-a51108529b80/image.png)
 
 ## Palvelun osa-aluejako (Service Domain areas)
 Tuotteen käyttöliittymä ympäristöt
