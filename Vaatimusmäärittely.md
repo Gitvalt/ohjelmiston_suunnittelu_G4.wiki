@@ -203,30 +203,31 @@ width="1000" height="700" />
 ## Riskit  (Risks)
 | VaatimusID | Kuvaus | Tyyppi |Osa-alue | Vastuullinen | Prioriteetti |
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| RISK001 | - | - | - | - | - |
-| RISK002 | - | - | - | - | - |
+| RISK001 | Pet Capsule-palvelimen ruuhkautuminen | - | - | - | - |
+| RISK002 | Verkkoyhteyden vaikutus palvelun laatuun | - | - | - | - |
 | RISK003 | - | - | - | - | - |
 
 ## Yleiset vaatimukset (Functional Requirements)
 | VaatimusID | Kuvaus | Tyyppi |Osa-alue | Vastuullinen | Prioriteetti |
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| YVA0001 | Laatikon eri koot täytyy standardisoida | Toteutus | - | - | - |
-| YVA0002 | Pet Capsule ohjelmiston on toimittava Windows (7, 8 10)-käyttöjärjestelmällä | Toiminnallinen | Kapselin hallinta | - | 1 |
+| YVA0001 | Ohjelmiston täytyy toimia mobiililaitteella (Android) | Toiminnallinen | - | - | - |
+| YVA0002 | Pet Capsule ohjelmiston on toimittava Windows (7, 8 ja 10)-käyttöjärjestelmissä | Toiminnallinen | Kapselin hallinta | - | 1 |
 | YVA0003 | Ohjelmiston on toimittava englannin ja suomen kielellä | - | - | - | - |
 
 ## Tunnistetut toiminnalliset vaatimukset (Functional Requirements)
 | VaatimusID | Kuvaus | Tyyppi |Osa-alue | Vastuullinen | Prioriteetti |
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | VAT0001 | Käyttäjän täytyy kirjautua palveluun kapselin hallitsemiseksi | - | - | - | - |
-| VAT0002 |  | - | - | - | - |
-| VAT0003 |  | - | - | - | - |
+| VAT0002 | Ohjelmiston on pystyttävä tunnistamaan uudet lisälaitteet ja kapselit kun niitä etsitään.| - | - | - | - |
+| VAT0003 | Käyttäjällä pitää olla mahdollisuus palauttaa Pet Capsule-käyttäjätunnuksensa, jos se unohdetaan | - | - | - | - |
+| VAT004 |Palvelun on oltava aina käytettävissä |-|-|-|-|
 
 ## Tunnistetut laadulliset /ei-toiminnalliset vaatimukset (Non-Functional Requirements)
 | VaatimusID | Kuvaus | Tyyppi |Osa-alue | Vastuullinen | Prioriteetti |
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| VAL0001 |  | - | - | - | - |
-| VAL0002 |  | - | - | - | - |
-| VA0L003 | - | - | - | - | - |
+| VAL0001 | Kapselin tila pitää päivittää automaattisesti kun verkkoyhteys on muodostettu | - | - | - | - |
+| VAL0002 | Ohjelmiston on ilmoitettava, kun yhteys kapseliin tai palvelimelle katkeaa | - | - | - | - |
+
 
 
 # Lähteet
