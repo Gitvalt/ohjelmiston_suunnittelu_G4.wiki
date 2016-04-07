@@ -34,11 +34,11 @@ Pet Capsule -ohjelmistossa.
 
 ### Testiaskeleet (Test Steps)
 
-   *   1. Käyttäjä valitsee Pet Capsule-ohjelmistossa "kapselin asetukset" -välilehden ja valinnut lisää lisälaite
-   *   2. Ohjelmisto etsii laatikkoon liitettyjä uusia ja näyttää listana asiakkalle kaikki sen löytämät lisälaiteet
-   *   3. Käyttäjä valitsee haluamansa lisälaitteen.
-   *   4. Käyttäjä määrittää lisälaitteen oletusasetukset.
-   *   5. Käyttäjä varmistaa kapselin ominaisuudet sivulta, että lisälaitteen tarjoamat toiminnot ja tiedot näkyvät hänelle.
+   1. Käyttäjä valitsee Pet Capsule-ohjelmistossa "kapselin asetukset" -välilehden ja valinnut lisää lisälaite
+   2. Ohjelmisto etsii laatikkoon liitettyjä uusia ja näyttää listana asiakkalle kaikki sen löytämät lisälaiteet
+   3. Käyttäjä valitsee haluamansa lisälaitteen.
+   4. Käyttäjä määrittää lisälaitteen oletusasetukset.
+   5. Käyttäjä varmistaa kapselin ominaisuudet sivulta, että lisälaitteen tarjoamat toiminnot ja tiedot näkyvät hänelle.
 
 
 ### Huomioitava testin aikana
