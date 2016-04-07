@@ -167,16 +167,8 @@ width="1000" height="700" />
    * [Ominaisuus Valvonta](PCO08 Ominaisuus Valvonta)
 
 
-## Käyttötapaukset
-
-### Tärkeimmät käyttötapaukset kuvana
-
-   
-
-   
+## Käyttötapauks   
     
-
-
 ### Herkun antaminen lemmikille
 
 
@@ -202,30 +194,33 @@ width="1000" height="700" />
 ## Riskit  (Risks)
 | VaatimusID | Kuvaus | Tyyppi |Osa-alue | Vastuullinen | Prioriteetti |
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| RISK001 | Pet Capsule-palvelimen ruuhkautuminen | - | - | - | - |
-| RISK002 | Verkkoyhteyden vaikutus palvelun laatuun | - | - | - | - |
-| RISK003 | - | - | - | - | - |
+| RISK001 | Pet Capsule-palvelimen ruuhkautuminen | Toiminnallisuus |  | - | - |
+| RISK002 | Verkkoyhteyden vaikutus palvelun laatuun | Toiminnallisuus |  | - | - |
+
 
 ## Yleiset vaatimukset (Functional Requirements)
+(Prioriteetit 1 - 3, tärkein 1, ei tärkein 3)<br>
 | VaatimusID | Kuvaus | Tyyppi |Osa-alue | Vastuullinen | Prioriteetti |
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | YVA0001 | Ohjelmiston täytyy toimia mobiililaitteella (Android) | Toiminnallinen | - | - | - |
 | YVA0002 | Pet Capsule ohjelmiston on toimittava Windows (7, 8 ja 10)-käyttöjärjestelmissä | Toiminnallinen | Kapselin hallinta | - | 1 |
-| YVA0003 | Ohjelmiston on toimittava englannin ja suomen kielellä | - | - | - | - |
+| YVA0003 | Ohjelmiston on toimittava englannin ja suomen kielellä | Käytettävyys | - | - | - |
 
 ## Tunnistetut toiminnalliset vaatimukset (Functional Requirements)
+(Prioriteetit 1 - 3, tärkein 1, ei tärkein 3)<br>
 | VaatimusID | Kuvaus | Tyyppi |Osa-alue | Vastuullinen | Prioriteetti |
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| VAT0001 | Käyttäjän täytyy kirjautua palveluun kapselin hallitsemiseksi | - | - | - | - |
-| VAT0002 | Ohjelmiston on pystyttävä tunnistamaan uudet lisälaitteet ja kapselit kun niitä etsitään.| - | - | - | - |
-| VAT0003 | Käyttäjällä pitää olla mahdollisuus palauttaa Pet Capsule-käyttäjätunnuksensa, jos se unohdetaan | - | - | - | - |
+| VAT0001 | Käyttäjän täytyy kirjautua palveluun kapselin hallitsemiseksi | Toiminnallisuus | Kirjautuminen | - | 1 |
+| VAT0002 | Ohjelmiston on pystyttävä tunnistamaan uudet kapseliin kiinnitetyt lisälaitteen.| Yhdistäminen | Laitteen lisääminen | - | 2 |
+| VAT0003 | Käyttäjällä pitää olla mahdollisuus palauttaa Pet Capsule-käyttäjätunnuksensa, jos se unohdetaan | Toiminnallisuus | Kirjautuminen | - | 1 |
 | VAT004 |Palvelun on oltava aina käytettävissä |-|-|-|-|
 
 ## Tunnistetut laadulliset /ei-toiminnalliset vaatimukset (Non-Functional Requirements)
+(Prioriteetit 1 - 3, tärkein 1, ei tärkein 3)<br>
 | VaatimusID | Kuvaus | Tyyppi |Osa-alue | Vastuullinen | Prioriteetti |
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| VAL0001 | Kapselin tila pitää päivittää automaattisesti kun verkkoyhteys on muodostettu | - | - | - | - |
-| VAL0002 | Ohjelmiston on ilmoitettava, kun yhteys kapseliin tai palvelimelle katkeaa | - | - | - | - |
+| VAL0001 | Kapselin tila pitää päivittää automaattisesti kun verkkoyhteys on muodostettu | Käytettävyys | Kapselin tilan tutkiminen | - | 3 |
+| VAL0002 | Ohjelmiston on ilmoitettava, kun yhteys kapseliin tai palvelimelle katkeaa | Käytettävyys | Kapselin tilan tutkiminen | - | - |
 
 
 
