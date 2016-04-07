@@ -4,7 +4,7 @@
 
 ## Pet Capsule-palvelun/ohjelmiston vaatimusmäärittely
 
-Dokumentin versionumero 0.9
+Dokumentin versionumero 1.0
 
 ### Materiaalin luokittelu
 
@@ -12,7 +12,7 @@ Julkinen
 
 ### Oikeudet
 
-Kuka omistaa dokumentin?
+Tämän dokumentin omistaa Pet Capsule Oy
 
 
 
@@ -111,11 +111,19 @@ height="500"/>
 
 ## Yleinen palvelun asiakaspolku (General Customer Journey)
 
-
-## Palvelun osa-aluejako (Service Domain areas)
-
 <img src="https://www.lucidchart.com/publicSegments/view/b1b28585-8a4f-4086-a334-685bd55e03f1/image.png"
 width="900" height="300"/>
+
+## Palvelun osa-aluejako (Service Domain areas)
+Tuotteen käyttöliittymä ympäristöt
+* Työpöytä
+* Tablet ja mobiili
+Ohjelmiston osa-alueet:
+* Pet Capsule-tunnusten luominen ja autentikointi
+* Kapseliin yhdistäminen ja hallinta
+* Lemmikin profiilin luominen
+* Lisälaitteiden asennus ja hallinta
+* Lisäpalveluiden käyttäminen
 
 
 ## Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
