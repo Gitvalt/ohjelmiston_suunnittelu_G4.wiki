@@ -10,7 +10,7 @@
 
 ### Testin kuvaus
 
-Tarkista että etäruokinta-automaatin säiliöt antavat oikeita arvoja ruaan määrästä.
+Tarkista, että etäruokinta-automaatin säiliöt antavat oikeita arvoja ruaan määrästä.
 
 ### Testin tavoite
 
