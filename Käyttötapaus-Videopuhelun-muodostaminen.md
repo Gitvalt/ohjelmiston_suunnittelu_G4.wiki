@@ -33,7 +33,7 @@ Käyttäjä luo yhteyden "pet capsule"-tuotteeseen. Käyttäjä luo videoyhteyde
   1.	Käyttäjä käynnistää "Pet Capsule"-ohjelmiston.
   2.	Ohjelmasta käyttäjä valitsee videopuhelun muodostamisen sekä laatikon, johon hän haluaa ottaa yhteyttä.
   3.	Ohjelmisto tarkistaa onko laatikko tavoitettavissa.
-  .* P1
+       * P1
   4.	Kun laatikko on käytettävissä, luo ohjelmisto yhteyden laatikolle.
   5.	Laatikko alkaa siirtämään videokuvaa ja ääntä verkon välityksellä asiakkaalle.
   6.   Ohjelmisto lähtettää videokuvaa ja ääntä käyttäjän tietokoneelta laatikolle.
