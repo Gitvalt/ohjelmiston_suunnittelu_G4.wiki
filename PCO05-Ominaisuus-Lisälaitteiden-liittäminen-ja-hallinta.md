@@ -2,6 +2,8 @@
 
 * Ominaisuuden vastuuhenkilö: Antti Lohtaja
 * Status: (Ehdotus/Hyväksytty/Hylätty)
+* Ominaisuus tunnus: PCO05
+
 
 ### Kuvaus
 
