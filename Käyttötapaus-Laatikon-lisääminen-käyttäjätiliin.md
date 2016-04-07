@@ -31,13 +31,13 @@ tiliinsä Pet Capsule -ohjelmiston avulla käyttäen kapselin mukana tulluta koo
 
 ### Käyttötapauksen kuvaus
 	
-  * 1. Asiakas käynnistää Pet Capsule-ohjelmiston tietokoneellaan tai mobiiliilaittella.
-  * 2. Asiakas kirjautuu sisälle Pet Capsule -ohjelmistoon. P1
-  * 3. Asiakas valitsee "kapeli"-välilehdessä uuden kapselin lisäämisen. 
-  * 4. Ohjelmisto etsii uuden laitteen ja antaa asiakkaan valita uusi laite. P2
-  * 5. Asiakas määrittää laatikon IP-osoitteen ja nimen.
-  * 6. Asiakas määrittää kapseliin sen mukana tulleen rekisteröinti tunnuksen.
-  * 7. Asiakas nyt pystyy yhdistämään laitteeseen.
+  1. Asiakas käynnistää Pet Capsule-ohjelmiston tietokoneellaan tai mobiiliilaittella.
+  2. Asiakas kirjautuu sisälle Pet Capsule -ohjelmistoon. P1
+  3. Asiakas valitsee "kapeli"-välilehdessä uuden kapselin lisäämisen. 
+  4. Ohjelmisto etsii uuden laitteen ja antaa asiakkaan valita uusi laite. P2
+  5. Asiakas määrittää laatikon IP-osoitteen ja nimen.
+  6. Asiakas määrittää kapseliin sen mukana tulleen rekisteröinti tunnuksen.
+  7. Asiakas nyt pystyy yhdistämään laitteeseen.
 
 
 ### Poikkeukset
