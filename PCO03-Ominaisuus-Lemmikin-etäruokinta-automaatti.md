@@ -29,12 +29,15 @@ Lisää kuva
 
 ##Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-*Päivittäisen ruoan määrän pystyy vaihtamaan helposti
-*Raksujen kokon pystyy vaihtamaan helposti
-
-##Ominaisuuteen liittyvät rajaukset
-
-
+* Päivittäisen ruoan määrän pystyy vaihtamaan helposti
+* Raksujen kokon pystyy vaihtamaan helposti
 
 ##Testauksessa huomioitavaa:
+
+* Laatikko antaa aina oikeaan aikaan oikean määrän raksuja
+
 ##Aikataulu/Roadmap
+
+| Status | |
+|:----:|:----:|
+| Hyväksytty/ Hylätty | - |
