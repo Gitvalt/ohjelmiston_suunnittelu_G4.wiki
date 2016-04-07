@@ -24,18 +24,21 @@ Ominaisuus, jonka avulla käyttäjä pystyy luomaan yhteyden tietokoneelta tai m
 <img src="https://cloud.githubusercontent.com/assets/16689353/14005737/d3405df6-f16e-11e5-92d9-320393b38737.JPG" width="800" height="500" />
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä pystyy muodostamaan kuväyhteyden milloin haluaa
-* Kuväyhteyden pystyy muodostamaan sekä äänen kanssa että ilman ääniä
+* Käyttäjä pystyy muodostamaan kuväyhteyden milloin haluaa.
+* Kuvayhteyden pystyy muodostamaan sekä äänen kanssa, että ilman ääniä.
+* Videon tarkkuuttaa voidaan säätää haluamalle tarkkuudelle.
 
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Yhteyden muodostus ei saa kestää enempääkuin 15 sekunttia 
+* Yhteyden muodostus ei saa kestää enempää kuin 15 sekunttia.
+* Jos videoyhteys kapseliin menetetään, voi käyttäjä helposti yrittää ottaa yhteyttä kapseliin
+videopuhelun jatkamiseksi.
 
 ### Testauksessa huomioitavaa:
 
-* Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-
+* Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa.
+* Varmista videopuhelun yhteyden pitävyys puhelun aikana.
 
 ### Aikataulu/Roadmap
 
