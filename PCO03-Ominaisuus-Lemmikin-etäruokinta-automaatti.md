@@ -20,11 +20,11 @@ Ominaisuus, jonka avulla käyttäjä pystyy helposti ruokkimaan lemmikkinsä et�
 Lisää kuva
 ##Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-*Laatikko pystyy antamaan oikean määrän ruokaa.
-*Laatikko antaa ruokaa oikeaan aikaan
-*Laatikko antaa vettä aina kun vesi on vähissä
-*Laatikko ilmoitta kun veden laatu on huonoa ja pitää vaihtaa
-*Asiakkaalle on näytettävä automaatin herkkujen määrän.
+* Laatikko pystyy antamaan oikean määrän ruokaa.
+* Laatikko antaa ruokaa oikeaan aikaan
+* Laatikko antaa vettä aina kun vesi on vähissä
+* Laatikko ilmoitta kun veden laatu on huonoa ja pitää vaihtaa
+* Asiakkaalle on näytettävä automaatin herkkujen määrän.
 
 
 ##Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
