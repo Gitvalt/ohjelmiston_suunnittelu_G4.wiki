@@ -209,7 +209,7 @@ width="1200" height="700" />
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | YVA0001 | Ohjelmiston täytyy toimia mobiililaitteella (Android) | Ohjelmiston käytettävyys | Käytettävyys | - | 2 |
 | YVA0002 | Pet Capsule ohjelmiston on toimittava Windows (7, 8 ja 10)-käyttöjärjestelmissä | Toiminnallinen | Kapselin hallinta | - | 1 |
-| YVA0003 | Ohjelmiston on toimittava englannin ja suomen kielellä | Käytettävyys | Ohjelmiston käytettävyys | - | 1 |
+| YVA0003 | Ohjelmiston on toimittava englannin ja suomen kielellä | Käytettävyys | Ohjelmiston käytettävyys | - | 1 
 
 ## Tunnistetut toiminnalliset vaatimukset (Functional Requirements)
 (Prioriteetit 1 - 3, tärkein 1, ei tärkein 3)<br>
@@ -220,6 +220,7 @@ width="1200" height="700" />
 | VAT0002 | Ohjelmiston on pystyttävä tunnistamaan uudet kapseliin kiinnitetyt lisälaitteen.| Yhdistäminen | Laitteen lisääminen | - | 2 |
 | VAT0003 | Käyttäjällä pitää olla mahdollisuus palauttaa Pet Capsule-käyttäjätunnuksensa, jos se unohdetaan | Toiminnallisuus | Kirjautuminen | - | 1 |
 | VAT0004 |Palvelun on oltava aina käytettävissä|Toiminnallinen|Kirjautuminen||1|
+| VAT0005 |Käyttäjä voi antaa lemmikille herkun ohjelmiston avulla|Toiminnallinen|Kirjautuminen||3|
 
 ## Tunnistetut laadulliset /ei-toiminnalliset vaatimukset (Non-Functional Requirements)
 (Prioriteetit 1 - 3, tärkein 1, ei tärkein 3)<br>
