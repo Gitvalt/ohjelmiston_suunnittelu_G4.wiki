@@ -169,7 +169,7 @@ width="1200" height="700" />
    * [Ominaisuus Valvonta](PCO08 Ominaisuus Valvonta)
 
 
-## Käyttötapauks   
+## Käyttötapaukset
     
 ### Herkun antaminen lemmikille
 
