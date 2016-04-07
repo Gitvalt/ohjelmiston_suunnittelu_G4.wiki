@@ -9,9 +9,6 @@
 Ominaisuus, jonka avulla käyttäjä pystyy helposti ruokkimaan lemmikkinsä etänä, antamaan makupaloja ja tarkistamaan onko lemmikillä vettä
 
 ##Käyttötapaukset (Use Cases)
-* [Käyttäjä haluaa antaa herkun lemmikille](Käyttötapaus Käyttäjä haluaa antaa herkun lemmikille)
-
-
 ##Alustavat käyttäjätarinat (User Storys)
 
 * Käyttäjänä haluan, että pystyn jatkuvasti tarkistamaan onko kisullani tarpeeksi raikasta vettä
@@ -22,8 +19,22 @@ Ominaisuus, jonka avulla käyttäjä pystyy helposti ruokkimaan lemmikkinsä et�
 
 Lisää kuva
 ##Ominaisuuteen liittyvät toiminnalliset vaatimukset
-* Asiakkaalle on näytettävä automaatin herkkujen määrän.
+
+*Laatikko pystyy antamaan oikean määrän ruokaa.
+*Laatikko antaa ruokaa oikeaan aikaan
+*Laatikko antaa vettä aina kun vesi on vähissä
+*Laatikko ilmoitta kun veden laatu on huonoa ja pitää vaihtaa
+*Asiakkaalle on näytettävä automaatin herkkujen määrän.
+
+
 ##Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
+
+*Päivittäisen ruoan määrän pystyy vaihtamaan helposti
+*Raksujen kokon pystyy vaihtamaan helposti
+
 ##Ominaisuuteen liittyvät rajaukset
+
+
+
 ##Testauksessa huomioitavaa:
 ##Aikataulu/Roadmap
