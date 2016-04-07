@@ -12,7 +12,7 @@ Ominaisuus, jonka avulla käyttäjä pystyy luomaan yhteyden tietokoneelta tai m
 Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
 
-* [Use Case 1](link to use case)
+* [Videopuhelun muodostaminen](Käyttötapaus Videopuhelun muodostaminen)
 
 
 ### Alustavat käyttäjätarinat (User Storys)
