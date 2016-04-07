@@ -47,9 +47,9 @@ Pet Capsule -ohjelmistossa.
 
 ### Testin lopputilanne (End-State)
 
-esim.
  - Jokainen kirjautuminen onnistui
  - Lisälaitteen yhdistäminen laatikkoon onnistui
+ - Lisälaitteen ominaisuudet ja tiedot toimivat odotetulla tavalla.
 
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
