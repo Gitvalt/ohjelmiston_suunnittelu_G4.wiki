@@ -81,7 +81,7 @@ Pet Capsule
 ### Toimittaja
 
 Ryhmä G4
- * [K1967](K1967)
+ * K1967
  * MyKoira
  * AntzaL
  * FSamei
