@@ -118,6 +118,7 @@ width="900" height="300"/>
 Tuotteen käyttöliittymä ympäristöt
 * Työpöytä
 * Tablet ja mobiili
+<br>
 Ohjelmiston osa-alueet:
 * Pet Capsule-tunnusten luominen ja autentikointi
 * Kapseliin yhdistäminen ja hallinta
