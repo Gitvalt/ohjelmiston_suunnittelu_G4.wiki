@@ -213,7 +213,7 @@ width="1200" height="700" />
 | VAT0001 | Käyttäjän täytyy kirjautua palveluun kapselin hallitsemiseksi | Toiminnallisuus | Kirjautuminen | - | 1 |
 | VAT0002 | Ohjelmiston on pystyttävä tunnistamaan uudet kapseliin kiinnitetyt lisälaitteen.| Yhdistäminen | Laitteen lisääminen | - | 2 |
 | VAT0003 | Käyttäjällä pitää olla mahdollisuus palauttaa Pet Capsule-käyttäjätunnuksensa, jos se unohdetaan | Toiminnallisuus | Kirjautuminen | - | 1 |
-| VAT0004 |Palvelun on oltava aina käytettävissä |-|-|-|-|
+| VAT0004 |Palvelun on oltava aina käytettävissä|Toiminnallinen|Toiminnallisuus|Kirjautuminen|1|
 
 ## Tunnistetut laadulliset /ei-toiminnalliset vaatimukset (Non-Functional Requirements)
 (Prioriteetit 1 - 3, tärkein 1, ei tärkein 3)<br>
@@ -221,7 +221,7 @@ width="1200" height="700" />
 | VaatimusID | Kuvaus | Tyyppi |Osa-alue | Vastuullinen | Prioriteetti |
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | VAL0001 | Kapselin tila pitää päivittää automaattisesti kun verkkoyhteys on muodostettu | Käytettävyys | Kapselin tilan tutkiminen | - | 3 |
-| VAL0002 | Ohjelmiston on ilmoitettava, kun yhteys kapseliin tai palvelimelle katkeaa | Käytettävyys | Kapselin tilan tutkiminen | - | - |
+| VAL0002 | Ohjelmiston on ilmoitettava, kun yhteys kapseliin tai palvelimelle katkeaa | Käytettävyys | Kapselin tilan tutkiminen | - | 1 |
 
 
 
