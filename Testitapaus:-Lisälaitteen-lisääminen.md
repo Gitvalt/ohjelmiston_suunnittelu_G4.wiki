@@ -43,8 +43,7 @@ Pet Capsule -ohjelmistossa.
 
 ### Huomioitava testin aikana
 
-esim
- * *Huomioi:* 
+* Varmistettava ohjelman toimivuus tilanteessa, jossa lisälaite löydettiin, mutta se ei jostain syystä toimi kunnolla. 
 
 ### Testin lopputilanne (End-State)
 
