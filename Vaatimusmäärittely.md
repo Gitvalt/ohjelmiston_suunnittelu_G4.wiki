@@ -122,8 +122,8 @@ Ohjelmiston osa-alueet:
  * Pet Capsule-tunnusten luominen ja autentikointi
  * Kapseliin yhdistäminen ja hallinta
  * Lemmikin profiilin luominen
-* Lisälaitteiden asennus ja hallinta
-* Lisäpalveluiden käyttäminen
+ * Lisälaitteiden asennus ja hallinta
+ * Lisäpalveluiden käyttäminen
 
 
 ## Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
