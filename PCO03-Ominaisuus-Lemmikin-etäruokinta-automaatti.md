@@ -17,7 +17,7 @@ Ominaisuus, jonka avulla käyttäjä pystyy helposti ruokkimaan lemmikkinsä et�
 
 ##Käyttöliittymänäkymä/mock
 
-Lisää kuva
+![Mock-up](https://cloud.githubusercontent.com/assets/16703544/14351636/1292b7ea-fcd9-11e5-8a3f-54bb06d6b198.PNG)
 ##Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
 * Laatikko pystyy antamaan oikean määrän ruokaa.
