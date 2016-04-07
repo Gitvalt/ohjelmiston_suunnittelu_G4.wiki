@@ -5,9 +5,10 @@ tiliinsä Pet Capsule -ohjelmiston avulla käyttäen kapselin mukana tulluta koo
 
 ## Kuva
 
-
 ![User_case_kuva](https://www.lucidchart.com/publicSegments/view/863c3f20-eb31-4a36-8c10-2d49ad1750f9/image.png)
 
+##Sekvenssikaavio
+![Sekvenssikaavio](https://www.lucidchart.com/publicSegments/view/202e9aa0-9de1-4756-9663-8b1793dfd445/image.png)
 
 ###Laatija   Valtteri Seuranen
 
