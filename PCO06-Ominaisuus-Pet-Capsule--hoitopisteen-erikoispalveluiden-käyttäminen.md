@@ -25,18 +25,19 @@ Ominaisuus, jonka avulla asiakas pystyy käyttämään Pet Capsule-ohjelmistolla
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-   * Uusien palveluiden on tultava automaattisesti näkyville käyttäjän kapselin "ominaisuudet" sivulle
+   * Saatavilla olevien palveluiden on oltava asikkaalle näkyvillä kapselin "ominaisuudet"-sivulla
+   * Palvelun valitsemisen yhteydessä on näytettävä asiakkalle selvästi palvelun kustannukset ja varmistettava asiakkaallta, että hän ymmärttää palvelun lisämaksut.
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
    * Uusien palveluiden näyttämiseen ominaisuus sivulla pitää tapauhtua 1 minuutin sisällä uuteen hoitopisteeseen onnistuneesti yhdistämisestä.
+   * Hoitopalvelun palveluiden käyttöehdot ovat oltava helposti asiakkaan nähtävillä. 
 
-### Ominaisuuteen liittyvät rajaukset
 
 
 ### Testauksessa huomioitavaa:
 
-
+  * Varmistettava, että asiakas selvästi näkee onko lisäpalvelu maksullinen ja mitä lisäkuluja palvelun suorittaminen tuo. 
 
 ### Status/Aikataulu/Roadmap
 
