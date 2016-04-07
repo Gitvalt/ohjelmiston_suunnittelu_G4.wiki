@@ -23,7 +23,7 @@ Pet Capsule -ohjelmistossa.
 
   * Vaatimus: [REQID10202]() Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (3) sekuntia   
   * Käyttötapaus: [Lisälaitteen yhdistäminen laatikkoon](Käyttötapaus Lisälaitteen yhdistäminen laitteeseen)
-  * Ominaisuus: [Lisälaitteiden liittäminen ja hallinta](Ominaisuus Lisälaitteiden liittäminen ja hallinta)
+  * Ominaisuus: [Lisälaitteiden liittäminen ja hallinta](PCO05 Ominaisuus Lisälaitteiden liittäminen ja hallinta)
 
 ### Alkutilanne (Pre-state): 
 
