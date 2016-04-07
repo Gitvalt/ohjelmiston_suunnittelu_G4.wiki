@@ -190,10 +190,12 @@ width="1200" height="700" />
 
 
 ## Riskit  (Risks)
+(Prioriteetit 1 - 3, tärkein 1, ei tärkein 3)<br>
+
 | VaatimusID | Kuvaus | Tyyppi |Osa-alue | Vastuullinen | Prioriteetti |
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| RISK001 | Pet Capsule-palvelimen ruuhkautuminen |  | Toiminnallisuus | - | - |
-| RISK002 | Verkkoyhteyden vaikutus palvelun laatuun |  | Toiminnallisuus | - | - |
+| RISK001 | Pet Capsule-palvelimen ruuhkautuminen | Toiminnallisuus |  | - | 1 |
+| RISK002 | Verkkoyhteyden vaikutus palvelun laatuun | Toiminnallisuus |  | - | 2 |
 
 
 ## Yleiset vaatimukset (Functional Requirements)
@@ -201,9 +203,9 @@ width="1200" height="700" />
 
 | VaatimusID | Kuvaus | Tyyppi |Osa-alue | Vastuullinen | Prioriteetti |
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| YVA0001 | Ohjelmiston täytyy toimia mobiililaitteella (Android) | Ohjelmiston käytettävyys | Käytettävyys | - | - |
+| YVA0001 | Ohjelmiston täytyy toimia mobiililaitteella (Android) | Ohjelmiston käytettävyys | Käytettävyys | - | 2 |
 | YVA0002 | Pet Capsule ohjelmiston on toimittava Windows (7, 8 ja 10)-käyttöjärjestelmissä | Toiminnallinen | Kapselin hallinta | - | 1 |
-| YVA0003 | Ohjelmiston on toimittava englannin ja suomen kielellä | Käytettävyys | Ohjelmiston käytettävyys | - | - |
+| YVA0003 | Ohjelmiston on toimittava englannin ja suomen kielellä | Käytettävyys | Ohjelmiston käytettävyys | - | 1 |
 
 ## Tunnistetut toiminnalliset vaatimukset (Functional Requirements)
 (Prioriteetit 1 - 3, tärkein 1, ei tärkein 3)<br>
