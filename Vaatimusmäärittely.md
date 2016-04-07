@@ -201,7 +201,7 @@ width="1200" height="700" />
 
 | VaatimusID | Kuvaus | Tyyppi |Osa-alue | Vastuullinen | Prioriteetti |
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| YVA0001 | Ohjelmiston täytyy toimia mobiililaitteella (Android) | Käytettävyys | Ohjelmiston käyttö | - | - |
+| YVA0001 | Ohjelmiston täytyy toimia mobiililaitteella (Android) | Käytettävyys | Ohjelmiston käytettävyys | - | - |
 | YVA0002 | Pet Capsule ohjelmiston on toimittava Windows (7, 8 ja 10)-käyttöjärjestelmissä | Toiminnallinen | Kapselin hallinta | - | 1 |
 | YVA0003 | Ohjelmiston on toimittava englannin ja suomen kielellä | Käytettävyys | Ohjelmiston käytettävyys | - | - |
 
