@@ -23,8 +23,8 @@ Tarkistetaan, että lisälaitteiden haku ei jää jumittamaan liian pitkäksi ai
 ### Linkit
 
   * Vaatimus:  
-  * Käyttötapaus: 
-  * Ominaisuus: 
+  * Käyttötapaus: [Laatikon lisääminen käyttäjätiliin](Käyttötapaus laatikon lisääminen käyttäjätiliin)
+  * Ominaisuus: [PCO05 Lisälaitteen liittäminen ja hallinta](PCO05 Ominaisuus Lisälaitteiden liittäminen ja hallinta) 
 
 ### Alkutilanne (Pre-state): 
 
