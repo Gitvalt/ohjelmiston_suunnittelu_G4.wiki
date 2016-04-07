@@ -21,8 +21,8 @@ Kuva-yheteys muodostuu nopeasti
 ### Linkit
 
   * Vaatimus: [REQID10430A]() Kuva-yhteyden muodostamiseen kuluu enintään 5 sekunttia
-  * Käyttötapaus: [UC12345]()
-  * Ominaisuus: [XXXXX]()
+  * Käyttötapaus: [Videopuhelun muodostaminen](Käyttötapaus Videopuhelun muodostaminen)
+  * Ominaisuus: [PCO02 Videopuhelu](PCO02 Ominaisuus Laatikon videopuhelu)
 
 ### Alkutilanne (Pre-state): 
 
