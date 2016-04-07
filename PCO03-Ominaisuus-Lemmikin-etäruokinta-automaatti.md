@@ -33,6 +33,8 @@ Ominaisuus, jonka avulla käyttäjä pystyy helposti ruokkimaan lemmikkinsä et�
 
 * Päivittäisen ruoan määrän pystyy vaihtamaan helposti
 * Raksujen kokon pystyy vaihtamaan helposti
+* Käyttäjälle ilmoitetaan kun raksut ovat loppumassa
+* Käyttäjälle ilmoitetaan kun raksut ovat loppuneet.
 
 ##Testauksessa huomioitavaa:
 
