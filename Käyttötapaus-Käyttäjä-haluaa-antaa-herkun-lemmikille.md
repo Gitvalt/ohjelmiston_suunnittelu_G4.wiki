@@ -49,6 +49,4 @@ Lopputuloksena käyttäjä on onnistunut antamaan lemmikilleen x-määrän ruoka
 
 ### Käyttötiheys
 
-
-
-### Muuta	
+ * Satunnainen (noin. 5-10 kerta kuukaudessa)
