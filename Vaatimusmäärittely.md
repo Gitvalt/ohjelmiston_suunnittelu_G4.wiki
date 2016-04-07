@@ -106,7 +106,7 @@ Ryhmä G4
 
 
 ### Sidosryhmäkartta (Stakeholder map)
-<img src="https://www.lucidchart.com/publicSegments/view/1bd0326b-215b-4290-922f-f51c6535cdc9/image.jpeg" width="700"
+<img src="https://www.lucidchart.com/publicSegments/view/8aaaa033-f1ce-4848-9685-2ad3cb7c2122/image.png" width="700"
 height="500"/>
 
 ## Yleinen palvelun asiakaspolku (General Customer Journey)
