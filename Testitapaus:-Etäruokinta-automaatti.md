@@ -45,5 +45,5 @@ Applikaatio antaa tarpeeksi tarkan arvion säiliössä olevan ruuan määrästä
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-PASS Säiliö antaa oikeita arvoja
+PASS Säiliö antaa oikeita arvoja<br>
 FAIL Säiliö ei anna oikeita arvoja
