@@ -2,6 +2,7 @@
 
 * Ominaisuuden vastuuhenkilö: INSERTNAMEHERE
 * Status (Ehdotus/Hyväksytty/Hylätty)
+* Ominaisuus tunnus: PCO04
 
 ### Kuvaus
 
