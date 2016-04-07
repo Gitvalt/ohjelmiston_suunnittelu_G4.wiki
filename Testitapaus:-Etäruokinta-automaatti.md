@@ -19,8 +19,8 @@ Tarkistetaan, että anturit antavat aina oikeita arvoja säiliön tilasta. Testa
 ### Linkit
 
   * Vaatimus: 
-  * Käyttötapaus: [ Käyttäjä haluaa antaa herkun lemmikille](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/K%C3%A4ytt%C3%B6tapaus:-K%C3%A4ytt%C3%A4j%C3%A4-haluaa-antaa-herkun-lemmikille)
-  * Ominaisuus: [Lemmikin etäruokinta automaatti](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Ominaisuus:-Lemmikin-et%C3%A4ruokinta-automaatti)
+  * Käyttötapaus: [ Käyttäjä haluaa antaa herkun lemmikille](Käyttötapaus Käyttäjä haluaa antaa herkun lemmikille)
+  * Ominaisuus: [Lemmikin etäruokinta automaatti](PCO03 Ominaisuus Lemmikin etäruokinta automaatti)
 
 ### Alkutilanne (Pre-state): 
 
