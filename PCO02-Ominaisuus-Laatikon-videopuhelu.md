@@ -17,9 +17,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että Tervehdysviesti on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
-#3
+* Käyttäjä haluaa luoda videopuhelun laatikkoon nähdäkseen oman lemmikkinsä hänen ollessaan muualla.
 
 ### Käyttöliittymänäkymä/mock
 
